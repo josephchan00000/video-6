@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "12 words. You'll remember a wrong one."
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一秒一個詞，記住它們。",
-   "y": null
+   "y": null,
+   "en": "One word a second. Memorize them."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有沒有「底線」？",
-   "y": null
+   "y": null,
+   "en": "Was \"baseline\" there?"
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有沒有「網球」？",
-   "y": null
+   "y": null,
+   "en": "Was \"tennis\" there?"
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 1.8,
    "words": 2,
    "text": "沒有。",
-   "y": null
+   "y": null,
+   "en": "No."
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不信？倒帶給你看。",
-   "y": null
+   "y": null,
+   "en": "Don't believe it? Watch the replay."
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不服？再一次。",
-   "y": null
+   "y": null,
+   "en": "Not fair? One more time."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有沒有「睡覺」？",
-   "y": null
+   "y": null,
+   "en": "Was \"sleep\" there?"
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 1.8,
    "words": 3,
    "text": "又沒有。",
-   "y": null
+   "y": null,
+   "en": "No. Again."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腦袋會自己補東西。",
-   "y": null
+   "y": null,
+   "en": "Your brain fills in the gaps."
   },
   {
    "t": [
@@ -176,7 +186,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你說那球壓線？",
-   "y": null
+   "y": null,
+   "en": "You say that ball hit the line?"
   },
   {
    "t": [
@@ -187,7 +198,8 @@
    "need": 1.8,
    "words": 5,
    "text": "先去看球印。",
-   "y": null
+   "y": null,
+   "en": "Go check the mark first."
   },
   {
    "t": [
@@ -198,7 +210,8 @@
    "need": 2.75,
    "words": 9,
    "text": "我沒說過。你自己想的。",
-   "y": null
+   "y": null,
+   "en": "I never said it. You thought it up."
   }
  ],
  "labels": [
@@ -295,7 +308,7 @@
    48.54
   ]
  ],
- "ig": "一秒一個詞，看完只問你一題：這個詞，剛剛有出現嗎？✈️\n\n一共兩次。先不要按暫停，用腦袋記。\n\n（先玩再往下看）\n.\n.\n.\n「網球」沒有出現過。\n「睡覺」也沒有。\n\n可是很多人會說：有啊，我明明看到了。\n\n因為球拍、底線、發球、裁判……每一個都會讓你想到同一個詞，腦袋就自己把它補進去了。\n做過實驗的人，也是一半左右會想起那個根本沒出現的詞。\n\n所以打球說「我那顆明明壓線」，不一定是在騙你，他是真的「記得」。\n紅土場的話，走過去看一下球印就好。\n\n你有被騙到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #記憶力",
+ "ig": "一秒一個詞，看完只問你一題：這個詞，剛剛有出現嗎？✈️\n\n一共兩次。先不要按暫停，用腦袋記。\n\n（先玩再往下看）\n.\n.\n.\n「網球」沒有出現過。\n「睡覺」也沒有。\n\n可是很多人會說：有啊，我明明看到了。\n\n因為球拍、底線、發球、裁判……每一個都會讓你想到同一個詞，腦袋就自己把它補進去了。\n做過實驗的人，也是一半左右會想起那個根本沒出現的詞。\n\n所以打球說「我那顆明明壓線」，不一定是在騙你，他是真的「記得」。\n紅土場的話，走過去看一下球印就好。\n\n你有被騙到嗎？\n\nTwelve words, one per second, one question: was this word there? ✈️ About half of us clearly remember a word that never appeared. Remember that the next time someone swears the ball was in.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #記憶力",
  "threads": "看完十二個詞，我問你：剛剛有沒有「網球」？\n\n很多人很有把握地說有。\n\n倒帶給你看：沒有。\n\n你的腦袋自己補上去的。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -310,5 +323,10 @@
    "先去看球印",
    "紅土場可以看球印判斷有沒有壓線（ITF Rules of Tennis 附錄：球印檢查程序）"
   ]
- ]
+ ],
+ "zh": "ac63acda798c18cbc89e135da6686aae8338a1e2",
+ "en": {
+  "title": "12 words. You'll remember a wrong one.",
+  "ig": "Twelve words, one per second, one question: was this word there? ✈️ About half of us clearly remember a word that never appeared. Remember that the next time someone swears the ball was in."
+ }
 }
