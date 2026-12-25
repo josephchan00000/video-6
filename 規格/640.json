@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pole vault to the top. Can he reach it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "頭套到球那一格，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when his head loops the ball."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.75,
    "words": 9,
    "text": "高壓球，也在最高點打。",
-   "y": null
+   "y": null,
+   "en": "Hit your overhead at the highest point, too."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 3.0,
    "words": 10,
    "text": "前後 0.1 秒，差五公分。",
-   "y": null
+   "y": null,
+   "en": "0.1 seconds either side is only 5 cm."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "桿子說，換我跳。",
-   "y": null
+   "y": null,
+   "en": "The pole says: my turn."
   }
  ],
  "labels": [
@@ -266,7 +271,7 @@
    52.04
   ]
  ],
- "ig": "他的頭是一個圈，飛到最高點剛好套到球，你按得到嗎？🌇\n\n怎麼玩：看準那一格，按住螢幕。停在哪一格，上面就是你的分數。\n一共五關，球一次比一次高。第四關有風，最後一關他會在空中停下來跟你揮手。\n\n小祕密：最高點那一瞬間，其實比你想的久。往上往下的東西，在最高點前後 0.1 秒，只差五公分。\n所以打高壓球不用急，等它到最高再打。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "他的頭是一個圈，飛到最高點剛好套到球，你按得到嗎？🌇\n\n怎麼玩：看準那一格，按住螢幕。停在哪一格，上面就是你的分數。\n一共五關，球一次比一次高。第四關有風，最後一關他會在空中停下來跟你揮手。\n\n小祕密：最高點那一瞬間，其實比你想的久。往上往下的東西，在最高點前後 0.1 秒，只差五公分。\n所以打高壓球不用急，等它到最高再打。\n\n你最高按到幾分？\n\nHis head is a ring. Press the moment it loops the ball at the very top 🌇 Five levels, and the ball gets higher every time. Around the highest point, 0.1 seconds is only 5 cm, so don't rush your overhead. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🌇\n\n他的頭是一個圈，飛到最高點剛好套到球。看準那一格，按住螢幕，上面就是你的分數。\n\n最後一關他會在空中停下來揮手，不要被騙。\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -281,5 +286,10 @@
    "高壓球在最高點打",
    "一般教練建議：抬手去碰最高的那一點"
   ]
- ]
+ ],
+ "zh": "bddc919cdd3aeecbbd8ce9fa90665021151e7b5f",
+ "en": {
+  "title": "Pole vault to the top. Can he reach it?",
+  "ig": "His head is a ring. Press the moment it loops the ball at the very top 🌇 Five levels, and the ball gets higher every time. Around the highest point, 0.1 seconds is only 5 cm, so don't rush your overhead. How high did you score?"
+ }
 }
