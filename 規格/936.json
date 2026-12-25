@@ -1,0 +1,285 @@
+{
+ "id": "936",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "泡麵裡面_有人在泡湯",
+ "file": "影片/936_泡麵裡面_有人在泡湯.mp4",
+ "cover": "首圖/936_泡麵裡面_有人在泡湯.jpg",
+ "music": "音軌/936_泡麵裡面_有人在泡湯_音樂.m4a",
+ "sfx": "音軌/936_泡麵裡面_有人在泡湯_音效.m4a",
+ "key": "泡湯",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 47.25,
+ "opening": [
+  0,
+  2.75
+ ],
+ "shots": [
+  [
+   0.0,
+   2.75
+  ],
+  [
+   2.75,
+   8.5
+  ],
+  [
+   8.5,
+   11.0
+  ],
+  [
+   11.0,
+   14.25
+  ],
+  [
+   14.25,
+   20.75
+  ],
+  [
+   20.75,
+   23.75
+  ],
+  [
+   23.75,
+   27.0
+  ],
+  [
+   27.0,
+   34.75
+  ],
+  [
+   34.75,
+   39.25
+  ],
+  [
+   39.25,
+   47.25
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    2.75
+   ],
+   "need": 2.75,
+   "words": 9,
+   "text": "泡麵裡面／有人在泡湯",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Someone's bathing in your cup noodles"
+  },
+  {
+   "t": [
+    4.17,
+    6.42
+   ],
+   "stays": 6.42,
+   "need": 2.25,
+   "words": 7,
+   "text": "「啊……三分鐘，剛剛好。」",
+   "y": null,
+   "en": "\"Ahh... Three minutes. Just right.\""
+  },
+  {
+   "t": [
+    11.46,
+    13.26
+   ],
+   "stays": 13.26,
+   "need": 1.8,
+   "words": 2,
+   "text": "「關門！」",
+   "y": null,
+   "en": "\"Close the door!\""
+  },
+  {
+   "t": [
+    17.33,
+    19.13
+   ],
+   "stays": 19.13,
+   "need": 1.8,
+   "words": 3,
+   "text": "「還沒好！」",
+   "y": null,
+   "en": "\"Not ready yet!\""
+  },
+  {
+   "t": [
+    24.17,
+    25.97
+   ],
+   "stays": 25.97,
+   "need": 1.8,
+   "words": 3,
+   "text": "「不要拍！」",
+   "y": null,
+   "en": "\"No photos!\""
+  },
+  {
+   "t": [
+    28.71,
+    30.51
+   ],
+   "stays": 30.51,
+   "need": 1.8,
+   "words": 4,
+   "text": "「好了，請用！」",
+   "y": null,
+   "en": "\"All done. Enjoy!\""
+  },
+  {
+   "t": [
+    32.75,
+    34.55
+   ],
+   "stays": 34.55,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……人呢？」",
+   "y": null,
+   "en": "\"...Where is he?\""
+  },
+  {
+   "t": [
+    37.08,
+    38.88
+   ],
+   "stays": 38.88,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……先生？」",
+   "y": null,
+   "en": "\"...Sir?\""
+  },
+  {
+   "t": [
+    40.33,
+    42.58
+   ],
+   "stays": 42.58,
+   "need": 2.25,
+   "words": 7,
+   "text": "「湯都被麵喝光了。」",
+   "y": null,
+   "en": "\"The noodles drank all the soup.\""
+  },
+  {
+   "t": [
+    44.96,
+    46.76
+   ],
+   "stays": 46.76,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……八分鐘了。」",
+   "y": null,
+   "en": "\"...It's been eight minutes.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    2.75,
+    8.49
+   ],
+   "text": "還剩",
+   "y": [
+    222,
+    270
+   ]
+  },
+  {
+   "t": [
+    11.0,
+    20.75
+   ],
+   "text": "還剩",
+   "y": [
+    222,
+    270
+   ]
+  },
+  {
+   "t": [
+    23.75,
+    30.37
+   ],
+   "text": "還剩",
+   "y": [
+    218,
+    273
+   ]
+  },
+  {
+   "t": [
+    30.38,
+    43.99
+   ],
+   "text": "超過",
+   "y": [
+    222,
+    270
+   ]
+  }
+ ],
+ "free": [
+  [
+   2.75,
+   4.17
+  ],
+  [
+   6.42,
+   11.46
+  ],
+  [
+   13.26,
+   17.33
+  ],
+  [
+   19.13,
+   24.17
+  ],
+  [
+   25.97,
+   28.71
+  ],
+  [
+   30.51,
+   32.75
+  ],
+  [
+   34.55,
+   37.08
+  ],
+  [
+   38.88,
+   40.33
+  ],
+  [
+   42.58,
+   44.96
+  ]
+ ],
+ "ig": "泡麵裡面，其實有人在泡湯。♨️\n\n「啊……三分鐘，剛剛好。」\n\n你掀開看一下。\n「關門！」\n\n你用筷子攪一下。\n「還沒好！」\n\n你拍一張照。\n「不要拍！」\n\n三分鐘到了，他們站起來：「好了，請用！」\n\n然後你睡著了。\n\n傳給每次泡麵都先掀三次的人。\n\nThere is somebody taking a hot bath in your cup noodles. ♨️ You peek: \"Close the door!\" You stir: \"Not ready yet!\" You take a picture: \"No photos!\" Three minutes are up, they stand and say \"Enjoy!\" and you've fallen asleep. Send this to someone who always opens the lid three times.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #泡麵 #宵夜",
+ "threads": "泡麵裡面，有人在泡湯。\n\n你掀蓋子：「關門！」\n你拿筷子攪：「還沒好！」\n你拍照：「不要拍！」\n\n三分鐘到了，他們說：「好了，請用！」\n\n……你睡著了。\n\n八分鐘以後，湯都被麵喝光了。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "Someone's bathing in your cup noodles",
+  "ig": "There is somebody taking a hot bath in your cup noodles. ♨️ You peek: \"Close the door!\" You stir: \"Not ready yet!\" You take a picture: \"No photos!\" Three minutes are up, they stand and say \"Enjoy!\" and you've fallen asleep. Send this to someone who always opens the lid three times."
+ }
+}
