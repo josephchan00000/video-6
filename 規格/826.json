@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Snap it the frame he drops to one knee!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他膝蓋碰到地，",
-   "y": null
+   "y": null,
+   "en": "When his knee hits the ground,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手的肩膀會騙人。",
-   "y": null
+   "y": null,
+   "en": "Shoulders can lie."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腳踩定，才是真的打。",
-   "y": null
+   "y": null,
+   "en": "Feet planted? Now it's real."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他…對著我跪了？",
-   "y": null
+   "y": null,
+   "en": "Wait… he's kneeling to me?"
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我在綁鞋帶。",
-   "y": null
+   "y": null,
+   "en": "Just tying my shoe."
   }
  ],
  "labels": [
@@ -343,7 +350,7 @@
    47.04
   ]
  ],
- "ig": "情人節的河邊，你躲在樹後面當攝影師。📸\n他膝蓋碰到地的那一格，按住螢幕！\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n前四關他都不是要求婚，最後一關才是真的。\n\n網球也一樣，對手的肩膀跟手會騙人。\n看他的腳：腳踩定了，才是真的要打。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "情人節的河邊，你躲在樹後面當攝影師。📸\n他膝蓋碰到地的那一格，按住螢幕！\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n前四關他都不是要求婚，最後一關才是真的。\n\n網球也一樣，對手的肩膀跟手會騙人。\n看他的腳：腳踩定了，才是真的要打。\n\n你最高按到幾分？\n\nYou're the photographer in the bushes. Freeze the frame his knee touches the ground 📸 In tennis, shoulders can fake it, but planted feet mean the shot is coming.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "情人節的河邊，他膝蓋碰到地的那一格，按！📸\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n前四關都不是要求婚，最後一關才是真的。\n\n網球也一樣，對手的肩膀會騙人，看他的腳：踩定了，才是真的要打。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +365,9 @@
    "腳踩定了才是真的要打",
    "一般教練做法：擊球前要先站穩（踩住外側腳）；上半身的假動作不用踩定也做得出來"
   ]
- ]
+ ],
+ "en": {
+  "title": "Snap it the frame he drops to one knee!",
+  "ig": "You're the photographer in the bushes. Freeze the frame his knee touches the ground 📸 In tennis, shoulders can fake it, but planted feet mean the shot is coming."
+ }
 }
