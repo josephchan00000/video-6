@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stare for 20 seconds and mountains move"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "盯住球，不要動。",
-   "y": null
+   "y": null,
+   "en": "Eyes on the ball. Don't move."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "山，自己往上飄？",
-   "y": null
+   "y": null,
+   "en": "Is the mountain floating up?"
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "再來一次，盯住球。",
-   "y": null
+   "y": null,
+   "en": "Once more. Eyes on the ball."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.0,
    "words": 6,
    "text": "牠的臉，變大了？",
-   "y": null
+   "y": null,
+   "en": "Is his face getting bigger?"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.5,
    "words": 8,
    "text": "盯同一個方向太久，",
-   "y": null
+   "y": null,
+   "en": "When things move one way for too long,"
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 1.8,
    "words": 5,
    "text": "眼睛會習慣。",
-   "y": null
+   "y": null,
+   "en": "your eyes get used to it."
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 2.25,
    "words": 7,
    "text": "換邊時，看看遠方。",
-   "y": null
+   "y": null,
+   "en": "Between games, look into the distance."
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 1.8,
    "words": 4,
    "text": "山沒有動。",
-   "y": null
+   "y": null,
+   "en": "The mountain never moved."
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 1.8,
    "words": 2,
    "text": "是你。",
-   "y": null
+   "y": null,
+   "en": "You did."
   }
  ],
  "labels": [],
@@ -171,7 +181,7 @@
    46.46
   ]
  ],
- "ig": "盯住中間那顆球 20 秒，不要偷看旁邊⛰️\n畫面停下來的那一刻，山會自己往上飄。\n\n第二次盯轉圈圈的圖，停下來，\n牠的臉會慢慢變大。\n\n畫面完全沒有動，動的是你的眼睛。\n（看了不舒服就先看別的地方，休息一下。）\n\n因為同一個方向看太久，眼睛會習慣。\n換邊坐下來的時候，抬頭看看遠方，讓眼睛休息一下。\n\n你的山往上飄了嗎？往上還是往旁邊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "盯住中間那顆球 20 秒，不要偷看旁邊⛰️\n畫面停下來的那一刻，山會自己往上飄。\n\n第二次盯轉圈圈的圖，停下來，\n牠的臉會慢慢變大。\n\n畫面完全沒有動，動的是你的眼睛。\n（看了不舒服就先看別的地方，休息一下。）\n\n因為同一個方向看太久，眼睛會習慣。\n換邊坐下來的時候，抬頭看看遠方，讓眼睛休息一下。\n\n你的山往上飄了嗎？往上還是往旁邊？\n\nStare at the ball for 20 seconds and don't peek. When the water stops, the mountain floats up ⛰️ Nothing on the screen is moving. It's your eyes. (Feeling dizzy? Look away and take a break.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰⛰️\n\n盯住瀑布中間那顆球 20 秒，畫面一停，山會自己往上飄。\n\n第一次看到的時候我以為影片壞掉。\n畫面真的沒有動，是眼睛。\n\n你的山有飄起來嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -190,5 +200,10 @@
    "眼睛會習慣",
    "白話的說法，就是神經適應；研究說不是單純的疲勞，所以不寫眼睛會累（PubMed 21227087）"
   ]
- ]
+ ],
+ "zh": "e47b8cc9bb8b56e9c14286580c5834497edf02de",
+ "en": {
+  "title": "Stare for 20 seconds and mountains move",
+  "ig": "Stare at the ball for 20 seconds and don't peek. When the water stops, the mountain floats up ⛰️ Nothing on the screen is moving. It's your eyes. (Feeling dizzy? Look away and take a break.)"
+ }
 }
