@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How many came out of the revolving door?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "數走出來的人。",
-   "y": null
+   "y": null,
+   "en": "Count everyone who comes out."
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 1.8,
    "words": 1,
    "text": "停。",
-   "y": null
+   "y": null,
+   "en": "Stop."
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "走出來幾個人？",
-   "y": null
+   "y": null,
+   "en": "How many came out?"
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 1.8,
    "words": 3,
    "text": "十二個！",
-   "y": null
+   "y": null,
+   "en": "Twelve!"
   },
   {
    "t": [
@@ -176,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "但是，你有發現嗎？",
-   "y": null
+   "y": null,
+   "en": "But did you notice?"
   },
   {
    "t": [
@@ -190,7 +196,8 @@
    "y": [
     244,
     356
-   ]
+   ],
+   "en": "Rewind, and watch again."
   },
   {
    "t": [
@@ -201,7 +208,8 @@
    "need": 2.5,
    "words": 8,
    "text": "其實，都是同一個人。",
-   "y": null
+   "y": null,
+   "en": "They're all the same guy."
   },
   {
    "t": [
@@ -212,7 +220,8 @@
    "need": 2.5,
    "words": 8,
    "text": "還有，飯店變冰箱了。",
-   "y": null
+   "y": null,
+   "en": "Also, the hotel became a fridge."
   },
   {
    "t": [
@@ -223,7 +232,8 @@
    "need": 2.75,
    "words": 9,
    "text": "衣服會騙人，動作不會。",
-   "y": null
+   "y": null,
+   "en": "Clothes can fool you. Movement can't."
   },
   {
    "t": [
@@ -234,7 +244,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看對手，看他怎麼揮。",
-   "y": null
+   "y": null,
+   "en": "Watch how your opponent swings."
   }
  ],
  "labels": [
@@ -314,7 +325,7 @@
    51.54
   ]
  ],
- "ig": "旋轉門走出來幾個人？數數看🚪\n\n先選好，再看答案。\n一共五關，門越轉越快。\n\n答對了嗎？但是有一件事，你可能沒發現。\n看完倒帶，再從頭看一次，你會懷疑自己的眼睛。\n\n這叫改變視盲：東西慢慢變，或是中間被擋一下，眼睛就會漏掉。以前有個實驗，問路問到一半把人換掉，一半左右的人沒發現。\n\n打球也一樣，對手穿什麼不重要，看他怎麼揮。\n\n你數到幾個？傳給朋友，看他有沒有發現。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "旋轉門走出來幾個人？數數看🚪\n\n先選好，再看答案。\n一共五關，門越轉越快。\n\n答對了嗎？但是有一件事，你可能沒發現。\n看完倒帶，再從頭看一次，你會懷疑自己的眼睛。\n\n這叫改變視盲：東西慢慢變，或是中間被擋一下，眼睛就會漏掉。以前有個實驗，問路問到一半把人換掉，一半左右的人沒發現。\n\n打球也一樣，對手穿什麼不重要，看他怎麼揮。\n\n你數到幾個？傳給朋友，看他有沒有發現。\n\nYou counted twelve. Did you notice the hotel turned into a fridge? 🚪 It's called change blindness. On court, ignore what they wear and watch how they swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🚪\n\n旋轉門走出來幾個人？先選好再看答案。\n\n答對的人很多，但是大部分的人都漏看了一件事。看到最後就知道。\n\n你數到幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -329,5 +340,10 @@
    "問路問到一半換人，大約一半的人沒發現",
    "Simons、Levin 1998，Psychonomic Bulletin & Review 5:644–649：十五個人裡只有七個發現換人了"
   ]
- ]
+ ],
+ "zh": "be4826ebb363aa695a944511740c4a96ac5d7fc5",
+ "en": {
+  "title": "How many came out of the revolving door?",
+  "ig": "You counted twelve. Did you notice the hotel turned into a fridge? 🚪 It's called change blindness. On court, ignore what they wear and watch how they swing."
+ }
 }
