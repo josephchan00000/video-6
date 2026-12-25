@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Night market ring toss. Can you land it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "圈圈在瓶口正上面，",
-   "y": null
+   "y": null,
+   "en": "When the ring is right over the bottle,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -147,7 +150,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，套老闆。",
-   "y": null
+   "y": null,
+   "en": "Final round: the boss."
   },
   {
    "t": [
@@ -158,7 +162,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拋球，也是放手的遊戲。",
-   "y": null
+   "y": null,
+   "en": "Your toss is all about letting go, too."
   },
   {
    "t": [
@@ -169,7 +174,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不是丟，是放到空中。",
-   "y": null
+   "y": null,
+   "en": "Don't throw it. Place it in the air."
   },
   {
    "t": [
@@ -180,7 +186,8 @@
    "need": 2.25,
    "words": 7,
    "text": "像放走一隻蝴蝶。",
-   "y": null
+   "y": null,
+   "en": "Like letting a butterfly go."
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "need": 2.5,
    "words": 8,
    "text": "套到老闆，老闆送你。",
-   "y": null
+   "y": null,
+   "en": "Ring the boss, win the boss."
   }
  ],
  "labels": [
@@ -424,7 +432,7 @@
    59.33
   ]
  ],
- "ig": "夜市套圈圈，你套得到嗎？🎈\n\n玩法：\n1. 看圈圈，還有金色的那一瓶\n2. 圈圈剛好在瓶口正上面的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第三關開始，圈圈會假裝要過來，又跑掉。\n最後一關，套老闆。\n\n發球的拋球，也是在練放手。\n手臂伸直往上舉，手打開，把球放到空中。手指、手腕、手肘都不要動。\n想像手裡是一隻蝴蝶，你要放牠走。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "夜市套圈圈，你套得到嗎？🎈\n\n玩法：\n1. 看圈圈，還有金色的那一瓶\n2. 圈圈剛好在瓶口正上面的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第三關開始，圈圈會假裝要過來，又跑掉。\n最後一關，套老闆。\n\n發球的拋球，也是在練放手。\n手臂伸直往上舉，手打開，把球放到空中。手指、手腕、手肘都不要動。\n想像手裡是一隻蝴蝶，你要放牠走。\n\n你按到幾分？\n\nHold the screen on the exact frame when the ring is right over the gold bottle 🎯 A serve toss works the same way: arm up, open your hand, and let the ball go like a butterfly.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "夜市套圈圈：圈圈在瓶口正上面的那一格，按！\n\n五關，瓶子越來越遠，最後一關套老闆。\n停在哪一格，上面就是你的分數。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -439,5 +447,10 @@
    "像放走一隻蝴蝶",
    "USTA, Tips for a Consistent Ball Toss（Ben Zaiser）：輕輕握，像把手上的蝴蝶放走；用指尖放，不要用手掌"
   ]
- ]
+ ],
+ "zh": "dccda1df6c657ef8e71d255267ed928a5cc0a81e",
+ "en": {
+  "title": "Night market ring toss. Can you land it?",
+  "ig": "Hold the screen on the exact frame when the ring is right over the gold bottle 🎯 A serve toss works the same way: arm up, open your hand, and let the ball go like a butterfly."
+ }
 }
