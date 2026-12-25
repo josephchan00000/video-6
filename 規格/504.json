@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "100 balls from the machine. No better?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1377,
     1463
-   ]
+   ],
+   "en": "A ball machine is a copy machine."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1374,
     1466
-   ]
+   ],
+   "en": "However you hit, that's what it copies."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Stand still for a hundred balls"
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "and you get a hundred copies standing still."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "One basket, one thing to work on."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "After every hit, get back to the middle."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1369,
     1471
-   ]
+   ],
+   "en": "Every ten balls, switch sides."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1369,
     1474
-   ]
+   ],
+   "en": "This time the copies can run."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1386,
     1454
-   ]
+   ],
+   "en": "Today: 10 balls, rest 20 seconds, switch."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1369,
     1474
-   ]
+   ],
+   "en": "Paper jam."
   }
  ],
  "labels": [],
@@ -248,7 +259,7 @@
    54.88
   ]
  ],
- "ig": "發球機是一台影印機：你怎麼打，它就印一百張。\n\n站著不動打一百顆，印出來的是一百個站著不動。\n\n想要印對，三件事：\n一筐球只練一件事。\n每一顆打完，都回到中間再等下一顆。\n每十顆停一下，換一邊。\n\n教練的建議是一次不要連打超過十到十二顆，中間停十五到二十秒，每一顆的品質才撐得住。\n\n今天練這個：十顆，停二十秒，換邊。\n\n你用發球機的時候，腳有在動嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球機 #網球練習",
+ "ig": "發球機是一台影印機：你怎麼打，它就印一百張。\n\n站著不動打一百顆，印出來的是一百個站著不動。\n\n想要印對，三件事：\n一筐球只練一件事。\n每一顆打完，都回到中間再等下一顆。\n每十顆停一下，換一邊。\n\n教練的建議是一次不要連打超過十到十二顆，中間停十五到二十秒，每一顆的品質才撐得住。\n\n今天練這個：十顆，停二十秒，換邊。\n\n你用發球機的時候，腳有在動嗎？\n\nA ball machine is a copy machine 🖨️ Stand still for 100 balls and it prints 100 of you standing still. One basket, one skill. Back to the middle after every hit. Ten balls, rest 20 seconds, switch sides.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #發球機 #網球練習",
  "threads": "發球機是影印機，你站著不動，它就印一百張站著不動。\n\n一筐只練一件事，打完回中間，十顆就換邊。\n\n你上次用發球機，腳有動嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -267,5 +278,10 @@
    "有變化的練習，過一段時間以後比一直打一樣的準",
    "Oliveira, Menayo & Fuentes-García 2024, Applied Sciences 14(8):3287（正拍上網球，p = 0.041）；影片只說換邊，沒有說數字"
   ]
- ]
+ ],
+ "zh": "a12343fe8fa99312cf67bcb2f750d534b994ba30",
+ "en": {
+  "title": "100 balls from the machine. No better?",
+  "ig": "A ball machine is a copy machine 🖨️ Stand still for 100 balls and it prints 100 of you standing still. One basket, one skill. Back to the middle after every hit. Ten balls, rest 20 seconds, switch sides."
+ }
 }
