@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Your hat falls off. Does the point count?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     225,
     339
-   ]
+   ],
+   "en": "He's back for his hat again."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     235,
     335
-   ]
+   ],
+   "en": "He drops it on court every week."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     226,
     338
-   ]
+   ],
+   "en": "First time: an accident."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     89,
     345
-   ]
+   ],
+   "en": "They call stop, you replay the point."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "Second time: whatever you drop,"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     231,
     339
-   ]
+   ],
+   "en": "they call stop, and you lose the point."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "You dropped it, so you can't call stop."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     225,
     343
-   ]
+   ],
+   "en": "Stop to pick it up, and it's their point."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "So don't stuff your pockets."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     225,
     343
-   ]
+   ],
+   "en": "One ball is enough."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     231,
     339
-   ]
+   ],
+   "en": "Try this: ten jumps on the spot."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     226,
     344
-   ]
+   ],
+   "en": "Nothing fell out? Go play."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     225,
     343
-   ]
+   ],
+   "en": "Miss? My hat, please."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     231,
     333
-   ]
+   ],
+   "en": "This one's yours, too. From last week."
   }
  ],
  "labels": [
@@ -339,7 +354,7 @@
    54.79
   ]
  ],
- "ig": "打到一半帽子掉了，這一分還算嗎？🧢\n\n第一次，不是故意的：\n對手可以馬上喊停，這一分重打。\n\n第二次，不管掉的是帽子、球還是毛巾：\n對手喊停，你就輸這一分。\n\n還有一個很多人不知道的：\n自己掉的，自己不能停。你停下來撿，這一分就是他的。\n\n所以口袋不要塞太多，一顆球就夠了。\n\n今天就練：上場前原地跳十下，什麼都沒掉再上場。\n\n這頂，上禮拜也是你的。\n\n你在場上掉過最扯的東西是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
+ "ig": "打到一半帽子掉了，這一分還算嗎？🧢\n\n第一次，不是故意的：\n對手可以馬上喊停，這一分重打。\n\n第二次，不管掉的是帽子、球還是毛巾：\n對手喊停，你就輸這一分。\n\n還有一個很多人不知道的：\n自己掉的，自己不能停。你停下來撿，這一分就是他的。\n\n所以口袋不要塞太多，一顆球就夠了。\n\n今天就練：上場前原地跳十下，什麼都沒掉再上場。\n\n這頂，上禮拜也是你的。\n\n你在場上掉過最扯的東西是什麼？\n\nYour hat falls off mid-point 🧢 First time, your opponent can call stop and you replay it. Second time, you lose the point. And you can't stop for it yourself. What's the oddest thing you've dropped on court?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
  "threads": "帽子掉了，這一分還算嗎？🧢\n\n第一次：對手喊停，重打。\n第二次：對手喊停，你輸這一分。\n自己掉的，自己不能停下來撿。\n\n今天練：上場前原地跳十下，什麼都沒掉再上場。\n\n你在場上掉過最扯的東西是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +373,10 @@
    "原地跳十下、口袋一顆球",
    "練習建議，不是規則"
   ]
- ]
+ ],
+ "zh": "76c7f0d77237e7d6c7e52d5da71a234aa555a8a1",
+ "en": {
+  "title": "Your hat falls off. Does the point count?",
+  "ig": "Your hat falls off mid-point 🧢 First time, your opponent can call stop and you replay it. Second time, you lose the point. And you can't stop for it yourself. What's the oddest thing you've dropped on court?"
+ }
 }

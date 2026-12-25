@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Find 1 to 20. How many seconds?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "從 1 開始，照順序找。",
-   "y": null
+   "y": null,
+   "en": "Start at 1 and find them in order."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 2.25,
    "words": 7,
    "text": "找完，按住看碼錶。",
-   "y": null
+   "y": null,
+   "en": "Done? Hold the screen for your time."
   },
   {
    "t": [
@@ -110,7 +113,8 @@
    "y": [
     232,
     283
-   ]
+   ],
+   "en": "Level one: eight."
   },
   {
    "t": [
@@ -124,7 +128,8 @@
    "y": [
     232,
     283
-   ]
+   ],
+   "en": "Level two: twelve."
   },
   {
    "t": [
@@ -138,7 +143,8 @@
    "y": [
     232,
     283
-   ]
+   ],
+   "en": "Last level: twenty."
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "need": 2.25,
    "words": 7,
    "text": "二十號，在他背上。",
-   "y": null
+   "y": null,
+   "en": "Number 20 was on his back."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "y": [
     394,
     489
-   ]
+   ],
+   "en": "Experts look fewer times, but longer."
   },
   {
    "t": [
@@ -177,7 +185,8 @@
    "y": [
     949,
     1076
-   ]
+   ],
+   "en": "See the whole court, then the open space."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "need": 2.0,
    "words": 6,
    "text": "二十號，下班了。",
-   "y": null
+   "y": null,
+   "en": "Number 20 is done for the day."
   }
  ],
  "labels": [
@@ -281,7 +291,7 @@
    59.0
   ]
  ],
- "ig": "從 1 找到 20，你要幾秒？\n\n三關：8 個、12 個、20 個。\n從 1 開始照順序找，找到最後一個就按住螢幕，碼錶停在幾秒就是你的成績。\n\n第三關，數字會走路。\n（20 號不在地上，很多人找到 19 就卡住了。）\n\n找數字跟打球一樣，不要一格一格掃。\n研究把 42 篇實驗放在一起看：運動高手看的次數比較少，每一次看得比較久。\n雙打的時候也是，先看整片場地，再找空的那一塊。\n\n你找到幾號？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "從 1 找到 20，你要幾秒？\n\n三關：8 個、12 個、20 個。\n從 1 開始照順序找，找到最後一個就按住螢幕，碼錶停在幾秒就是你的成績。\n\n第三關，數字會走路。\n（20 號不在地上，很多人找到 19 就卡住了。）\n\n找數字跟打球一樣，不要一格一格掃。\n研究把 42 篇實驗放在一起看：運動高手看的次數比較少，每一次看得比較久。\n雙打的時候也是，先看整片場地，再找空的那一塊。\n\n你找到幾號？\n\nFind 1 to 20 in order, then hold the screen to stop the clock ⏱️ In the last level, the numbers walk around. If you got stuck at 19, you weren't alone. What number did you reach?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "從 1 找到 20，你要幾秒？\n\n三關，最後一關的數字會走路。\n找到最後一個就點一下停住，看碼錶。\n\n（20 號不在地上。）\n\n你找到幾號？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -300,5 +310,10 @@
    "秒數",
    "第一關 7.2 秒、第二關 10.8 秒、第三關 17.6 秒"
   ]
- ]
+ ],
+ "zh": "d477babcc7261de46a02e9a171b59c52e4f7a4d0",
+ "en": {
+  "title": "Find 1 to 20. How many seconds?",
+  "ig": "Find 1 to 20 in order, then hold the screen to stop the clock ⏱️ In the last level, the numbers walk around. If you got stuck at 19, you weren't alone. What number did you reach?"
+ }
 }
