@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Music stops. Can you grab a chair?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "音樂一停，按住。",
-   "y": null
+   "y": null,
+   "en": "When the music stops, hold."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.25,
    "words": 7,
    "text": "接球，也是用聽的。",
-   "y": null
+   "y": null,
+   "en": "Returning is about listening too."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.0,
    "words": 6,
    "text": "聲音悶，先往前。",
-   "y": null
+   "y": null,
+   "en": "Dull thud: step in."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "聲音脆，先往後。",
-   "y": null
+   "y": null,
+   "en": "Crisp crack: step back."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這是我的位子。",
-   "y": null
+   "y": null,
+   "en": "This seat's taken."
   }
  ],
  "labels": [
@@ -659,7 +665,7 @@
    55.21
   ]
  ],
- "ig": "搶椅子！音樂一停，按住螢幕。聲音要打開。\n\n停在哪一格，上面就是你坐下去的時間，幾秒幾秒寫得很清楚。超過 0.47 秒，位子就被坐走了。\n\n五關：五張椅子、三張、音樂會變慢、假裝停一下，最後一關剩一張椅子。\n最後那張椅子有自己的想法。\n\n小時候玩這個，眼睛看椅子，耳朵聽音樂。接球也一樣，不是只有用看的。對手打到球的聲音悶悶的，球常常比較短，先往前一步；聲音很脆很大聲，球常常比較深，先往後一步。\n\n今天就練：對打的時候，聽到對手擊球那一聲，在心裡先說「前」或「後」。\n\n你幾秒坐下？以前班上最會搶的那個，也傳給他。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "搶椅子！音樂一停，按住螢幕。聲音要打開。\n\n停在哪一格，上面就是你坐下去的時間，幾秒幾秒寫得很清楚。超過 0.47 秒，位子就被坐走了。\n\n五關：五張椅子、三張、音樂會變慢、假裝停一下，最後一關剩一張椅子。\n最後那張椅子有自己的想法。\n\n小時候玩這個，眼睛看椅子，耳朵聽音樂。接球也一樣，不是只有用看的。對手打到球的聲音悶悶的，球常常比較短，先往前一步；聲音很脆很大聲，球常常比較深，先往後一步。\n\n今天就練：對打的時候，聽到對手擊球那一聲，在心裡先說「前」或「後」。\n\n你幾秒坐下？以前班上最會搶的那個，也傳給他。\n\nMusical chairs! Turn the sound on and hold the screen when the music stops. It shows how many seconds you took; after 0.47 the chair is gone 🪑\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "搶椅子！聲音打開，音樂一停就按住螢幕，上面就是你坐下去的時間。\n\n超過 0.47 秒，位子就沒了。\n\n第四關會假裝停。第五關那張椅子有自己的想法。\n\n你幾秒坐下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -678,5 +684,10 @@
    "這是我的位子",
    "劇情"
   ]
- ]
+ ],
+ "zh": "72789a619500c7469238f1d3a8d286e9924c8d85",
+ "en": {
+  "title": "Music stops. Can you grab a chair?",
+  "ig": "Musical chairs! Turn the sound on and hold the screen when the music stops. It shows how many seconds you took; after 0.47 the chair is gone 🪑"
+ }
 }
