@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Eyes closed, one leg. How long can you go?"
   },
   {
    "t": [
@@ -97,7 +98,8 @@
    "need": 2.75,
    "words": 9,
    "text": "旁邊要有東西可以扶。",
-   "y": null
+   "y": null,
+   "en": "Stand next to something you can hold."
   },
   {
    "t": [
@@ -108,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "抬一隻腳，站穩。",
-   "y": null
+   "y": null,
+   "en": "Lift one foot. Get steady."
   },
   {
    "t": [
@@ -119,7 +122,8 @@
    "need": 2.5,
    "words": 8,
    "text": "閉眼，聽到鑼再張開。",
-   "y": null
+   "y": null,
+   "en": "Close your eyes until you hear the gong."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你撐了幾秒？",
-   "y": null
+   "y": null,
+   "en": "How long did you last?"
   },
   {
    "t": [
@@ -141,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "平均，都不到十秒。",
-   "y": null
+   "y": null,
+   "en": "On average, under ten seconds."
   },
   {
    "t": [
@@ -152,7 +158,8 @@
    "need": 2.75,
    "words": 9,
    "text": "站得穩，眼睛也有幫忙。",
-   "y": null
+   "y": null,
+   "en": "Your eyes help you balance too."
   },
   {
    "t": [
@@ -163,7 +170,8 @@
    "need": 2.0,
    "words": 6,
    "text": "打球，頭不要晃。",
-   "y": null
+   "y": null,
+   "en": "In tennis, keep your head still."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我平常，就這樣睡。",
-   "y": null
+   "y": null,
+   "en": "This is how I sleep."
   }
  ],
  "labels": [
@@ -461,7 +470,7 @@
    57.08
   ]
  ],
- "ig": "閉眼單腳站，你撐得了幾秒？旁邊先找一面牆或一張桌子可以扶。\n\n1. 抬一隻腳，先站穩\n2. 閉起眼睛，聽到鑼聲再張開\n3. 影片真的陪你數三十秒，每一秒叩一聲\n站不穩就把腳放下來，不要硬撐。\n\n有人量過五百多個健康的大人，閉眼平均：18～39 歲 9.4 秒，40 多歲 7.3 秒，50 多歲 4.8 秒，60 多歲 2.8 秒，70 多歲 2 秒。所以幾秒就放腳很正常。\n\n眼睛張開的時候，身體會拿看到的東西來對準；一閉上，就少了一個幫手。\n\n打球也一樣，頭一直晃，眼睛抓不住，身體就站不穩。擊球的時候頭先穩住。\n\n你撐了幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "閉眼單腳站，你撐得了幾秒？旁邊先找一面牆或一張桌子可以扶。\n\n1. 抬一隻腳，先站穩\n2. 閉起眼睛，聽到鑼聲再張開\n3. 影片真的陪你數三十秒，每一秒叩一聲\n站不穩就把腳放下來，不要硬撐。\n\n有人量過五百多個健康的大人，閉眼平均：18～39 歲 9.4 秒，40 多歲 7.3 秒，50 多歲 4.8 秒，60 多歲 2.8 秒，70 多歲 2 秒。所以幾秒就放腳很正常。\n\n眼睛張開的時候，身體會拿看到的東西來對準；一閉上，就少了一個幫手。\n\n打球也一樣，頭一直晃，眼睛抓不住，身體就站不穩。擊球的時候頭先穩住。\n\n你撐了幾秒？\n\nStand on one leg with your eyes closed. The average adult under 40 lasts 9.4 seconds. Stay near a wall, and put your foot down if you wobble 🦢\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "閉眼單腳站，你撐得了幾秒？旁邊要有東西可以扶。\n\n影片陪你數三十秒。18～39 歲平均 9.4 秒，50 多歲 4.8 秒。\n\n站得穩，眼睛也有在幫忙。打球的時候頭不要晃。\n\n你撐了幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -484,5 +493,9 @@
    "大家掉進水裡的秒數、鵝",
    "劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "Eyes closed, one leg. How long can you go?",
+  "ig": "Stand on one leg with your eyes closed. The average adult under 40 lasts 9.4 seconds. Stay near a wall, and put your foot down if you wobble 🦢"
+ }
 }

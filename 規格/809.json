@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Rock paper scissors, but lose on purpose"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "用手，真的跟他出。",
-   "y": null
+   "y": null,
+   "en": "Use your real hand and play him."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，要贏他。",
-   "y": null
+   "y": null,
+   "en": "Level one: beat him."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，要平手。",
-   "y": null
+   "y": null,
+   "en": "Level two: tie."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，故意輸。",
-   "y": null
+   "y": null,
+   "en": "Level three: lose on purpose."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.5,
    "words": 8,
    "text": "綠燈要贏，紅燈要輸。",
-   "y": null
+   "y": null,
+   "en": "Green means win. Red means lose."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，越來越快。",
-   "y": null
+   "y": null,
+   "en": "Last level: faster and faster."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球來了才想，就晚了。",
-   "y": null
+   "y": null,
+   "en": "Deciding when it arrives is too late."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先決定：這球打斜線。",
-   "y": null
+   "y": null,
+   "en": "Decide first: I'm going crosscourt."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 3,
    "text": "你贏了。",
-   "y": null
+   "y": null,
+   "en": "You win."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 5,
    "text": "所以你輸了。",
-   "y": null
+   "y": null,
+   "en": "So you lose."
   }
  ],
  "labels": [
@@ -519,7 +530,7 @@
    51.67
   ]
  ],
- "ig": "跟他猜拳，但是這次你要「故意輸」。✊✌️🖐\n\n用手真的出，不要只用眼睛看。\n第一關 要贏\n第二關 要平手\n第三關 故意輸\n第四關 綠燈要贏、紅燈要輸\n最後一關 越來越快\n\n故意輸比贏還難，因為你的手從小就只會贏。要先忍住，再想相反的。\n\n接發球也是這樣：球來了才在想「斜線還是直線」，一定來不及。\n他拋球以前就先決定：這一球打斜線。只剩一件事要做，手就快了。\n\n你最多連對幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #猜拳",
+ "ig": "跟他猜拳，但是這次你要「故意輸」。✊✌️🖐\n\n用手真的出，不要只用眼睛看。\n第一關 要贏\n第二關 要平手\n第三關 故意輸\n第四關 綠燈要贏、紅燈要輸\n最後一關 越來越快\n\n故意輸比贏還難，因為你的手從小就只會贏。要先忍住，再想相反的。\n\n接發球也是這樣：球來了才在想「斜線還是直線」，一定來不及。\n他拋球以前就先決定：這一球打斜線。只剩一件事要做，手就快了。\n\n你最多連對幾個？\n\nLosing on purpose is harder than winning, because your hand only knows how to win. On your return, pick crosscourt before the serve and your hands get faster ✊\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #猜拳",
  "threads": "跟他猜拳，這次你要故意輸。\n\n用手真的出。前兩關很簡單，第三關開始手會不聽話。\n\n最後一關又快，又會換規則。\n\n（我第三關就開始亂出。）\n\n你最多連對幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -538,5 +549,9 @@
    "你贏了所以你輸了",
    "劇情：最後一關的規則是要輸"
   ]
- ]
+ ],
+ "en": {
+  "title": "Rock paper scissors, but lose on purpose",
+  "ig": "Losing on purpose is harder than winning, because your hand only knows how to win. On your return, pick crosscourt before the serve and your hands get faster ✊"
+ }
 }

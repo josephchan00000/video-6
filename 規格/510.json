@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you reach over the net to hit?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "No reaching in before it drops."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "You hit it while it's still on their side:"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "No. Their point."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1407,
     1485
-   ]
+   ],
+   "en": "You hit it on your side, then swing over:"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "That's fine."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1407,
     1485
-   ]
+   ],
+   "en": "It bounces on your side, then spins back:"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "You may reach over and hit it."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "But never touch the net."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Just remember one thing:"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "The ball crosses first, then your hand."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "…two cans."
   }
  ],
  "labels": [
@@ -288,7 +300,7 @@
    47.42
   ]
  ],
- "ig": "手伸過網子打球，到底算不算犯規？三種情況：\n\n1. 球還在他那邊，你就伸過去打：不行，這分他的。\n2. 球過來你這邊才打，拍子順勢過去：可以。\n3. 球在你這邊彈過，又自己轉回他那邊：可以伸過去打。\n\n三種都一樣：這一分還沒結束，身體、衣服、球拍都不能碰到網子。\n\n記一句就好：球先過來，手才過去。\n（規則寫在 ITF 網球規則第 24、25 條。）\n\n你有看過第三種嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "手伸過網子打球，到底算不算犯規？三種情況：\n\n1. 球還在他那邊，你就伸過去打：不行，這分他的。\n2. 球過來你這邊才打，拍子順勢過去：可以。\n3. 球在你這邊彈過，又自己轉回他那邊：可以伸過去打。\n\n三種都一樣：這一分還沒結束，身體、衣服、球拍都不能碰到網子。\n\n記一句就好：球先過來，手才過去。\n（規則寫在 ITF 網球規則第 24、25 條。）\n\n你有看過第三種嗎？\n\nReaching over the net: foul or fair? Three cases and one simple rule. The ball crosses first, then your hand can follow 🥫\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "手伸過網子打球，算不算犯規？\n\n球還沒過來就打：不行。\n過來才打，拍子順勢過去：可以。\n球彈過你這邊又自己轉回去：可以伸過去打。\n\n跟自動販賣機一樣，掉下來了才能拿。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -307,5 +319,9 @@
    "比分進行中碰到網子，失分",
    "ITF 第 24 條 g 款"
   ]
- ]
+ ],
+ "en": {
+  "title": "Can you reach over the net to hit?",
+  "ig": "Reaching over the net: foul or fair? Three cases and one simple rule. The ball crosses first, then your hand can follow 🥫"
+ }
 }
