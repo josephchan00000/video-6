@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Left on read? Hold to draw why"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "按住螢幕，抽一個理由。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen. Draw a reason."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "下一個，喜歡的人。",
-   "y": null
+   "y": null,
+   "en": "Next: your crush."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一個，你的球友。",
-   "y": null
+   "y": null,
+   "en": "Last one: your tennis buddy."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.75,
    "words": 9,
    "text": "等不到，先做自己的事。",
-   "y": null
+   "y": null,
+   "en": "No reply? Do your own thing."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 3.0,
    "words": 10,
    "text": "對手慢慢來，你就擦擦手。",
-   "y": null
+   "y": null,
+   "en": "If they stall, dry your hands."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他還在打字。",
-   "y": null
+   "y": null,
+   "en": "He's still typing."
   }
  ],
  "labels": [
@@ -251,7 +258,7 @@
    50.0
   ]
  ],
- "ig": "他為什麼已讀不回？按住螢幕，抽一個理由。\n\n三輪：好朋友、喜歡的人、你的球友。每一輪都有十二個理由，同一個理由，偵探給你的話也不一樣。\n\n等不到回覆的時候，先去做自己的事。打球也是：對手慢慢來，你就去擦擦手、喝口水，想好下一球要打哪裡，不要站在那邊跟著急。\n\n偵探等到天亮，他還在打字。\n\n你抽到哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #已讀不回 #網球教學",
+ "ig": "他為什麼已讀不回？按住螢幕，抽一個理由。\n\n三輪：好朋友、喜歡的人、你的球友。每一輪都有十二個理由，同一個理由，偵探給你的話也不一樣。\n\n等不到回覆的時候，先去做自己的事。打球也是：對手慢慢來，你就去擦擦手、喝口水，想好下一球要打哪裡，不要站在那邊跟著急。\n\n偵探等到天亮，他還在打字。\n\n你抽到哪一個？\n\nLeft on read? Hold the screen and draw the reason 🕵️ Three rounds: your best friend, your crush, your tennis buddy.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #已讀不回 #網球教學",
  "threads": "他為什麼已讀不回？按住螢幕抽一個理由。\n\n我抽到「他在想要回哈，還是回哈哈」。\n\n你抽到哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -266,5 +273,10 @@
    "已讀不回的理由",
    "全部是開玩笑，沒有引用任何人的對話"
   ]
- ]
+ ],
+ "zh": "72789a619500c7469238f1d3a8d286e9924c8d85",
+ "en": {
+  "title": "Left on read? Hold to draw why",
+  "ig": "Left on read? Hold the screen and draw the reason 🕵️ Three rounds: your best friend, your crush, your tennis buddy."
+ }
 }
