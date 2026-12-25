@@ -55,7 +55,7 @@
     1240,
     1560
    ],
-   "en": "Human cannonball. Aim at the bullseye!"
+   "en": "You fire the human cannonball. Ready?"
   },
   {
    "t": [
@@ -67,7 +67,7 @@
    "words": 9,
    "text": "看準那一格，按住螢幕。",
    "y": null,
-   "en": "Hold the screen right on target."
+   "en": "Ring on the bullseye? Hold the screen."
   },
   {
    "t": [
@@ -134,7 +134,7 @@
    "words": 5,
    "text": "球一直出界？",
    "y": null,
-   "en": "Keep hitting long?"
+   "en": "Shots keep going out?"
   },
   {
    "t": [
@@ -182,7 +182,7 @@
    "words": 7,
    "text": "「我還沒戴安全帽。」",
    "y": null,
-   "en": "\"I didn't have my helmet on.\""
+   "en": "\"I didn't have my helmet on yet.\""
   }
  ],
  "labels": [
@@ -367,7 +367,7 @@
    57.29
   ]
  ],
- "ig": "馬戲團缺一個會喊「發射」的人，就是你。\n\n砲管上下晃，圈圈剛好套住紅心那一格，按住螢幕。\n沒對準，他就掉進水池。\n\n五關越來越遠，第三關虛線只剩一半，第四關會停一下，\n最後一關他一直說「等一下」。\n\n每一次都是照真的拋物線飛的，角度差一點點，落點就差很多。\n打球也一樣：球一直出界，先把拍面關一點點，不要先改力氣。\n\n你按到幾分？有把他送進網子嗎？\n\nThe circus needs someone to shout \"fire,\" and that's you 🎪 Hold the screen when the ring sits on the bullseye. Hitting long in tennis? Close the racket face a little before you take power off.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "馬戲團缺一個會喊「發射」的人，就是你。\n\n砲管上下晃，圈圈剛好套住紅心那一格，按住螢幕。\n沒對準，他就掉進水池。\n\n五關越來越遠，第三關虛線只剩一半，第四關會停一下，\n最後一關他一直說「等一下」。\n\n每一次都是照真的拋物線飛的，角度差一點點，落點就差很多。\n打球也一樣：球一直出界，先把拍面關一點點，不要先改力氣。\n\n你按到幾分？有把他送進網子嗎？\n\nThe circus needs someone to shout \"Fire!\" and it's you. Hold the screen the moment the ring lands on the bullseye 🎯 Shots flying out in tennis? Close the racket face a little before you change your power.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "馬戲團缺一個會喊「發射」的人，就是你。\n\n圈圈剛好套住紅心那一格，按住螢幕。沒對準，他就掉進水池。\n最後一關他一直說「等一下」。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -389,7 +389,7 @@
  ],
  "zh": "7df65a63c66fcc58b5556111c62bc8764913da6b",
  "en": {
-  "title": "Human cannonball. Aim at the bullseye!",
-  "ig": "The circus needs someone to shout \"fire,\" and that's you 🎪 Hold the screen when the ring sits on the bullseye. Hitting long in tennis? Close the racket face a little before you take power off."
+  "title": "You fire the human cannonball. Ready?",
+  "ig": "The circus needs someone to shout \"Fire!\" and it's you. Hold the screen the moment the ring lands on the bullseye 🎯 Shots flying out in tennis? Close the racket face a little before you change your power."
  }
 }
