@@ -71,7 +71,7 @@
     1240,
     1560
    ],
-   "en": "3 tennis facts. Which one is fake?"
+   "en": "3 tennis facts. Which one is false?"
   },
   {
    "t": [
@@ -83,7 +83,7 @@
    "words": 9,
    "text": "三句話，有一句是假的。",
    "y": null,
-   "en": "Three statements. One of them is false."
+   "en": "Three facts. One of them is false."
   },
   {
    "t": [
@@ -186,7 +186,7 @@
    "words": 8,
    "text": "「第三句，是我媽說的。」",
    "y": null,
-   "en": "\"Number three? My mom said that.\""
+   "en": "\"Number three? My mom told me.\""
   }
  ],
  "labels": [
@@ -397,7 +397,7 @@
    59.29
   ]
  ],
- "ig": "三句話，有一句是假的。哪一句？📺\n\n五關，每一關先選好再看答案。\n\n答案（先玩再看）：\n1. 雙打比單打寬 2.74 公尺\n2. 球彈得最高的是紅土，草地最低\n3. 球還在打的時候，手、球拍、衣服碰到球網，那一分就輸了\n4. 以前的線用的是羊的腸子，後來多半用牛的，沒有用過貓\n5. 最快的發球紀錄是時速 263 公里，高鐵跑 300\n\n其他十句都是真的。\n對，球直接打到對手身上，得分的是你。\n\n球場上常常聽到「大家都這樣說」。\n下次先問一句：是在哪裡看到的？規則、書、還是隔壁場的阿伯？\n\n你答對幾關？\n\nThree statements, one of them false, five rounds 📺 Next time someone on court says \"everybody knows that\", ask where they saw it. The rulebook, or the guy on the next court?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三句話，有一句是假的。哪一句？📺\n\n五關，每一關先選好再看答案。\n\n答案（先玩再看）：\n1. 雙打比單打寬 2.74 公尺\n2. 球彈得最高的是紅土，草地最低\n3. 球還在打的時候，手、球拍、衣服碰到球網，那一分就輸了\n4. 以前的線用的是羊的腸子，後來多半用牛的，沒有用過貓\n5. 最快的發球紀錄是時速 263 公里，高鐵跑 300\n\n其他十句都是真的。\n對，球直接打到對手身上，得分的是你。\n\n球場上常常聽到「大家都這樣說」。\n下次先問一句：是在哪裡看到的？規則、書、還是隔壁場的阿伯？\n\n你答對幾關？\n\nThree tennis facts, and one of them is false 📺 Pick before you see the answer: doubles is wider, clay bounces highest, touching the net costs you the point, strings never came from cats, and a bullet train is faster than any serve. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "三句網球冷知識，有一句是假的。\n\n五關。先選好，再看答案。\n（最後一關，主播自己也不確定。）\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -423,7 +423,7 @@
  ],
  "zh": "7f3d4634132a5f7d444935f5d75e66fb6367c4bf",
  "en": {
-  "title": "3 tennis facts. Which one is fake?",
-  "ig": "Three statements, one of them false, five rounds 📺 Next time someone on court says \"everybody knows that\", ask where they saw it. The rulebook, or the guy on the next court?"
+  "title": "3 tennis facts. Which one is false?",
+  "ig": "Three tennis facts, and one of them is false 📺 Pick before you see the answer: doubles is wider, clay bounces highest, touching the net costs you the point, strings never came from cats, and a bullet train is faster than any serve. How many of the five did you get?"
  }
 }
