@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Up a mountain, why is everything out?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "The train climbs. The air gets thin."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "At sea level: right on the baseline."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "At 2,000 meters, same shot: out."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "Less air, so the ball won't slow down."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "So mountains get their own balls."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Remember: up there, hit ten first,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "add spin, and aim shorter."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "\"The ball went to the next mountain.\""
   }
  ],
  "labels": [
@@ -356,7 +365,7 @@
    40.75
   ]
  ],
- "ig": "到山上打球，一直出界，不一定是你的錯。\n\n山上空氣比較稀，球飛的時候不太會慢下來，彈起來也比較高。\n\n同一拍（時速 100、帶一點上旋）：\n在海邊，剛好落在底線。\n在兩千公尺，會多飛 1.8 公尺左右，直接出界。\n\n所以一千兩百公尺以上的球場，有一種高山專用球，裡面的氣壓比較低，彈起來才不會太高。\n\n上山打球記得：\n一、先打十顆，看看會飛多遠。\n二、多一點上旋，瞄短一點。\n三、問一下球場用的是不是高山球。\n\n你在幾公尺高的地方打過球？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #高山網球 #網球知識",
+ "ig": "到山上打球，一直出界，不一定是你的錯。\n\n山上空氣比較稀，球飛的時候不太會慢下來，彈起來也比較高。\n\n同一拍（時速 100、帶一點上旋）：\n在海邊，剛好落在底線。\n在兩千公尺，會多飛 1.8 公尺左右，直接出界。\n\n所以一千兩百公尺以上的球場，有一種高山專用球，裡面的氣壓比較低，彈起來才不會太高。\n\n上山打球記得：\n一、先打十顆，看看會飛多遠。\n二、多一點上旋，瞄短一點。\n三、問一下球場用的是不是高山球。\n\n你在幾公尺高的地方打過球？\n\nThin air doesn't slow the ball down, so the same shot flies about 1.8 m further at 2,000 meters 🏔️ Hit ten to warm up, add topspin, aim a little shorter.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #高山網球 #網球知識",
  "threads": "到山上打球一直出界？\n\n空氣比較稀，球慢不下來。\n同一拍，在兩千公尺會多飛 1.8 公尺左右。\n\n高山有專用的球。沒有的話，多轉一點、瞄短一點。\n\n你打過最高的球場在哪？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -379,5 +388,10 @@
    "先打十顆、瞄短一點",
    "實用建議，不是研究結果"
   ]
- ]
+ ],
+ "zh": "dfb00f4da17869e59623a4c55be2314769a987a4",
+ "en": {
+  "title": "Up a mountain, why is everything out?",
+  "ig": "Thin air doesn't slow the ball down, so the same shot flies about 1.8 m further at 2,000 meters 🏔️ Hit ten to warm up, add topspin, aim a little shorter."
+ }
 }
