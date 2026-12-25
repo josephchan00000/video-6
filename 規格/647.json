@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A spinning chair. What's in his hand?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他手上，拿著一樣東西。",
-   "y": null
+   "y": null,
+   "en": "He's holding something in his hand."
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他拿什麼？",
-   "y": null
+   "y": null,
+   "en": "What is it?"
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他拿什麼？",
-   "y": null
+   "y": null,
+   "en": "What is it?"
   },
   {
    "t": [
@@ -98,7 +102,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他拿什麼？",
-   "y": null
+   "y": null,
+   "en": "What is it?"
   },
   {
    "t": [
@@ -109,7 +114,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他拿什麼？",
-   "y": null
+   "y": null,
+   "en": "What is it?"
   },
   {
    "t": [
@@ -123,7 +129,8 @@
    "y": [
     358,
     545
-   ]
+   ],
+   "en": "Last level: count the chicks."
   },
   {
    "t": [
@@ -134,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "小雞，出現幾次？",
-   "y": null
+   "y": null,
+   "en": "How many times did they show up?"
   },
   {
    "t": [
@@ -145,7 +153,8 @@
    "need": 1.8,
    "words": 4,
    "text": "答案，三次。",
-   "y": null
+   "y": null,
+   "en": "Three times."
   },
   {
    "t": [
@@ -156,7 +165,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不要跟著他轉。",
-   "y": null
+   "y": null,
+   "en": "Don't spin along with him."
   },
   {
    "t": [
@@ -167,7 +177,8 @@
    "need": 2.75,
    "words": 9,
    "text": "眼睛停在前面，等他來。",
-   "y": null
+   "y": null,
+   "en": "Keep your eyes in front and let him come."
   },
   {
    "t": [
@@ -178,7 +189,8 @@
    "need": 1.8,
    "words": 5,
    "text": "打球也一樣，",
-   "y": null
+   "y": null,
+   "en": "Same in tennis:"
   },
   {
    "t": [
@@ -189,7 +201,8 @@
    "need": 2.75,
    "words": 9,
    "text": "先看球會落地的地方。",
-   "y": null
+   "y": null,
+   "en": "look where the ball will land first."
   },
   {
    "t": [
@@ -200,7 +213,8 @@
    "need": 2.0,
    "words": 6,
    "text": "暈的，是理髮師。",
-   "y": null
+   "y": null,
+   "en": "It's the barber who got dizzy."
   }
  ],
  "labels": [
@@ -298,7 +312,7 @@
    58.17
   ]
  ],
- "ig": "椅子越轉越快，他手上拿什麼？\n\n五關，一關比一關快。\n最後一關不用猜東西，要數小雞。\n\n小訣竅：眼睛不要跟著他轉，停在正前方等他轉過來，就看得清楚。\n\n打球也一樣。厲害的打者不是從頭到尾黏著球，\n他的眼睛會先跳到球要落地的地方，在那裡等球。\n下次接球試試看：對手一打出來，先看球會落在哪裡。\n\n最後暈的不是坐椅子的人，是理髮師。\n\n你過了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "椅子越轉越快，他手上拿什麼？\n\n五關，一關比一關快。\n最後一關不用猜東西，要數小雞。\n\n小訣竅：眼睛不要跟著他轉，停在正前方等他轉過來，就看得清楚。\n\n打球也一樣。厲害的打者不是從頭到尾黏著球，\n他的眼睛會先跳到球要落地的地方，在那裡等球。\n下次接球試試看：對手一打出來，先看球會落在哪裡。\n\n最後暈的不是坐椅子的人，是理髮師。\n\n你過了幾關？\n\nThe chair spins faster and faster. What's he holding? 💈 Tip: don't spin along with him. Keep your eyes in front, wait for him to come around, and it's much clearer. In tennis, good players look ahead to where the ball will land and wait for it there. How many levels did you pass?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "椅子越轉越快，他手上拿什麼？\n\n眼睛不要跟著轉，停在前面等他，就看得到。\n打球也一樣，先看球會落地的地方。\n\n你過了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -313,5 +327,10 @@
    "盯住一個點比較不暈",
    "舞者的「定點」：Schärli 等 2024 Human Movement Science；影片只說看得清楚，不說不會暈"
   ]
- ]
+ ],
+ "zh": "d89c457889ec3d4204182406f57c38565a43d382",
+ "en": {
+  "title": "A spinning chair. What's in his hand?",
+  "ig": "The chair spins faster and faster. What's he holding? 💈 Tip: don't spin along with him. Keep your eyes in front, wait for him to come around, and it's much clearer. In tennis, good players look ahead to where the ball will land and wait for it there. How many levels did you pass?"
+ }
 }
