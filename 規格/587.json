@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "On the line, no umpire. Who calls it?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "No seller. You pay on your honor."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Same in tennis: you call your own side."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Not sure? Then it's in."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "You missed, then called it? Too late."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Call it the moment it lands."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Today: say something on every ball,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "even when it's in: \"Good!\""
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1378,
     1484
-   ]
+   ],
+   "en": "\"Please take your own change.\""
   }
  ],
  "labels": [
@@ -363,7 +372,7 @@
    41.25
   ]
  ],
- "ig": "沒有裁判的網球，就像路邊沒有老闆的菜攤，全部靠良心。\n\n三條規矩，全世界的業餘比賽都一樣：\n一、自己這一邊，自己喊。對手那邊由對手喊。\n二、看不清楚，就算進。只要有一點碰到線，就是進。\n三、要喊就馬上喊，還要讓對手聽得到。先打回去，打壞了才說出界，太晚了。\n\n喊錯了怎麼辦？發現自己喊錯，就大方改過來。\n\n今天就練：練球時每一球都出聲，出界喊出界，進的也喊一聲好球。\n\n你遇過最誇張的喊界是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #業餘比賽",
+ "ig": "沒有裁判的網球，就像路邊沒有老闆的菜攤，全部靠良心。\n\n三條規矩，全世界的業餘比賽都一樣：\n一、自己這一邊，自己喊。對手那邊由對手喊。\n二、看不清楚，就算進。只要有一點碰到線，就是進。\n三、要喊就馬上喊，還要讓對手聽得到。先打回去，打壞了才說出界，太晚了。\n\n喊錯了怎麼辦？發現自己喊錯，就大方改過來。\n\n今天就練：練球時每一球都出聲，出界喊出界，進的也喊一聲好球。\n\n你遇過最誇張的喊界是什麼？\n\nNo umpire? It works like a roadside stand with no seller: on your honor. Call your own side, call it right away, and if you're not sure, it's in 🍊\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #業餘比賽",
  "threads": "沒有裁判，壓線球誰說了算？\n\n自己這邊自己喊。\n看不清楚，就算進。\n要喊就馬上喊，打壞了才喊就太晚了。\n\n你遇過最誇張的喊界是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +395,10 @@
    "碰到線就是進",
    "ITF 網球規則第 12 條"
   ]
- ]
+ ],
+ "zh": "76c7f0d77237e7d6c7e52d5da71a234aa555a8a1",
+ "en": {
+  "title": "On the line, no umpire. Who calls it?",
+  "ig": "No umpire? It works like a roadside stand with no seller: on your honor. Call your own side, call it right away, and if you're not sure, it's in 🍊"
+ }
 }
