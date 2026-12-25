@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Calling the score: whose comes first?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Nobody's been calling the score…"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "So what's the score?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     349,
     1480
-   ]
+   ],
+   "en": "The server calls it."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Your own score first,"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "then your opponent's."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Thirty-fifteen."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Fifteen-forty."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Same score: thirty-all."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1372,
     1476
-   ]
+   ],
+   "en": "Every point, call it, then serve."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "It counts if the other side hears it."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "One thirty-fifteen,"
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "for here."
   }
  ],
  "labels": [
@@ -302,7 +315,7 @@
    40.75
   ]
  ],
- "ig": "打到一半，兩個人對看：\n「現在幾比幾？」🍔\n\n自己打球沒有裁判，分數要靠人報。\n規則很簡單：\n\n① 發球的人負責報\n② 先講自己的，再講對手的\n③ 每一分發球前都報，大聲到對面聽得到\n\n跟著念：\n我兩分、你一分 → 三十比十五\n我一分、你三分 → 十五比四十\n一樣多 → 三十平\n\n像點餐一樣複誦一次，就不會送錯。\n\n你打球有沒有吵過分數？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
+ "ig": "打到一半，兩個人對看：\n「現在幾比幾？」🍔\n\n自己打球沒有裁判，分數要靠人報。\n規則很簡單：\n\n① 發球的人負責報\n② 先講自己的，再講對手的\n③ 每一分發球前都報，大聲到對面聽得到\n\n跟著念：\n我兩分、你一分 → 三十比十五\n我一分、你三分 → 十五比四十\n一樣多 → 三十平\n\n像點餐一樣複誦一次，就不會送錯。\n\n你打球有沒有吵過分數？\n\nNo umpire? The server calls the score: your own first, then your opponent's, before every single point 🍔 Loud enough for the other side to hear, like repeating an order.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
  "threads": "網球報分，先講誰的？\n\n發球的人報，先講自己的，再講對手的。\n每一分都報，像點餐複誦一樣。\n\n「三十比十五，內用。」\n\n你們球場誰最會忘記分數？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -317,5 +330,10 @@
    "15、30、40、同分叫平",
    "USTA〈Scoring Points & Tennis Sets〉：1 分 15、2 分 30、3 分 40，同分 All"
   ]
- ]
+ ],
+ "zh": "9615b63f2bb1e0214ee859f28ed1bf65277b8ed0",
+ "en": {
+  "title": "Calling the score: whose comes first?",
+  "ig": "No umpire? The server calls the score: your own first, then your opponent's, before every single point 🍔 Loud enough for the other side to hear, like repeating an order."
+ }
 }

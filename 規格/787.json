@@ -86,7 +86,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Bad acting, tennis words. Can you guess?"
   },
   {
    "t": [
@@ -97,7 +98,8 @@
    "need": 2.75,
    "words": 9,
    "text": "照字面演，猜網球術語。",
-   "y": null
+   "y": null,
+   "en": "Literal Chinese. Guess the tennis word."
   },
   {
    "t": [
@@ -111,7 +113,8 @@
    "y": [
     221,
     406
-   ]
+   ],
+   "en": "Slice: cut down, and the ball floats."
   },
   {
    "t": [
@@ -122,7 +125,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第二題。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -136,7 +140,8 @@
    "y": [
     176,
     451
-   ]
+   ],
+   "en": "Smash: hit it down from overhead."
   },
   {
    "t": [
@@ -147,7 +152,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第三題。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -161,7 +167,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "Who goes there?"
   },
   {
    "t": [
@@ -175,7 +182,8 @@
    "y": [
     207,
     420
-   ]
+   ],
+   "en": "Passing shot: hit it past him."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第四題。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     221,
     406
-   ]
+   ],
+   "en": "Topspin drive: brush up through the ball."
   },
   {
    "t": [
@@ -211,7 +221,8 @@
    "need": 1.8,
    "words": 4,
    "text": "最後一題。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -225,7 +236,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "…Sorry."
   },
   {
    "t": [
@@ -239,7 +251,8 @@
    "y": [
     176,
     451
-   ]
+   ],
+   "en": "Break: you win the game he serves."
   },
   {
    "t": [
@@ -250,7 +263,8 @@
    "need": 3.0,
    "words": 10,
    "text": "職業男子，五局才破一次。",
-   "y": null
+   "y": null,
+   "en": "Pro men: one break in five games."
   },
   {
    "t": [
@@ -261,7 +275,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我本來有頭髮。",
-   "y": null
+   "y": null,
+   "en": "I used to have hair."
   }
  ],
  "labels": [
@@ -325,7 +340,7 @@
    52.38
   ]
  ],
- "ig": "照字面演給你看，你猜得到是哪個網球術語嗎？🎾\n\n一題三秒，答案出來馬上打一球真的給你看：\n\n1. 切球：拍子由上往下削，球會慢慢飄，彈起來很低。\n2. 高壓球：球從頭上往下打，像發球一樣。\n3. 穿越球：對手上網的時候，從他旁邊打過去。\n4. 抽球：拍子由下往上刷，球過網以後往下掉。\n5. 破發：對手發球的那一局，被你贏走了。\n\n發球的人比較占便宜，所以破發很難：四大滿貫的男子比賽，大概五局才破一次，女子大概三局一次。\n\n（頭髮不是這樣破的。）\n\n你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球術語",
+ "ig": "照字面演給你看，你猜得到是哪個網球術語嗎？🎾\n\n一題三秒，答案出來馬上打一球真的給你看：\n\n1. 切球：拍子由上往下削，球會慢慢飄，彈起來很低。\n2. 高壓球：球從頭上往下打，像發球一樣。\n3. 穿越球：對手上網的時候，從他旁邊打過去。\n4. 抽球：拍子由下往上刷，球過網以後往下掉。\n5. 破發：對手發球的那一局，被你贏走了。\n\n發球的人比較占便宜，所以破發很難：四大滿貫的男子比賽，大概五局才破一次，女子大概三局一次。\n\n（頭髮不是這樣破的。）\n\n你猜對幾題？\n\nIn Chinese, a slice is a \"cut ball\", a smash is a \"high-voltage ball\", a passing shot sounds like \"time travel\", and a break of serve sounds like \"broken hair\" 🥚 (That's not how he lost it.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球術語",
  "threads": "看怪咖演網球術語，猜得到嗎？\n\n照字面演，一題三秒。\n\n第一題有人在切菜。\n最後一題有人的頭髮破了。\n\n你猜對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -344,5 +359,10 @@
    "頭髮破了、時光機、高壓電",
    "劇情"
   ]
- ]
+ ],
+ "zh": "9615b63f2bb1e0214ee859f28ed1bf65277b8ed0",
+ "en": {
+  "title": "Bad acting, tennis words. Can you guess?",
+  "ig": "In Chinese, a slice is a \"cut ball\", a smash is a \"high-voltage ball\", a passing shot sounds like \"time travel\", and a break of serve sounds like \"broken hair\" 🥚 (That's not how he lost it.)"
+ }
 }

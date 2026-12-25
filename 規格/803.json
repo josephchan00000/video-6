@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How many boxes are there?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "後面的，也要算。",
-   "y": null
+   "y": null,
+   "en": "Count the ones in back, too."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你一直看著球。",
-   "y": null
+   "y": null,
+   "en": "You kept staring at the ball."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "空的那邊，一直都在。",
-   "y": null
+   "y": null,
+   "en": "The open side was there all along."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我不是箱子。",
-   "y": null
+   "y": null,
+   "en": "I'm not a box."
   }
  ],
  "labels": [
@@ -259,7 +264,7 @@
    56.67
   ]
  ],
- "ig": "這一堆箱子，一共有幾個？藏在後面的也要算。\n\n一共五關，最後一關請把每一個箱子都看清楚。\n\n我本來很有自信，第三關開始就跟旁邊的人吵起來了。\n\n看不到的還是在那裡，打球也一樣。大家都盯著球看，球過去就打回對手身上，結果他旁邊空了一大塊，從頭到尾都空著。\n\n今天就練：跟朋友對打，每次要打之前，先在心裡說「左」或「右」，說的是他旁邊比較空的那一邊。先不用真的打過去，連續說對十次就好。\n\n第五關你算幾個？算二十三的，請回去看右邊那一個。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #數箱子",
+ "ig": "這一堆箱子，一共有幾個？藏在後面的也要算。\n\n一共五關，最後一關請把每一個箱子都看清楚。\n\n我本來很有自信，第三關開始就跟旁邊的人吵起來了。\n\n看不到的還是在那裡，打球也一樣。大家都盯著球看，球過去就打回對手身上，結果他旁邊空了一大塊，從頭到尾都空著。\n\n今天就練：跟朋友對打，每次要打之前，先在心裡說「左」或「右」，說的是他旁邊比較空的那一邊。先不用真的打過去，連續說對十次就好。\n\n第五關你算幾個？算二十三的，請回去看右邊那一個。\n\nHow many boxes, including the ones you can't see? 📦 Tennis hides things too: everyone stares at the ball, and nobody notices the open side next to the opponent.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #數箱子",
  "threads": "這一堆箱子，一共有幾個？藏在後面的也要算。\n\n第五關算出二十三的人，請再看一次右邊那一個。\n\n打球也一樣：大家都盯著球，對手旁邊空了一大塊，一直都在那裡。\n\n你在第幾關開始吵架？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -278,5 +283,10 @@
    "我不是箱子",
    "劇情"
   ]
- ]
+ ],
+ "zh": "64576ed34fbe5211a767cfb5ea96e9183634a395",
+ "en": {
+  "title": "How many boxes are there?",
+  "ig": "How many boxes, including the ones you can't see? 📦 Tennis hides things too: everyone stares at the ball, and nobody notices the open side next to the opponent."
+ }
 }
