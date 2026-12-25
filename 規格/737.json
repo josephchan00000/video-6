@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Third ring just ended? Press!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第三聲剛響完，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when the third ring ends."
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，業餘。",
-   "y": null
+   "y": null,
+   "en": "Round 1: Rookie."
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，校隊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: Varsity."
   },
   {
    "t": [
@@ -98,7 +102,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，職業。",
-   "y": null
+   "y": null,
+   "en": "Round 3: Pro."
   },
   {
    "t": [
@@ -109,7 +114,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，冠軍。",
-   "y": null
+   "y": null,
+   "en": "Round 4: Champion."
   },
   {
    "t": [
@@ -120,7 +126,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，外星人。",
-   "y": null
+   "y": null,
+   "en": "Final round: Alien."
   },
   {
    "t": [
@@ -134,7 +141,8 @@
    "y": [
     317,
     522
-   ]
+   ],
+   "en": "Too early or too late: both are hard."
   },
   {
    "t": [
@@ -145,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "升到腰，再打。",
-   "y": null
+   "y": null,
+   "en": "Waist high, then hit."
   },
   {
    "t": [
@@ -156,7 +165,8 @@
    "need": 1.8,
    "words": 1,
    "text": "喂？",
-   "y": null
+   "y": null,
+   "en": "Hello?"
   },
   {
    "t": [
@@ -167,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……打錯了。",
-   "y": null
+   "y": null,
+   "en": "...Wrong number."
   }
  ],
  "labels": [
@@ -481,7 +492,7 @@
    51.62
   ]
  ],
- "ig": "媽媽說：電話不要一響就接，也不要讓人家等。☎️\n\n玩法：\n1. 數三聲，第三聲剛響完、手剛好握住話筒那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n小心手機跟門鈴一起響，看紅色那支就好。最後一關，接起來你會後悔。\n\n打球也有「太早」和「太晚」。球剛落地就打，太低；等它掉下來才打，沒力。\n等球彈起來、升到腰，再打。那個高度最好出力，也最好控制。\n\n截圖給朋友看，你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "媽媽說：電話不要一響就接，也不要讓人家等。☎️\n\n玩法：\n1. 數三聲，第三聲剛響完、手剛好握住話筒那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n小心手機跟門鈴一起響，看紅色那支就好。最後一關，接起來你會後悔。\n\n打球也有「太早」和「太晚」。球剛落地就打，太低；等它掉下來才打，沒力。\n等球彈起來、升到腰，再打。那個高度最好出力，也最好控制。\n\n截圖給朋友看，你最高幾分？\n\nMom's rule: never pick up on the first ring, and never keep people waiting. ☎️ Count three rings and hold the screen the moment the third one ends. Your score is on the frame. In tennis there's a \"too early\" and a \"too late\" as well: let the ball rise to your waist, then hit. In the last round, you'll be sorry you picked up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "媽媽說：電話不要一響就接，也不要讓人家等。☎️\n\n第三聲剛響完那一格，點一下畫面讓它停，上面就寫你幾分。\n\n最後一關，接起來你會後悔。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -500,5 +511,10 @@
    "推銷、打錯電話",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c148aa3135be54d8b82e31dbb82e622c5b6f0814",
+ "en": {
+  "title": "Third ring just ended? Press!",
+  "ig": "Mom's rule: never pick up on the first ring, and never keep people waiting. ☎️ Count three rings and hold the screen the moment the third one ends. Your score is on the frame. In tennis there's a \"too early\" and a \"too late\" as well: let the ball rise to your waist, then hit. In the last round, you'll be sorry you picked up."
+ }
 }
