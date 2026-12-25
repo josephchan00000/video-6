@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "2, 4, 8, 16. What number is next?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看背號，猜下一個。",
-   "y": null
+   "y": null,
+   "en": "Read the jerseys. Guess the next one."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手發球，也有規律。",
-   "y": null
+   "y": null,
+   "en": "Opponents serve in patterns, too."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.75,
    "words": 9,
    "text": "重要分發哪邊，記下來。",
-   "y": null
+   "y": null,
+   "en": "Note where they serve on big points."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 3.0,
    "words": 10,
    "text": "不好意思，我是來修燈的。",
-   "y": null
+   "y": null,
+   "en": "Sorry, I'm just here to fix the light."
   }
  ],
  "labels": [
@@ -309,7 +314,7 @@
    58.71
   ]
  ],
- "ig": "2、4、8、16，下一件球衣是幾號？\n\n五個人走進球場，前面四個的背號有規律。每一關倒數三下，先選好再看答案。\n\n第四關不是數學題，會打網球的人一秒就懂。第五關你一定算得對，可是他穿反了。\n\n對手發球也有規律。每次 30比40 的時候他都發外角，你記下來，下一次就先站過去一點。連很會打的人都沒辦法真的隨便亂發。\n\n天花板那盞燈一直在閃，你有發現嗎？\n\n第五關你選幾號？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "2、4、8、16，下一件球衣是幾號？\n\n五個人走進球場，前面四個的背號有規律。每一關倒數三下，先選好再看答案。\n\n第四關不是數學題，會打網球的人一秒就懂。第五關你一定算得對，可是他穿反了。\n\n對手發球也有規律。每次 30比40 的時候他都發外角，你記下來，下一次就先站過去一點。連很會打的人都沒辦法真的隨便亂發。\n\n天花板那盞燈一直在閃，你有發現嗎？\n\n第五關你選幾號？\n\n2, 4, 8, 16. What's the next jersey? The fourth one isn't math, and the fifth is on upside down 🔢 Opponents have patterns, too. Remember where they serve at 30-40, and take a step that way next time.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "下一件球衣是幾號？五關，越後面越難。\n\n第四關不是數學題。第五關算對也沒有用，因為他穿反了。\n\n對手發球也有規律，重要分他發哪邊，記下來。\n\n你算對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -332,5 +337,10 @@
    "修燈",
    "劇情：那盞燈從第一關就在閃"
   ]
- ]
+ ],
+ "zh": "d806f7a9812ee27ced00d51c2b3d30322785949e",
+ "en": {
+  "title": "2, 4, 8, 16. What number is next?",
+  "ig": "2, 4, 8, 16. What's the next jersey? The fourth one isn't math, and the fifth is on upside down 🔢 Opponents have patterns, too. Remember where they serve at 30-40, and take a step that way next time."
+ }
 }

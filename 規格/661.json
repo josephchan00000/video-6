@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Watch the baton. The band became dinner"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盯住棒子最前面。",
-   "y": null
+   "y": null,
+   "en": "Watch the tip of the baton."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "等等，看後面。",
-   "y": null
+   "y": null,
+   "en": "Wait. Look behind him."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "本來是他們。",
-   "y": null
+   "y": null,
+   "en": "This was the orchestra."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "慢慢變，最難發現。",
-   "y": null
+   "y": null,
+   "en": "Slow changes are the hardest to see."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手往前站，也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same when your opponent creeps forward."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "各位，可以開動了。",
-   "y": null
+   "y": null,
+   "en": "Everyone, dinner is served."
   }
  ],
  "labels": [],
@@ -209,7 +216,7 @@
    54.42
   ]
  ],
- "ig": "盯住指揮棒最前面那一點🎻\n\n音樂停的時候，它停在 A、B、C 還是 D？\n一共五關，先選好，再看答案。\n\n答對五題的人，最後那個問題請老實說：\n後面的樂團，你有沒有發現？🍗\n\n一次變一個，慢慢變，眼睛真的不會叫你。\n打球也一樣：對手一局一局往前站，\n等你發現，他已經站在底線裡面了。\n每換一次場，先看一眼他站在哪。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "盯住指揮棒最前面那一點🎻\n\n音樂停的時候，它停在 A、B、C 還是 D？\n一共五關，先選好，再看答案。\n\n答對五題的人，最後那個問題請老實說：\n後面的樂團，你有沒有發現？🍗\n\n一次變一個，慢慢變，眼睛真的不會叫你。\n打球也一樣：對手一局一局往前站，\n等你發現，他已經站在底線裡面了。\n每換一次場，先看一眼他站在哪。\n\n你答對幾關？\n\nEyes on the tip of the baton. When the music stops, is it A, B, C or D? 🍗 Now, did you notice the orchestra? Opponents creep forward the same way, so check where they stand at every changeover.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🎻\n\n盯住指揮棒最前面那一點，音樂停的時候停在哪？\n五關，越揮越快。\n\n我盯得很認真，結果整個樂團不見了我都不知道。\n\n慢慢變的東西最難發現，對手偷偷往前站也是。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -228,5 +235,10 @@
    "對手往前站",
    "教學上的比喻"
   ]
- ]
+ ],
+ "zh": "d806f7a9812ee27ced00d51c2b3d30322785949e",
+ "en": {
+  "title": "Watch the baton. The band became dinner",
+  "ig": "Eyes on the tip of the baton. When the music stops, is it A, B, C or D? 🍗 Now, did you notice the orchestra? Opponents creep forward the same way, so check where they stand at every changeover."
+ }
 }

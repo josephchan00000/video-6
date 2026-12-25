@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Champion points expire after a year"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1401,
     1502
-   ]
+   ],
+   "en": "A year ago today, I won the title."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Two thousand points!"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Points only last one year."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Fifty-two weeks."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "What I won a year ago"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "expires today."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "But I didn't lose!"
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "You can drop without losing."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "To keep these 2,000 points,"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "win it again this year."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "That's defending a title."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Your feel for the ball expires, too."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Go play once this week."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "\"You have 2,000 points,\""
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "\"expiring at midnight.\""
   }
  ],
  "labels": [
@@ -322,7 +338,7 @@
    48.71
   ]
  ],
- "ig": "職業網球的排名，跟里程數一樣會到期。\n\n贏一場比賽，分數放進去，只能放五十二個禮拜。\n時間一到，去年的那一筆就拿掉。\n\n所以有人這禮拜一場都沒輸，排名還是掉了。\n\n拿過大滿貫冠軍有兩千分。\n明年想留住這兩千分，就要再贏一次，這就叫衛冕。\n\n（少數比賽算法不太一樣，像年終賽。）\n\n你的手感也會到期。\n這禮拜，去打一次。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球排名",
+ "ig": "職業網球的排名，跟里程數一樣會到期。\n\n贏一場比賽，分數放進去，只能放五十二個禮拜。\n時間一到，去年的那一筆就拿掉。\n\n所以有人這禮拜一場都沒輸，排名還是掉了。\n\n拿過大滿貫冠軍有兩千分。\n明年想留住這兩千分，就要再贏一次，這就叫衛冕。\n\n（少數比賽算法不太一樣，像年終賽。）\n\n你的手感也會到期。\n這禮拜，去打一次。\n\nTennis ranking points expire like airline miles: after 52 weeks, last year's win drops off 🧳 Win it again to keep them. Your feel for the ball expires, too, so go play this week.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球排名",
  "threads": "職業網球的排名會過期。\n\n去年今天拿冠軍的兩千分，今天就不見了。\n\n沒輸球，也會掉。\n\n跟我一直沒用的里程數一樣。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -337,5 +353,10 @@
    "去年的分數會先拿掉，就算沒輸球總分也會掉",
    "ATP Tour, Rankings FAQ（points dropping / defending）；tennisexpress.com, How WTA and ATP year-end rankings are decided"
   ]
- ]
+ ],
+ "zh": "d806f7a9812ee27ced00d51c2b3d30322785949e",
+ "en": {
+  "title": "Champion points expire after a year",
+  "ig": "Tennis ranking points expire like airline miles: after 52 weeks, last year's win drops off 🧳 Win it again to keep them. Your feel for the ball expires, too, so go play this week."
+ }
 }

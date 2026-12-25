@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three balls spin. Which goes backward?"
   },
   {
    "t": [
@@ -72,7 +73,8 @@
    "y": [
     293,
     833
-   ]
+   ],
+   "en": "Two spin forward, one backward."
   },
   {
    "t": [
@@ -138,7 +140,8 @@
    "need": 2.0,
    "words": 6,
    "text": "三顆，都往前轉。",
-   "y": null
+   "y": null,
+   "en": "All three spin forward."
   },
   {
    "t": [
@@ -149,7 +152,8 @@
    "need": 2.5,
    "words": 8,
    "text": "轉一圈，剛好拍一張，",
-   "y": null
+   "y": null,
+   "en": "One full turn for every video frame,"
   },
   {
    "t": [
@@ -160,7 +164,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看起來，就像停住。",
-   "y": null
+   "y": null,
+   "en": "so it looks like it stopped."
   },
   {
    "t": [
@@ -171,7 +176,8 @@
    "need": 1.8,
    "words": 3,
    "text": "「停了吧？」",
-   "y": null
+   "y": null,
+   "en": "\"It stopped, right?\""
   },
   {
    "t": [
@@ -182,7 +188,8 @@
    "need": 2.75,
    "words": 9,
    "text": "職業正拍，一秒五十圈。",
-   "y": null
+   "y": null,
+   "en": "Pro forehands spin 50 times a second."
   },
   {
    "t": [
@@ -193,7 +200,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看不到縫線，就是很轉。",
-   "y": null
+   "y": null,
+   "en": "Can't see the seams? Heavy spin."
   }
  ],
  "labels": [
@@ -243,7 +251,7 @@
    52.0
   ]
  ],
- "ig": "三顆球在你眼前轉，兩顆往前，一顆往後。\n你選幾號？先選好，再看答案。\n\n最後一關是騙你的：三顆都往前轉。\n影片一秒拍二十四張，球一秒剛好轉二十四圈，每次拍到的都是同一個樣子，看起來就像停住。\n再慢一點點，看起來還會往後轉。\n\n真的球更快，職業選手的正拍，一秒大約五十圈。\n所以對面打過來，看得到縫線就是轉得慢，看不到縫線就是很轉，拍面要先準備好。\n\n你是第幾關開始看不懂的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三顆球在你眼前轉，兩顆往前，一顆往後。\n你選幾號？先選好，再看答案。\n\n最後一關是騙你的：三顆都往前轉。\n影片一秒拍二十四張，球一秒剛好轉二十四圈，每次拍到的都是同一個樣子，看起來就像停住。\n再慢一點點，看起來還會往後轉。\n\n真的球更快，職業選手的正拍，一秒大約五十圈。\n所以對面打過來，看得到縫線就是轉得慢，看不到縫線就是很轉，拍面要先準備好。\n\n你是第幾關開始看不懂的？\n\nWhich ball is spinning backward? The last round is a trick: all three go forward 🎾 Video takes 24 frames a second, and the ball turns 24 times. On court, if you can't see the seams, get ready for heavy spin.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "三顆球在轉，哪一顆往後轉？\n\n最後一關，看起來有一顆停住，其實三顆都往前轉。\n因為影片一秒二十四張，球一秒也剛好二十四圈。\n\n你是第幾關開始看不懂的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -262,5 +270,10 @@
    "看不到縫線，就是很轉",
    "一秒一圈看得到縫線、一秒五十圈縫線糊成一片，是畫面上直接做出來的比較；拿來判斷來球是教學講法"
   ]
- ]
+ ],
+ "zh": "d806f7a9812ee27ced00d51c2b3d30322785949e",
+ "en": {
+  "title": "Three balls spin. Which goes backward?",
+  "ig": "Which ball is spinning backward? The last round is a trick: all three go forward 🎾 Video takes 24 frames a second, and the ball turns 24 times. On court, if you can't see the seams, get ready for heavy spin."
+ }
 }
