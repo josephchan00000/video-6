@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stop the microwave before it beeps"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen at the last moment."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.0,
    "words": 6,
    "text": "關鍵分，不要急。",
-   "y": null
+   "y": null,
+   "en": "Big point? Don't rush."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 3.0,
    "words": 10,
    "text": "數完自己的節奏，再發球。",
-   "y": null
+   "y": null,
+   "en": "Finish your own count, then serve."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這次，沒有叫。",
-   "y": null
+   "y": null,
+   "en": "This time, no beep."
   },
   {
    "t": [
@@ -167,7 +172,8 @@
    "y": [
     566,
     953
-   ]
+   ],
+   "en": "Ding."
   },
   {
    "t": [
@@ -178,7 +184,8 @@
    "need": 1.8,
    "words": 3,
    "text": "「……對不起。」",
-   "y": null
+   "y": null,
+   "en": "\"...Sorry.\""
   }
  ],
  "labels": [
@@ -378,7 +385,7 @@
    52.04
   ]
  ],
- "ig": "半夜全家都在睡，微波爐快叫了。\n\n看準那一格，按住螢幕。\n越接近 0 分數越高，剩 0.04 秒那一格是 100 分。\n可是叫出來，就是 0 分。\n\n五關：牛奶、便當、爆米花、數字被蒸氣遮住，最後一關只給你 3、2、1。\n\n最後兩關要靠心裡的節奏。打球也一樣，\n關鍵分不要急，拍球、數完自己的節奏，再發球。\n\n你按到幾分？有把家人吵醒嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "半夜全家都在睡，微波爐快叫了。\n\n看準那一格，按住螢幕。\n越接近 0 分數越高，剩 0.04 秒那一格是 100 分。\n可是叫出來，就是 0 分。\n\n五關：牛奶、便當、爆米花、數字被蒸氣遮住，最後一關只給你 3、2、1。\n\n最後兩關要靠心裡的節奏。打球也一樣，\n關鍵分不要急，拍球、數完自己的節奏，再發球。\n\n你按到幾分？有把家人吵醒嗎？\n\nEveryone's asleep and the microwave is about to beep. How close to zero dare you go? 🤫\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "半夜全家都在睡，微波爐剩一秒。\n\n看準那一格，按住螢幕，叫出來就是 0 分。\n\n你按到幾分？有把家人吵醒嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -389,5 +396,9 @@
    "關鍵分不要急，數完自己的節奏再發球",
    "發球前固定的動作和節奏是網球的例行動作（pre-serve routine），教學建議，不是統計數字"
   ]
- ]
+ ],
+ "en": {
+  "title": "Stop the microwave before it beeps",
+  "ig": "Everyone's asleep and the microwave is about to beep. How close to zero dare you go? 🤫"
+ }
 }
