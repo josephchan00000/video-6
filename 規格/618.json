@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doors closing. Can the ball get in?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen at the right moment."
   },
   {
    "t": [
@@ -151,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球，真的進得去。",
-   "y": null
+   "y": null,
+   "en": "The ball really does fit."
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看到才按，慢 0.2 秒。",
-   "y": null
+   "y": null,
+   "en": "Wait till you see it and you're 0.2 s late."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 3.0,
    "words": 10,
    "text": "空檔也一樣，拍子先準備。",
-   "y": null
+   "y": null,
+   "en": "Same with openings. Get your racket ready."
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 3.0,
    "words": 10,
    "text": "超重了，請最後一位出去。",
-   "y": null
+   "y": null,
+   "en": "Overweight. Last one in, please step out."
   }
  ],
  "labels": [
@@ -303,7 +309,7 @@
    53.46
   ]
  ],
- "ig": "電梯門剩一顆球寬的時候，按！\n\n看準那一格，按住螢幕（畫面會停）。\n停在哪一格，上面就是你的分數，剛剛好就是 100 分。\n五關，一關比一關快，第四關有人會把手伸進來。\n\n按晚了很正常。人看到再按，大概會慢 0.2 秒，門早就關了。\n\n打球也一樣，對手旁邊的空檔只開一下子。看到空檔才拉拍，門已經關了。\n\n今天就練：對手一跑動，你的拍子就先準備好，等空檔打開。\n\n你第五關按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "電梯門剩一顆球寬的時候，按！\n\n看準那一格，按住螢幕（畫面會停）。\n停在哪一格，上面就是你的分數，剛剛好就是 100 分。\n五關，一關比一關快，第四關有人會把手伸進來。\n\n按晚了很正常。人看到再按，大概會慢 0.2 秒，門早就關了。\n\n打球也一樣，對手旁邊的空檔只開一下子。看到空檔才拉拍，門已經關了。\n\n今天就練：對手一跑動，你的拍子就先準備好，等空檔打開。\n\n你第五關按到幾分？\n\nPress when the elevator gap is exactly one ball wide 🛗 Late? That's normal: it takes about 0.2 seconds to react. In tennis, an opening closes just as fast, so get your racket ready first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "電梯門剩一顆球寬的時候，按！\n\n點一下畫面會停，停在哪一格，上面就是你的分數。\n看到才按會慢大約 0.2 秒，所以要提早一點點。\n\n空檔也一樣，拍子要先準備好。\n\n你第五關按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -326,5 +332,10 @@
    "球被請出電梯",
    "劇情"
   ]
- ]
+ ],
+ "zh": "6c20431ef7f64a74978cb847221130688e0ac999",
+ "en": {
+  "title": "Doors closing. Can the ball get in?",
+  "ig": "Press when the elevator gap is exactly one ball wide 🛗 Late? That's normal: it takes about 0.2 seconds to react. In tennis, an opening closes just as fast, so get your racket ready first."
+ }
 }

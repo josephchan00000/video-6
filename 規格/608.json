@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three balls coming. Which one hits you?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只有一顆會打到你。",
-   "y": null
+   "y": null,
+   "en": "Only one will hit you."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等一下，那顆月亮，",
-   "y": null
+   "y": null,
+   "en": "Wait, that moon"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "也一直沒有動過。",
-   "y": null
+   "y": null,
+   "en": "hasn't moved this whole time either."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "網前的球，不動只變大，",
-   "y": null
+   "y": null,
+   "en": "At the net, if it only gets bigger,"
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍子馬上擋在臉前面。",
-   "y": null
+   "y": null,
+   "en": "get your racket up in front of your face."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天就練：輕輕丟，先喊。",
-   "y": null
+   "y": null,
+   "en": "Today: soft tosses. Call it early."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.75,
    "words": 9,
    "text": "不動的那一顆，最危險。",
-   "y": null
+   "y": null,
+   "en": "The one that doesn't move is the danger."
   }
  ],
  "labels": [
@@ -382,7 +390,7 @@
    55.25
   ]
  ],
- "ig": "哪一顆球會打到你的臉？\n\n五關，A、B、C，先選好再看答案。\n\n很反直覺：會往旁邊跑的那兩顆，都打不到你。一直待在同一個位置、只是慢慢變大的那一顆，才是朝你來的。\n\n船員也是這樣判斷會不會撞船：對方的方位一直不變，就是有碰撞危險。\n\n打網球在網前也一樣。球看起來不動、只變大，拍子馬上擋在臉前面。\n\n今天就練：請朋友輕輕丟海綿球，你先喊「會」或「不會」，再接。\n\n你是第幾關選錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "哪一顆球會打到你的臉？\n\n五關，A、B、C，先選好再看答案。\n\n很反直覺：會往旁邊跑的那兩顆，都打不到你。一直待在同一個位置、只是慢慢變大的那一顆，才是朝你來的。\n\n船員也是這樣判斷會不會撞船：對方的方位一直不變，就是有碰撞危險。\n\n打網球在網前也一樣。球看起來不動、只變大，拍子馬上擋在臉前面。\n\n今天就練：請朋友輕輕丟海綿球，你先喊「會」或「不會」，再接。\n\n你是第幾關選錯的？\n\nWhich ball will hit you, A, B or C? The ones drifting sideways will miss. The one that stays put and just gets bigger is coming for you 😳 Sailors spot collisions the same way.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "三顆球飛過來，哪一顆會打到你的臉？\n\n不動、只變大的那一顆。船員判斷會不會撞船也是看這個。\n\n網前看到這種球，拍子馬上擋臉。你有注意到月亮嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -405,5 +413,10 @@
    "月亮是一顆網球",
    "劇情；它從第一秒就用同樣的速度靠近，畫面上一直在同一個位置"
   ]
- ]
+ ],
+ "zh": "42814511acc97633d8c39192ff41267468a03383",
+ "en": {
+  "title": "Three balls coming. Which one hits you?",
+  "ig": "Which ball will hit you, A, B or C? The ones drifting sideways will miss. The one that stays put and just gets bigger is coming for you 😳 Sailors spot collisions the same way."
+ }
 }
