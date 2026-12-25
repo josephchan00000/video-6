@@ -1,0 +1,220 @@
+{
+ "id": "758",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "仙人掌只是想要一個抱抱",
+ "file": "影片/758_仙人掌只是想要一個抱抱.mp4",
+ "cover": "首圖/758_仙人掌只是想要一個抱抱.jpg",
+ "music": "音軌/758_仙人掌只是想要一個抱抱_音樂.m4a",
+ "sfx": "音軌/758_仙人掌只是想要一個抱抱_音效.m4a",
+ "key": "抱抱",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 49.25,
+ "opening": [
+  0,
+  3.25
+ ],
+ "shots": [
+  [
+   0.0,
+   3.25
+  ],
+  [
+   3.25,
+   7.75
+  ],
+  [
+   7.75,
+   13.75
+  ],
+  [
+   13.75,
+   22.25
+  ],
+  [
+   22.25,
+   26.75
+  ],
+  [
+   26.75,
+   34.75
+  ],
+  [
+   34.75,
+   39.25
+  ],
+  [
+   39.25,
+   49.25
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.25
+   ],
+   "need": 3.25,
+   "words": 11,
+   "text": "仙人掌只是想要／一個抱抱",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A cactus just wants a hug"
+  },
+  {
+   "t": [
+    3.96,
+    6.46
+   ],
+   "stays": 6.46,
+   "need": 2.5,
+   "words": 8,
+   "text": "免費的，也沒有人要。",
+   "y": null,
+   "en": "Free, and still no takers."
+  },
+  {
+   "t": [
+    11.25,
+    13.5
+   ],
+   "stays": 13.5,
+   "need": 2.25,
+   "words": 7,
+   "text": "「……我只是在伸懶腰。」",
+   "y": null,
+   "en": "\"...I was just stretching.\""
+  },
+  {
+   "t": [
+    17.54,
+    20.04
+   ],
+   "stays": 20.04,
+   "need": 2.5,
+   "words": 8,
+   "text": "「我們三個討論過了。」",
+   "y": null,
+   "en": "\"The three of us talked it over.\""
+  },
+  {
+   "t": [
+    20.21,
+    22.01
+   ],
+   "stays": 22.01,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……當朋友就好。」",
+   "y": null,
+   "en": "\"...Let's just be friends.\""
+  },
+  {
+   "t": [
+    24.33,
+    26.33
+   ],
+   "stays": 26.33,
+   "need": 2.0,
+   "words": 6,
+   "text": "「……至少有喝到水。」",
+   "y": null,
+   "en": "\"...At least I got some water.\""
+  },
+  {
+   "t": [
+    27.83,
+    29.63
+   ],
+   "stays": 29.63,
+   "need": 1.8,
+   "words": 5,
+   "text": "「你等我一下。」",
+   "y": null,
+   "en": "\"Give me a second.\""
+  },
+  {
+   "t": [
+    36.54,
+    38.54
+   ],
+   "stays": 38.54,
+   "need": 2.0,
+   "words": 6,
+   "text": "「下次，我繞五圈。」",
+   "y": null,
+   "en": "\"Next time, I'll do five laps.\""
+  },
+  {
+   "t": [
+    44.17,
+    46.67
+   ],
+   "stays": 46.67,
+   "need": 2.5,
+   "words": 8,
+   "text": "「……我們兩個討論過了。」",
+   "y": null,
+   "en": "\"...The two of us talked it over.\""
+  },
+  {
+   "t": [
+    47.08,
+    48.88
+   ],
+   "stays": 48.88,
+   "need": 1.8,
+   "words": 2,
+   "text": "「值得。」",
+   "y": null,
+   "en": "\"Worth it.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   6.46,
+   11.25
+  ],
+  [
+   13.5,
+   17.54
+  ],
+  [
+   22.01,
+   24.33
+  ],
+  [
+   26.33,
+   27.83
+  ],
+  [
+   29.63,
+   36.54
+  ],
+  [
+   38.54,
+   44.17
+  ]
+ ],
+ "ig": "仙人掌站在廣場，牌子上寫：免費抱抱。🌵\n\n大家都繞過去。\n\n老先生張開手，看到刺：「……我只是在伸懶腰。」\n氣球人走到一半：「我們三個討論過了。當朋友就好。」\n\n下雨了，大家都跑光了。\n\n有一捲衛生紙，撐著傘走過來：「你等我一下。」\n\n繞了他三圈。\n用掉全部。\n\n傳給那個，會為你繞三圈的人。\n\nA cactus stands in the square with a sign: free hugs. 🌵 Everybody walks around him. Then it rains, and a roll of toilet paper comes along with an umbrella. \"Give me a second.\" Three laps, all the paper he has. Send this to the one who would go three laps for you.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #仙人掌 #免費抱抱",
+ "threads": "仙人掌舉了一個牌子：免費抱抱。\n\n沒有人敢。\n\n氣球人說：「我們三個討論過了。當朋友就好。」\n\n最後，有一捲衛生紙把自己繞了他三圈。\n\n繞完只剩一根紙筒。\n他說：「下次，我繞五圈。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A cactus just wants a hug",
+  "ig": "A cactus stands in the square with a sign: free hugs. 🌵 Everybody walks around him. Then it rains, and a roll of toilet paper comes along with an umbrella. \"Give me a second.\" Three laps, all the paper he has. Send this to the one who would go three laps for you."
+ }
+}
