@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "8 horses, 7 riders. Which one is empty?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "哪一匹，沒有人騎？",
-   "y": null
+   "y": null,
+   "en": "Which one has no rider?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那一匹，不是馬。",
-   "y": null
+   "y": null,
+   "en": "That one isn't a horse."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 2,
    "text": "是他。",
-   "y": null
+   "y": null,
+   "en": "It's him."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "越快，越不要追。",
-   "y": null
+   "y": null,
+   "en": "If it goes faster, chase less."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看住一個地方，等它來。",
-   "y": null
+   "y": null,
+   "en": "Look at one spot and let it come to you."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球也一樣：先看落地點。",
-   "y": null
+   "y": null,
+   "en": "Same with the ball: look where it lands."
   }
  ],
  "labels": [
@@ -323,7 +330,7 @@
    42.46
   ]
  ],
- "ig": "旋轉木馬有八匹，只有七個人在騎🎠\n哪一匹是空的？記住牠的顏色。\n\n一共五關，越轉越快。第四關燈會一明一暗，最後一關反過來轉。\n\n秘訣：不要追著馬跑。看住正前方一個地方，讓牠們自己經過。\n\n打球也一樣。球太快的時候，眼睛一路追是追不上的。\n研究發現，打得好的人會先把眼睛移到球要落地的地方，等球來。\n\n👉 今天就練這個：對打的時候，每一球都先看落地點，球一落地，你喊「咚」，喊得剛剛好，眼睛就到了。\n\n最後那一匹……不是馬，是他。\n\n你是第幾關看丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "旋轉木馬有八匹，只有七個人在騎🎠\n哪一匹是空的？記住牠的顏色。\n\n一共五關，越轉越快。第四關燈會一明一暗，最後一關反過來轉。\n\n秘訣：不要追著馬跑。看住正前方一個地方，讓牠們自己經過。\n\n打球也一樣。球太快的時候，眼睛一路追是追不上的。\n研究發現，打得好的人會先把眼睛移到球要落地的地方，等球來。\n\n👉 今天就練這個：對打的時候，每一球都先看落地點，球一落地，你喊「咚」，喊得剛剛好，眼睛就到了。\n\n最後那一匹……不是馬，是他。\n\n你是第幾關看丟的？\n\nEight horses, seven riders. Which one is empty? 🎠 It spins faster every level, the lights flicker, and the last one goes backwards. Don't chase the horses. Look at one spot and let them pass. In tennis, move your eyes to where the ball will land. Which level lost you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "八匹木馬，七個人騎。哪一匹是空的？\n\n五關，越轉越快，最後一關倒著轉。\n\n秘訣：不要追，看住一個地方，等牠經過。\n\n打球也一樣：先看落地點，等球來。\n\n你是第幾關看丟的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -334,5 +341,10 @@
    "答案",
    "橘、綠、粉、藍、白。順序和四個選項都由程式亂數決定（種子 639）；每一關空的那匹至少經過正前方一次"
   ]
- ]
+ ],
+ "zh": "c69d60bef3e9cc314dd9bf49162fe17f7b01793b",
+ "en": {
+  "title": "8 horses, 7 riders. Which one is empty?",
+  "ig": "Eight horses, seven riders. Which one is empty? 🎠 It spins faster every level, the lights flicker, and the last one goes backwards. Don't chase the horses. Look at one spot and let them pass. In tennis, move your eyes to where the ball will land. Which level lost you?"
+ }
 }

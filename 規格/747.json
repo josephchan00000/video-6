@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Players know this. What's missing here?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "這座球場，少一條線。",
-   "y": null
+   "y": null,
+   "en": "This court is missing a line."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "是哪一條？",
-   "y": null
+   "y": null,
+   "en": "Which one?"
   },
   {
    "t": [
@@ -161,7 +164,8 @@
    "y": [
     718,
     827
-   ]
+   ],
+   "en": "Service line: 6.4 meters from the net."
   },
   {
    "t": [
@@ -175,7 +179,8 @@
    "y": [
     908,
     1016
-   ]
+   ],
+   "en": "Baseline: 11.9 meters from the net."
   },
   {
    "t": [
@@ -186,7 +191,8 @@
    "need": 2.75,
    "words": 9,
    "text": "喊一條，跑過去摸一條。",
-   "y": null
+   "y": null,
+   "en": "Call a line, then run and touch it."
   },
   {
    "t": [
@@ -197,7 +203,8 @@
    "need": 2.0,
    "words": 6,
    "text": "網子，拿去洗了。",
-   "y": null
+   "y": null,
+   "en": "The net is in the wash."
   }
  ],
  "labels": [
@@ -331,7 +338,7 @@
    54.88
   ]
  ],
- "ig": "這座球場，少了哪一條線？\n\n五關。打過網球的人，應該都會。應該。\n\n順便記一下名字，教練喊的時候才知道他在說哪裡：\n底線：最後面那一條\n發球線：中間那一條橫的，離網子 6.4 公尺\n中線：把發球區分成左右兩邊的那一條\n單打邊線、雙打邊線：裡面是單打，外面是雙打\n中點：底線正中間，短短的那一小段\n\n暖身可以這樣玩：一個人喊名字，另一個人跑過去用拍子摸那一條線。喊十次，換人。\n\n最後一關很多人找線找到眼睛花。\n少的不是線。\n\n你錯在第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這座球場，少了哪一條線？\n\n五關。打過網球的人，應該都會。應該。\n\n順便記一下名字，教練喊的時候才知道他在說哪裡：\n底線：最後面那一條\n發球線：中間那一條橫的，離網子 6.4 公尺\n中線：把發球區分成左右兩邊的那一條\n單打邊線、雙打邊線：裡面是單打，外面是雙打\n中點：底線正中間，短短的那一小段\n\n暖身可以這樣玩：一個人喊名字，另一個人跑過去用拍子摸那一條線。喊十次，換人。\n\n最後一關很多人找線找到眼睛花。\n少的不是線。\n\n你錯在第幾關？\n\nWhich line is missing from this court? 🎾 Five levels, and anyone who plays should get them all. Should. For your warm-up, one player calls a line and the other one runs and touches it, ten times. In the last level, stop looking at the lines. Which one did you get wrong?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這座球場，少了哪一條線？\n\n五關。打過網球的人都說自己一定會。\n（最後一關，先看整座球場再回答。）\n\n你錯在第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +349,10 @@
    "答案",
    "底線、中線、單打邊線（左邊那一條）、發球線＋中點、都沒少（少的是網子）；線的位置和少哪一條都在程式裡（LN、GONE），其他每一關網子都在"
   ]
- ]
+ ],
+ "zh": "c69d60bef3e9cc314dd9bf49162fe17f7b01793b",
+ "en": {
+  "title": "Players know this. What's missing here?",
+  "ig": "Which line is missing from this court? 🎾 Five levels, and anyone who plays should get them all. Should. For your warm-up, one player calls a line and the other one runs and touches it, ten times. In the last level, stop looking at the lines. Which one did you get wrong?"
+ }
 }
