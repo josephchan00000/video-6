@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Everyone gets this wrong. On the line?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "線一亮，球在哪邊？",
-   "y": null
+   "y": null,
+   "en": "The line flashes. Where's the ball?"
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 5,
    "text": "停。球在哪裡？",
-   "y": null
+   "y": null,
+   "en": "Short, on it, or past it?"
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 5,
    "text": "停。球在哪裡？",
-   "y": null
+   "y": null,
+   "en": "Short, on it, or past it?"
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 1.8,
    "words": 5,
    "text": "停。球在哪裡？",
-   "y": null
+   "y": null,
+   "en": "Short, on it, or past it?"
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 1.8,
    "words": 5,
    "text": "停。球在哪裡？",
-   "y": null
+   "y": null,
+   "en": "Short, on it, or past it?"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 5,
    "text": "停。球在哪裡？",
-   "y": null
+   "y": null,
+   "en": "Short, on it, or past it?"
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他們不是在跳舞。",
-   "y": null
+   "y": null,
+   "en": "They're not dancing."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他們在喊界外。",
-   "y": null
+   "y": null,
+   "en": "They're calling it out."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 2.5,
    "words": 8,
    "text": "喊錯的，八成是這種。",
-   "y": null
+   "y": null,
+   "en": "Over 80% of bad calls are this one."
   },
   {
    "t": [
@@ -215,7 +225,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球壓線，你卻看到這裡。",
-   "y": null
+   "y": null,
+   "en": "It's on the line. You see it over here."
   },
   {
    "t": [
@@ -226,7 +237,8 @@
    "need": 2.75,
    "words": 9,
    "text": "差一點點的，先當作進。",
-   "y": null
+   "y": null,
+   "en": "If it's that close, call it in."
   },
   {
    "t": [
@@ -237,7 +249,8 @@
    "need": 3.25,
    "words": 11,
    "text": "你看到的球，永遠跑在前面。",
-   "y": null
+   "y": null,
+   "en": "The ball you see is always a step ahead."
   }
  ],
  "labels": [
@@ -390,7 +403,7 @@
    42.75
   ]
  ],
- "ig": "燈閃一下，球在線的哪邊？🪩\n\n線只亮一瞬間。那一瞬間，球是還沒到、剛好，還是超過了？\n先選好，再看答案。一共五關，很多人都錯在同一邊。\n\n不是你眼睛不好。會動的東西，大腦會自動把它看得比較前面一點。\n\n專業的線審也一樣：有人翻了 83 個喊錯的球，84% 是球明明進了，卻喊出界。\n\n所以自己當線審的時候，差一點點、你也不確定的，先當作進。對手會謝謝你。\n\n你是第幾關被騙的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "燈閃一下，球在線的哪邊？🪩\n\n線只亮一瞬間。那一瞬間，球是還沒到、剛好，還是超過了？\n先選好，再看答案。一共五關，很多人都錯在同一邊。\n\n不是你眼睛不好。會動的東西，大腦會自動把它看得比較前面一點。\n\n專業的線審也一樣：有人翻了 83 個喊錯的球，84% 是球明明進了，卻喊出界。\n\n所以自己當線審的時候，差一點點、你也不確定的，先當作進。對手會謝謝你。\n\n你是第幾關被騙的？\n\nThe line flashes for an instant. Was the ball short, on it, or past it? 🪩 Your brain pushes moving things a little ahead, even for pro line judges. So if it's that close, call it in.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🪩 燈閃一下，球在線的哪邊？\n\n很多人都錯在同一邊：會動的球，大腦會看得比較前面。\n\n線審喊錯的球，84% 是明明進了，卻喊出界。所以差一點點的，先當作進。\n\n你是第幾關被騙的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -409,5 +422,10 @@
    "差一點點的，先當作進",
    "網球規則：自己判的時候，不確定就算好球（ITF 無裁判比賽的指引）"
   ]
- ]
+ ],
+ "zh": "735ebfa48554ed57b9d42a9419f22a656c75672e",
+ "en": {
+  "title": "Everyone gets this wrong. On the line?",
+  "ig": "The line flashes for an instant. Was the ball short, on it, or past it? 🪩 Your brain pushes moving things a little ahead, even for pro line judges. So if it's that close, call it in."
+ }
 }
