@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One box has chicken. Do you switch?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "你先選一個，中間好了。",
-   "y": null
+   "y": null,
+   "en": "Pick one. Let's say the middle."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 3.0,
    "words": 10,
    "text": "老闆打開右邊：沒有雞腿。",
-   "y": null
+   "y": null,
+   "en": "The owner opens the right: no chicken."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "要換成左邊嗎？",
-   "y": null
+   "y": null,
+   "en": "Switch to the left one?"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "換的人，有雞腿。",
-   "y": null
+   "y": null,
+   "en": "If you switched: chicken."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.5,
    "words": 8,
    "text": "再一次，這次拿左邊。",
-   "y": null
+   "y": null,
+   "en": "Again. This time you take the left."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 5,
    "text": "換，還是不換？",
-   "y": null
+   "y": null,
+   "en": "Switch or stay?"
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這次，不換才有。",
-   "y": null
+   "y": null,
+   "en": "This time, staying wins."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "運氣不算，玩三百次。",
-   "y": null
+   "y": null,
+   "en": "Forget luck. Play it 300 times."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "換的人，贏兩倍。",
-   "y": null
+   "y": null,
+   "en": "Switchers win twice as often."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.75,
    "words": 9,
    "text": "你手上這個，三分之一。",
-   "y": null
+   "y": null,
+   "en": "The one you picked: one in three."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 3.25,
    "words": 11,
    "text": "另外兩個，加起來三分之二。",
-   "y": null
+   "y": null,
+   "en": "The other two together: two in three."
   },
   {
    "t": [
@@ -202,7 +214,8 @@
    "need": 3.5,
    "words": 12,
    "text": "打開一個，全部跑到剩下那個。",
-   "y": null
+   "y": null,
+   "en": "Open one, and all of it goes to the other."
   },
   {
    "t": [
@@ -216,7 +229,8 @@
    "y": [
     281,
     351
-   ]
+   ],
+   "en": "After 30 days, pigeons almost always switch."
   },
   {
    "t": [
@@ -227,7 +241,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他開始衝上來？",
-   "y": null
+   "y": null,
+   "en": "They start rushing the net?"
   },
   {
    "t": [
@@ -238,7 +253,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那就換，打他頭上。",
-   "y": null
+   "y": null,
+   "en": "Then switch. Lob it over them."
   },
   {
    "t": [
@@ -249,7 +265,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我不換。我聞到了。",
-   "y": null
+   "y": null,
+   "en": "I'm staying. I can smell it."
   }
  ],
  "labels": [
@@ -371,7 +388,7 @@
    32.67
   ]
  ],
- "ig": "三個便當，只有一個有雞腿。🍱\n\n你先選一個。\n老闆打開另外一個：沒有雞腿。\n他問你：「要不要換？」\n\n（先想好再往下看）\n.\n.\n.\n要換。\n\n你一開始選對的機會只有三分之一，另外兩個加起來三分之二。\n老闆幫你把其中一個打開了，那三分之二就全部跑到剩下那個。\n影片裡直接玩了三百次給你看。\n\n有人拿這個考鴿子，練了三十天，牠們幾乎每次都換。\n人練了兩百次，還是常常不換。\n\n打球也一樣：他開始往網前衝，就是新的消息。\n不要再打一樣的球，改打高的，從他頭上過去。\n\n你是會換的，還是不換的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #機率",
+ "ig": "三個便當，只有一個有雞腿。🍱\n\n你先選一個。\n老闆打開另外一個：沒有雞腿。\n他問你：「要不要換？」\n\n（先想好再往下看）\n.\n.\n.\n要換。\n\n你一開始選對的機會只有三分之一，另外兩個加起來三分之二。\n老闆幫你把其中一個打開了，那三分之二就全部跑到剩下那個。\n影片裡直接玩了三百次給你看。\n\n有人拿這個考鴿子，練了三十天，牠們幾乎每次都換。\n人練了兩百次，還是常常不換。\n\n打球也一樣：他開始往網前衝，就是新的消息。\n不要再打一樣的球，改打高的，從他頭上過去。\n\n你是會換的，還是不換的？\n\nThree lunch boxes, one has chicken. The owner opens an empty one and asks: switch? We played it 300 times so you can see 🍱 Pigeons learn this in a month. Would you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #機率",
  "threads": "三個便當，一個有雞腿。\n\n你選了中間。老闆打開右邊，沒有雞腿，然後問你：要不要換成左邊？\n\n大部分的人都說不換。\n\n我直接玩了三百次。換的人，贏了大概兩倍。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -390,5 +407,10 @@
    "他往前衝就打高的",
    "一般網球戰術：對手上網，挑高球過他的頭，落在底線前面"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "One box has chicken. Do you switch?",
+  "ig": "Three lunch boxes, one has chicken. The owner opens an empty one and asks: switch? We played it 300 times so you can see 🍱 Pigeons learn this in a month. Would you?"
+ }
 }

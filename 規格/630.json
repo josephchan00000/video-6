@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you stop a train right on the line?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Line meets the arrows? Hold the screen."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.0,
    "words": 6,
    "text": "開越快，停越遠。",
-   "y": null
+   "y": null,
+   "en": "Go faster and you slide farther."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "救球，也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same when you chase a ball."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "衝到了，留兩步停下來。",
-   "y": null
+   "y": null,
+   "en": "Once you're there, take two steps to stop."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 3.0,
    "words": 10,
    "text": "請往前走三公尺，再上車。",
-   "y": null
+   "y": null,
+   "en": "Please walk 3 meters forward to board."
   }
  ],
  "labels": [
@@ -430,7 +436,7 @@
    56.88
   ]
  ],
- "ig": "你是司機，車頭對準白線那一格，按住螢幕！🚃\n\n玩法：\n1. 看準白線跟兩邊紅線連成一條的那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格，早一格、晚一格都扣 8 分。\n一共五關，每關兩次：第一次看，第二次按。\n\n有沒有發現？開越快，停下來要滑越遠：\n1.3 公尺，到最後一關 6.1 公尺。\n\n跑去救球也一樣。衝到了不是結束，再留兩步停下來，下一球才跑得回去。\n\n你最高按到幾分？截圖給我看。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "你是司機，車頭對準白線那一格，按住螢幕！🚃\n\n玩法：\n1. 看準白線跟兩邊紅線連成一條的那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格，早一格、晚一格都扣 8 分。\n一共五關，每關兩次：第一次看，第二次按。\n\n有沒有發現？開越快，停下來要滑越遠：\n1.3 公尺，到最後一關 6.1 公尺。\n\n跑去救球也一樣。衝到了不是結束，再留兩步停下來，下一球才跑得回去。\n\n你最高按到幾分？截圖給我看。\n\nYou're driving. Hold the screen on the frame where the white line meets the red arrows 🚃 The faster you go, the farther you slide, and it's the same when you sprint for a ball.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "你是司機，車頭對準白線那一格，按住螢幕！🚃\n\n停在哪一格，上面就寫你幾分。100 分只有一格。\n五關，越開越快。\n\n開越快，停越遠。跑去救球也一樣，衝到了要留兩步停下來。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -445,5 +451,10 @@
    "救球要會煞車",
    "Biology of Sport 2026（Negra 等，Deceleration training in youth tennis players）：減速做得好，擊球時才站得穩，也才能馬上換方向；「留兩步」是練習的說法，不是統計"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "Can you stop a train right on the line?",
+  "ig": "You're driving. Hold the screen on the frame where the white line meets the red arrows 🚃 The faster you go, the farther you slide, and it's the same when you sprint for a ball."
+ }
 }
