@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One line, no lifting. Which one can't?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "有一個，一筆畫不完。",
-   "y": null
+   "y": null,
+   "en": "One of these can't be drawn in one line."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，方方的。",
-   "y": null
+   "y": null,
+   "en": "Level 1: squares."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，格子。",
-   "y": null
+   "y": null,
+   "en": "Level 2: grids."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，圓圓的。",
-   "y": null
+   "y": null,
+   "en": "Level 3: circles."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四關，會轉的。",
-   "y": null
+   "y": null,
+   "en": "Level 4: spinning."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，球場上。",
-   "y": null
+   "y": null,
+   "en": "Final level: on court."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球場，畫不出來。",
-   "y": null
+   "y": null,
+   "en": "The tennis court can't be done."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "y": [
     285,
     370
-   ]
+   ],
+   "en": "Hit and watch, and your line breaks."
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 3.0,
    "words": 10,
    "text": "打完，馬上去下一個位置。",
-   "y": null
+   "y": null,
+   "en": "Hit, then go straight to your next spot."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 1.8,
    "words": 5,
    "text": "鉛筆沒水了。",
-   "y": null
+   "y": null,
+   "en": "The pencil's out of ink."
   },
   {
    "t": [
@@ -194,7 +205,8 @@
    "need": 1.8,
    "words": 5,
    "text": "鉛筆，沒有水。",
-   "y": null
+   "y": null,
+   "en": "Pencils don't have ink."
   }
  ],
  "labels": [
@@ -232,7 +244,7 @@
    41.38
   ]
  ],
- "ig": "一筆畫，哪一個畫不出來？✏️\n\n筆不能離開紙，同一條線不能畫兩次。四個裡面，只有一個做不到。\n① 方方的\n② 格子\n③ 圓圓的\n④ 會轉的\n⑤ 球場上\n\n小訣竅：數一數每個轉角接了幾條線。接單數條線的轉角，超過兩個，就畫不完。\n\n打球跑位也要一筆畫。打完不要站著看，馬上往下一個位置移動，線才不會斷。\n\n你是第幾關畫不出來的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一筆畫，哪一個畫不出來？✏️\n\n筆不能離開紙，同一條線不能畫兩次。四個裡面，只有一個做不到。\n① 方方的\n② 格子\n③ 圓圓的\n④ 會轉的\n⑤ 球場上\n\n小訣竅：數一數每個轉角接了幾條線。接單數條線的轉角，超過兩個，就畫不完。\n\n打球跑位也要一筆畫。打完不要站著看，馬上往下一個位置移動，線才不會斷。\n\n你是第幾關畫不出來的？\n\nWhich one can't be drawn in one line? ✏️ Don't lift the pen, and never trace a line twice. Tip: count the lines at each corner. More than two corners with an odd number, and it can't be done. Move on court in one line, too: hit, then go. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一筆畫，哪一個畫不出來？✏️\n\n筆不能離開紙，同一條線不能畫兩次。\n訣竅：接單數條線的轉角，超過兩個就畫不完。\n\n打球跑位也一樣，打完馬上去下一個位置，線才不會斷。\n\n你是第幾關畫不出來的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -247,5 +259,10 @@
    "打完馬上去下一個位置",
    "USTA〈Improve Your Tennis Game: Court Positioning〉的 Ready, Rally and Recover 練習：每一球打完就回到準備的位置；LTA〈Improve your footwork on court with four simple tips〉：碰到球、打完，就推回準備的位置"
   ]
- ]
+ ],
+ "zh": "9c1fbeaa2055f9c324e617f3ac803f7c14396fcc",
+ "en": {
+  "title": "One line, no lifting. Which one can't?",
+  "ig": "Which one can't be drawn in one line? ✏️ Don't lift the pen, and never trace a line twice. Tip: count the lines at each corner. More than two corners with an odd number, and it can't be done. Move on court in one line, too: hit, then go. Which level got you?"
+ }
 }

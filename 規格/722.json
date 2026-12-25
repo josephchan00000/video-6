@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Move one racket. Fix the math?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只動一支，讓它變對。",
-   "y": null
+   "y": null,
+   "en": "Move just one to make it right."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一次全部改，會散掉。",
-   "y": null
+   "y": null,
+   "en": "Change it all at once, and it falls apart."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "正拍也是，一次改一個。",
-   "y": null
+   "y": null,
+   "en": "Your forehand, too: one fix at a time."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他把我也搬走了。",
-   "y": null
+   "y": null,
+   "en": "He moved me away, too."
   }
  ],
  "labels": [
@@ -219,7 +224,7 @@
    51.42
   ]
  ],
- "ig": "只能動一支球拍，讓算式變對。🎾➕\n\n五題，答案會動給你看，來不及就按住螢幕慢慢想。\n最後一題有兩種答案。\n\n會卡住的人，通常都想整個重排。其實只要找出「哪一支不對」。\n練正拍也一樣：一次想改握拍、轉身、收拍，全部一起改就會亂掉。今天只改一個，下次再改下一個。\n\n最後一題你找到幾種？留言貼答案。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "只能動一支球拍，讓算式變對。🎾➕\n\n五題，答案會動給你看，來不及就按住螢幕慢慢想。\n最後一題有兩種答案。\n\n會卡住的人，通常都想整個重排。其實只要找出「哪一支不對」。\n練正拍也一樣：一次想改握拍、轉身、收拍，全部一起改就會亂掉。今天只改一個，下次再改下一個。\n\n最後一題你找到幾種？留言貼答案。\n\nMove just one racket to make the math right 🎾➕ Five puzzles, and the last one has two answers. Your forehand works the same way: grip, turn, finish. Change one thing today, and the next one next time. How many answers did you find for the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "只能動一支球拍，讓算式變對。🎾➕\n\n五題，答案會動給你看。最後一題有兩種。\n\n你找到幾種？留言貼答案。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -234,5 +239,10 @@
    "火柴人被搬走",
    "劇情"
   ]
- ]
+ ],
+ "zh": "9c1fbeaa2055f9c324e617f3ac803f7c14396fcc",
+ "en": {
+  "title": "Move one racket. Fix the math?",
+  "ig": "Move just one racket to make the math right 🎾➕ Five puzzles, and the last one has two answers. Your forehand works the same way: grip, turn, finish. Change one thing today, and the next one next time. How many answers did you find for the last one?"
+ }
 }

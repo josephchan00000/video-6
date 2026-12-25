@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Just $1,000 left. Don't overfill!"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 3.25,
    "words": 11,
    "text": "數字剛好整數那一格，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when it hits the round number."
   },
   {
    "t": [
@@ -142,7 +144,8 @@
    "y": [
     38,
     155
-   ]
+   ],
+   "en": "Are you a member?"
   },
   {
    "t": [
@@ -156,7 +159,8 @@
    "y": [
     38,
     155
-   ]
+   ],
+   "en": "Digital receipt?"
   },
   {
    "t": [
@@ -170,7 +174,8 @@
    "y": [
     38,
     155
-   ]
+   ],
+   "en": "Company tax ID?"
   },
   {
    "t": [
@@ -181,7 +186,8 @@
    "need": 1.8,
    "words": 4,
    "text": "一千零三。",
-   "y": null
+   "y": null,
+   "en": "1,003."
   },
   {
    "t": [
@@ -192,7 +198,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……算了。",
-   "y": null
+   "y": null,
+   "en": "…Whatever."
   },
   {
    "t": [
@@ -203,7 +210,8 @@
    "need": 2.0,
    "words": 6,
    "text": "加的是番茄醬。",
-   "y": null
+   "y": null,
+   "en": "That was ketchup."
   },
   {
    "t": [
@@ -214,7 +222,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看到一千才按，太晚了。",
-   "y": null
+   "y": null,
+   "en": "Press when you see 1,000, and it's too late."
   },
   {
    "t": [
@@ -225,7 +234,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打球也是，要早一點動。",
-   "y": null
+   "y": null,
+   "en": "Tennis, too: move a bit earlier."
   },
   {
    "t": [
@@ -236,7 +246,8 @@
    "need": 2.75,
    "words": 9,
    "text": "朋友打球，加油不用錢。",
-   "y": null
+   "y": null,
+   "en": "\"Fill up\" also means \"Go!\" That part's free."
   }
  ],
  "labels": [
@@ -505,7 +516,7 @@
    37.42
   ]
  ],
- "ig": "加油加到剛好一千塊，你按得到嗎？⛽\n\n玩法：數字剛好整數那一格，按住螢幕。\n畫面停在哪一格，上面就是那一格的錢。\n\n第一關 200\n第二關 500\n第三關 1000\n第四關 忽快忽慢\n最後一關 旁邊有人一直問你要不要統編\n\n一千塊只出現在一格，早一格、晚一格都不是。\n\n看到才按，一定太晚：人從看到到按下去大約要 0.2 秒，在第三關就是多 25 塊。\n要早一點按。打球也一樣，球還沒到，腳就要先動。\n\n（他加了一千零三。你加了多少？）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #加油站",
+ "ig": "加油加到剛好一千塊，你按得到嗎？⛽\n\n玩法：數字剛好整數那一格，按住螢幕。\n畫面停在哪一格，上面就是那一格的錢。\n\n第一關 200\n第二關 500\n第三關 1000\n第四關 忽快忽慢\n最後一關 旁邊有人一直問你要不要統編\n\n一千塊只出現在一格，早一格、晚一格都不是。\n\n看到才按，一定太晚：人從看到到按下去大約要 0.2 秒，在第三關就是多 25 塊。\n要早一點按。打球也一樣，球還沒到，腳就要先動。\n\n（他加了一千零三。你加了多少？）\n\nCan you stop the pump at exactly 1,000? ⛽ 200, 500, 1,000, then the speed jumps around, and on the last level someone keeps asking you questions. If you press when you see it, you're already late. In tennis, too, move before the ball gets there. He got 1,003. What did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #加油站",
  "threads": "加油加到剛好一千塊，按！\n\n數字剛好 1000 那一格，點一下畫面讓它停。\n只有一格是 1000。\n\n最後一關，旁邊會有人一直問你有沒有會員。\n\n（影片裡加的不是油，看到最後就知道。）\n\n你停在多少？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -524,5 +535,10 @@
    "加的是番茄醬",
    "劇情"
   ]
- ]
+ ],
+ "zh": "9c1fbeaa2055f9c324e617f3ac803f7c14396fcc",
+ "en": {
+  "title": "Just $1,000 left. Don't overfill!",
+  "ig": "Can you stop the pump at exactly 1,000? ⛽ 200, 500, 1,000, then the speed jumps around, and on the last level someone keeps asking you questions. If you press when you see it, you're already late. In tennis, too, move before the ball gets there. He got 1,003. What did you get?"
+ }
 }
