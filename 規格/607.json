@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Make this ball vanish before your eyes"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 4,
    "text": "閉上左眼。",
-   "y": null
+   "y": null,
+   "en": "Close your left eye."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "右眼，盯住十字。",
-   "y": null
+   "y": null,
+   "en": "Right eye on the cross."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手機，慢慢靠近。",
-   "y": null
+   "y": null,
+   "en": "Bring your phone closer."
   },
   {
    "t": [
@@ -117,7 +121,8 @@
    "y": [
     1106,
     1157
-   ]
+   ],
+   "en": "Stop one phone length away."
   },
   {
    "t": [
@@ -172,7 +177,8 @@
    "need": 1.8,
    "words": 5,
    "text": "換邊，閉右眼。",
-   "y": null
+   "y": null,
+   "en": "Now close your right eye."
   },
   {
    "t": [
@@ -194,7 +200,8 @@
    "need": 2.25,
    "words": 7,
    "text": "剛剛，裁判在跳舞。",
-   "y": null
+   "y": null,
+   "en": "The umpire was just dancing."
   },
   {
    "t": [
@@ -205,7 +212,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你沒看到吧？",
-   "y": null
+   "y": null,
+   "en": "You missed it, right?"
   },
   {
    "t": [
@@ -216,7 +224,8 @@
    "need": 2.5,
    "words": 8,
    "text": "每隻眼，都有一個洞。",
-   "y": null
+   "y": null,
+   "en": "Each eye has a hole in its view."
   },
   {
    "t": [
@@ -230,7 +239,8 @@
    "y": [
     272,
     407
-   ]
+   ],
+   "en": "15 degrees out, you see nothing."
   },
   {
    "t": [
@@ -241,7 +251,8 @@
    "need": 2.5,
    "words": 8,
    "text": "平常，另一隻眼會補。",
-   "y": null
+   "y": null,
+   "en": "Your other eye usually fills it in."
   },
   {
    "t": [
@@ -252,7 +263,8 @@
    "need": 1.8,
    "words": 4,
    "text": "轉頭看球。",
-   "y": null
+   "y": null,
+   "en": "Turn your head to the ball."
   },
   {
    "t": [
@@ -263,7 +275,8 @@
    "need": 2.0,
    "words": 6,
    "text": "兩隻眼，一起看。",
-   "y": null
+   "y": null,
+   "en": "Use both eyes."
   },
   {
    "t": [
@@ -274,7 +287,8 @@
    "need": 1.8,
    "words": 5,
    "text": "每個人，都有",
-   "y": null
+   "y": null,
+   "en": "Everybody has"
   },
   {
    "t": [
@@ -285,7 +299,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看不到的地方。",
-   "y": null
+   "y": null,
+   "en": "a blind spot."
   }
  ],
  "labels": [
@@ -349,7 +364,7 @@
    43.42
   ]
  ],
- "ig": "這顆球會消失，不是特效，是你的眼睛。\n\n玩法：\n閉左眼，右眼盯住十字。\n手機慢慢靠近，停在大約一支手機的距離。\n右邊那顆球，會整顆不見。\n\n沒消失的話，再近一點、再遠一點，眼睛別離開十字。\n\n每隻眼睛往外大約 15 度，都有一塊看不到的地方，叫「盲點」。第三關有條紋的時候更怪：球不見了，條紋自己接起來，因為大腦會幫你補。\n平常兩隻眼睛互相補，所以你從來沒發現。\n\n打球時，頭轉過去看球，兩隻眼睛一起看，不要只用眼角。\n\n你的球，是在第幾關消失的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這顆球會消失，不是特效，是你的眼睛。\n\n玩法：\n閉左眼，右眼盯住十字。\n手機慢慢靠近，停在大約一支手機的距離。\n右邊那顆球，會整顆不見。\n\n沒消失的話，再近一點、再遠一點，眼睛別離開十字。\n\n每隻眼睛往外大約 15 度，都有一塊看不到的地方，叫「盲點」。第三關有條紋的時候更怪：球不見了，條紋自己接起來，因為大腦會幫你補。\n平常兩隻眼睛互相補，所以你從來沒發現。\n\n打球時，頭轉過去看球，兩隻眼睛一起看，不要只用眼角。\n\n你的球，是在第幾關消失的？\n\nThis ball really disappears, and it's not an effect. It's your blind spot 👁️ Close your left eye, stare at the cross, and bring your phone closer.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "閉左眼，右眼盯住十字，手機靠近到一支手機的距離。\n球會整顆不見。真的。\n\n不是特效，是每隻眼睛都有的盲點。\n\n你的球第幾關消失？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -372,5 +387,9 @@
    "轉頭看球，兩隻眼一起看",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "en": {
+  "title": "Make this ball vanish before your eyes",
+  "ig": "This ball really disappears, and it's not an effect. It's your blind spot 👁️ Close your left eye, stare at the cross, and bring your phone closer."
+ }
 }
