@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Doubles serve: where should you aim?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "One herds, one scoops."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Serve it out wide"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     248,
     1500
-   ]
+   ],
+   "en": "and the fish slips past the edge."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Serve down the middle"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "and it swims right to your partner."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "The net is 15 cm lower in the middle,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "so it's easier to clear, too."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "From the middle, returns have less angle,"
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "so your partner can pick them off."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "Today: ten serves at the center line."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Tell your partner before you serve."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Got one!"
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "…It broke."
   }
  ],
  "labels": [
@@ -327,7 +341,7 @@
    47.12
   ]
  ],
- "ig": "雙打發球發哪裡，搭檔最好抓？中間！\n\n跟撈金魚一樣，一個負責趕，一個負責撈🐟\n\n1. 發到旁邊：對手有角度，球從邊邊溜走。\n2. 發中間：對手回球角度小，球就往你搭檔面前去。\n3. 中間的網子也最低：91 公分，網柱那邊是 107 公分。\n\n今天就練：瞄中線發十顆。\n發之前先跟搭檔講好：「我發中間，你去抓。」\n\n（偶爾也要發一顆旁邊的，不然對手會先站過去。）\n\n你跟搭檔有約好暗號嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
+ "ig": "雙打發球發哪裡，搭檔最好抓？中間！\n\n跟撈金魚一樣，一個負責趕，一個負責撈🐟\n\n1. 發到旁邊：對手有角度，球從邊邊溜走。\n2. 發中間：對手回球角度小，球就往你搭檔面前去。\n3. 中間的網子也最低：91 公分，網柱那邊是 107 公分。\n\n今天就練：瞄中線發十顆。\n發之前先跟搭檔講好：「我發中間，你去抓。」\n\n（偶爾也要發一顆旁邊的，不然對手會先站過去。）\n\n你跟搭檔有約好暗號嗎？\n\nServing in doubles? Go down the middle 🐟 The returner has less angle, so the ball floats toward your partner, and the net is lowest there: 91 cm instead of 107. Tell your partner first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #雙打",
  "threads": "雙打發球發哪裡，搭檔最好抓？\n\n發中間。對手回球角度小，網子也低十五公分，\n球會自己跑到你搭檔面前。\n\n一個負責趕，一個負責撈🐟\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +356,10 @@
    "撈金魚",
    "劇情"
   ]
- ]
+ ],
+ "zh": "58f5ff52510b3fc5eff81af027ef34dfa557fe8d",
+ "en": {
+  "title": "Doubles serve: where should you aim?",
+  "ig": "Serving in doubles? Go down the middle 🐟 The returner has less angle, so the ball floats toward your partner, and the net is lowest there: 91 cm instead of 107. Tell your partner first."
+ }
 }
