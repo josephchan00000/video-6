@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It keeps rising. Does it really go up?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.25,
    "words": 7,
    "text": "聽，聲音一直往上。",
-   "y": null
+   "y": null,
+   "en": "Listen. The sound keeps going up."
   },
   {
    "t": [
@@ -80,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他也一直往上爬。",
-   "y": null
+   "y": null,
+   "en": "And he keeps climbing, too."
   },
   {
    "t": [
@@ -91,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "往下，也到不了底。",
-   "y": null
+   "y": null,
+   "en": "Going down, you never hit the bottom."
   },
   {
    "t": [
@@ -102,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩個一起，誰也沒贏。",
-   "y": null
+   "y": null,
+   "en": "Both at once, and nobody wins."
   },
   {
    "t": [
@@ -113,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "高的，慢慢變小聲。",
-   "y": null
+   "y": null,
+   "en": "The high ones slowly fade out."
   },
   {
    "t": [
@@ -124,7 +130,8 @@
    "need": 2.25,
    "words": 7,
    "text": "低的，偷偷跑進來。",
-   "y": null
+   "y": null,
+   "en": "The low ones sneak in."
   },
   {
    "t": [
@@ -135,7 +142,8 @@
    "need": 2.75,
    "words": 9,
    "text": "樓梯也是，換個角度看。",
-   "y": null
+   "y": null,
+   "en": "Same with the stairs. Look from the side."
   },
   {
    "t": [
@@ -149,7 +157,8 @@
    "y": [
     375,
     464
-   ]
+   ],
+   "en": "No progress? Watch yourself 3 months ago."
   },
   {
    "t": [
@@ -160,7 +169,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我走了三年。",
-   "y": null
+   "y": null,
+   "en": "I walked for three years."
   }
  ],
  "labels": [
@@ -346,7 +356,7 @@
    58.71
   ]
  ],
- "ig": "聲音一直往上，真的有變高嗎？\n\n先聽三次：一次往上，一次往下，最後兩個一起。戴耳機更好聽。\n\n第一次數到三十六階，聽起來爬了好高。可是把第一聲跟最後一聲放在一起，一模一樣。\n\n做法是這樣：同一個音，從很低到很高疊了好幾個，一起往上走。高的慢慢變小聲，低的從最小聲偷偷跑進來，所以永遠有人在往上，整個聲音卻沒有變高。樓梯也是，換個角度看，頭尾根本沒有接在一起。\n\n練球也會有這種感覺，每天都在練，好像都在原地。翻一下三個月前拍的影片，就知道有沒有變了。\n\n那個人說，他走了三年。\n\n你聽到第幾階才發現？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "聲音一直往上，真的有變高嗎？\n\n先聽三次：一次往上，一次往下，最後兩個一起。戴耳機更好聽。\n\n第一次數到三十六階，聽起來爬了好高。可是把第一聲跟最後一聲放在一起，一模一樣。\n\n做法是這樣：同一個音，從很低到很高疊了好幾個，一起往上走。高的慢慢變小聲，低的從最小聲偷偷跑進來，所以永遠有人在往上，整個聲音卻沒有變高。樓梯也是，換個角度看，頭尾根本沒有接在一起。\n\n練球也會有這種感覺，每天都在練，好像都在原地。翻一下三個月前拍的影片，就知道有沒有變了。\n\n那個人說，他走了三年。\n\n你聽到第幾階才發現？\n\nThe sound keeps going up. Does it ever get higher? 🎧 The high notes fade out while low ones sneak in, so it climbs forever and goes nowhere. Practice can feel like that, too. Watch a video of yourself from three months ago, and you'll see the change. What step were you on when you noticed?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "聲音一直往上，真的有變高嗎？\n\n聽三十六階，再把第一聲跟最後一聲放在一起聽，一模一樣。\n\n練球覺得沒進步的時候，去看三個月前的影片。\n\n你聽到第幾階才發現？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -365,5 +375,10 @@
    "走了三年",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c69be2c8896526924879e824997f3d59bb5d9c6e",
+ "en": {
+  "title": "It keeps rising. Does it really go up?",
+  "ig": "The sound keeps going up. Does it ever get higher? 🎧 The high notes fade out while low ones sneak in, so it climbs forever and goes nowhere. Practice can feel like that, too. Watch a video of yourself from three months ago, and you'll see the change. What step were you on when you noticed?"
+ }
 }
