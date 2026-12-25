@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Are you right-eyed or left-eyed?"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.5,
    "words": 8,
    "text": "手機立好，退後一步。",
-   "y": null
+   "y": null,
+   "en": "Prop up your phone and step back."
   },
   {
    "t": [
@@ -104,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩隻手，圍一個小洞。",
-   "y": null
+   "y": null,
+   "en": "Make a small hole with both hands."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩眼打開，洞裡看球。",
-   "y": null
+   "y": null,
+   "en": "Both eyes open, find the ball in it."
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "y": [
     458,
     577
-   ]
+   ],
+   "en": "Close your left eye. Still there?"
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "y": [
     458,
     577
-   ]
+   ],
+   "en": "Now close the right. Still there?"
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看得到球的，就是主眼。",
-   "y": null
+   "y": null,
+   "en": "The eye that still sees it is dominant."
   },
   {
    "t": [
@@ -165,7 +172,8 @@
    "need": 2.25,
    "words": 7,
    "text": "再一次，確定一下。",
-   "y": null
+   "y": null,
+   "en": "Once more, to be sure."
   },
   {
    "t": [
@@ -179,7 +187,8 @@
    "y": [
     441,
     564
-   ]
+   ],
+   "en": "Close your left."
   },
   {
    "t": [
@@ -193,7 +202,8 @@
    "y": [
     444,
     561
-   ]
+   ],
+   "en": "Close your right."
   },
   {
    "t": [
@@ -204,7 +214,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一次，看我。",
-   "y": null
+   "y": null,
+   "en": "Last time. Look at me."
   },
   {
    "t": [
@@ -218,7 +229,8 @@
    "y": [
     444,
     561
-   ]
+   ],
+   "en": "Close your left."
   },
   {
    "t": [
@@ -232,7 +244,8 @@
    "y": [
     443,
     562
-   ]
+   ],
+   "en": "Close your right."
   },
   {
    "t": [
@@ -243,7 +256,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三個人，大約兩個右眼。",
-   "y": null
+   "y": null,
+   "en": "About two in three are right-eyed."
   },
   {
    "t": [
@@ -254,7 +268,8 @@
    "need": 2.5,
    "words": 8,
    "text": "站太側，鼻子會擋到。",
-   "y": null
+   "y": null,
+   "en": "Turn too far, and your nose blocks it."
   },
   {
    "t": [
@@ -265,7 +280,8 @@
    "need": 2.75,
    "words": 9,
    "text": "臉對著他，兩眼都看球。",
-   "y": null
+   "y": null,
+   "en": "Face him, both eyes on the ball."
   },
   {
    "t": [
@@ -276,7 +292,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我只有一隻，不用選。",
-   "y": null
+   "y": null,
+   "en": "I only have one. Easy choice."
   }
  ],
  "labels": [
@@ -333,7 +350,7 @@
    54.08
   ]
  ],
- "ig": "你慣用右手，那你慣用哪一隻眼睛？👁️\n\n1. 手機立好，退後一步\n2. 兩隻手往前伸，圍一個小小的洞\n3. 兩隻眼睛都打開，從洞裡看球\n4. 手不要動。閉左眼，再換右眼\n\n有一隻眼睛看得到球，\n另一隻一看，球就跑掉了。\n看得到球的那隻，就是你的主眼。\n\n大概三個人裡面，兩個是右眼，一個是左眼。\n跟你用哪一隻手不一定一樣。\n\n打網球接發球的時候，不要站得太側，\n鼻子會擋住一隻眼睛。\n臉對著他，兩隻眼睛一起看球。\n\n你是哪一隻？旁邊的人呢？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "你慣用右手，那你慣用哪一隻眼睛？👁️\n\n1. 手機立好，退後一步\n2. 兩隻手往前伸，圍一個小小的洞\n3. 兩隻眼睛都打開，從洞裡看球\n4. 手不要動。閉左眼，再換右眼\n\n有一隻眼睛看得到球，\n另一隻一看，球就跑掉了。\n看得到球的那隻，就是你的主眼。\n\n大概三個人裡面，兩個是右眼，一個是左眼。\n跟你用哪一隻手不一定一樣。\n\n打網球接發球的時候，不要站得太側，\n鼻子會擋住一隻眼睛。\n臉對著他，兩隻眼睛一起看球。\n\n你是哪一隻？旁邊的人呢？\n\nLook at a ball through a small hole in your hands, then close one eye at a time. The eye that still sees it is your dominant eye 👁️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "兩隻手圍一個小洞，從洞裡看球。\n\n閉左眼，再換右眼。\n\n看得到球的那隻，就是你的主眼。\n\n三個人裡面，大約兩個是右眼。你是哪一隻？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -348,5 +365,10 @@
    "接發球：臉對著對手",
    "TennisOne〈QuickTip: Return of Serve〉，Hank Pfister：接發球第一件事是身體正面對著來球的方向；轉得太側的時候，鼻子會擋住遠的那隻眼睛的視線（兩隻眼睛看得到的範圍在正前方重疊）"
   ]
- ]
+ ],
+ "zh": "4f8664e4fa0e57d02b34bd4f6e5779612d1b00f8",
+ "en": {
+  "title": "Are you right-eyed or left-eyed?",
+  "ig": "Look at a ball through a small hole in your hands, then close one eye at a time. The eye that still sees it is your dominant eye 👁️"
+ }
 }

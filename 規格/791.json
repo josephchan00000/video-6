@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How many tennis balls fit in a bus?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先猜，再倒給你看。",
-   "y": null
+   "y": null,
+   "en": "Guess first, then we'll pour."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，玻璃罐。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，行李箱。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，浴缸。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，轎車。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一關，公車。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "一籃，七十五顆。",
-   "y": null
+   "y": null,
+   "en": "One basket holds 75."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 3.0,
    "words": 10,
    "text": "一分鐘打十五顆，五分鐘。",
-   "y": null
+   "y": null,
+   "en": "Fifteen a minute: five minutes."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 4,
    "text": "公車，滿了。",
-   "y": null
+   "y": null,
+   "en": "The bus is full."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.0,
    "words": 6,
    "text": "司機還在裡面。",
-   "y": null
+   "y": null,
+   "en": "The driver is still inside."
   }
  ],
  "labels": [
@@ -292,7 +303,7 @@
    54.21
   ]
  ],
- "ig": "一台公車，塞得下幾顆網球？🎾🚌\n\n每一關先猜，再真的倒給你看：\n① 玻璃罐\n② 行李箱\n③ 浴缸\n④ 轎車\n⑤ 公車\n\n圓的東西亂倒，中間一定有縫，只塞得滿六成多。前三關是一顆一顆算的，轎車和公車是用車子裡面的大小去估的。\n\n會估算，練球就會安排：一個常見的球籃大約裝七十五顆，一分鐘打十五顆，五分鐘剛好打完一籃。想練半小時，就知道要準備幾籃。\n\n你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一台公車，塞得下幾顆網球？🎾🚌\n\n每一關先猜，再真的倒給你看：\n① 玻璃罐\n② 行李箱\n③ 浴缸\n④ 轎車\n⑤ 公車\n\n圓的東西亂倒，中間一定有縫，只塞得滿六成多。前三關是一顆一顆算的，轎車和公車是用車子裡面的大小去估的。\n\n會估算，練球就會安排：一個常見的球籃大約裝七十五顆，一分鐘打十五顆，五分鐘剛好打完一籃。想練半小時，就知道要準備幾籃。\n\n你猜對幾關？\n\nHow many balls fit in a jar, a suitcase, a bathtub, a car, a bus? 🚌 One practice basket holds about 75. At 15 a minute, that's five minutes of hitting.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一台公車，塞得下幾顆網球？🎾🚌\n\n先猜，再倒給你看。玻璃罐、行李箱、浴缸、轎車，最後一台公車。\n\n圓的東西亂倒，只塞得滿六成多。\n\n會估算，練球也會安排：一籃七十五顆，一分鐘打十五顆，五分鐘打完。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -319,5 +330,10 @@
    "一籃七十五顆",
    "常見的提籃容量就是 75 顆（好幾家廠商的規格）；一分鐘 15 顆＝四秒一顆，75 ÷ 15 ＝ 5 分鐘"
   ]
- ]
+ ],
+ "zh": "2d560d60a38cded4fe58ffb6a0c32fb37e6b7531",
+ "en": {
+  "title": "How many tennis balls fit in a bus?",
+  "ig": "How many balls fit in a jar, a suitcase, a bathtub, a car, a bus? 🚌 One practice basket holds about 75. At 15 a minute, that's five minutes of hitting."
+ }
 }
