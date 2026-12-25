@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which key opens this lock?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看鎖孔，選鑰匙。",
-   "y": null
+   "y": null,
+   "en": "Check the keyhole, pick a key."
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手揮拍，先看拍面。",
-   "y": null
+   "y": null,
+   "en": "When they swing, watch the racket face."
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 3.0,
    "words": 10,
    "text": "拍面朝哪邊，球就往哪邊。",
-   "y": null
+   "y": null,
+   "en": "Where the face points, the ball goes."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "門一直都是開的。",
-   "y": null
+   "y": null,
+   "en": "The door was open the whole time."
   }
  ],
  "labels": [
@@ -347,7 +352,7 @@
    54.08
   ]
  ],
- "ig": "哪一把鑰匙，開得了這個鎖？五扇門，一扇比一扇難，三秒選一把。\n\n看鎖孔的形狀，一格一格對：突出來多少、在上面還是下面。越後面的鑰匙越像，只差一點點。\n\n最後一扇門選對了也沒有用，因為它根本沒有鎖。\n\n打球也是先看清楚再動。對手揮拍的時候看他的拍面朝哪邊，球大多就往哪邊去，看到了再跑，比亂猜快。\n\n你卡在第幾扇門？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "哪一把鑰匙，開得了這個鎖？五扇門，一扇比一扇難，三秒選一把。\n\n看鎖孔的形狀，一格一格對：突出來多少、在上面還是下面。越後面的鑰匙越像，只差一點點。\n\n最後一扇門選對了也沒有用，因為它根本沒有鎖。\n\n打球也是先看清楚再動。對手揮拍的時候看他的拍面朝哪邊，球大多就往哪邊去，看到了再跑，比亂猜快。\n\n你卡在第幾扇門？\n\nFive doors, five keys, three seconds each. The last lock isn't even locked 🔑 On court, read before you run: where the racket face points, the ball usually goes.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "哪一把鑰匙，開得了這個鎖？\n\n五扇門，鑰匙越來越像。最後一扇根本沒有鎖。\n\n對手揮拍先看拍面，拍面朝哪邊，球大多就往哪邊。\n\n你卡在第幾扇？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +367,10 @@
    "門一直都是開的",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f64c260f73b832d57c01f52475f7baac8f2ad3e0",
+ "en": {
+  "title": "Which key opens this lock?",
+  "ig": "Five doors, five keys, three seconds each. The last lock isn't even locked 🔑 On court, read before you run: where the racket face points, the ball usually goes."
+ }
 }
