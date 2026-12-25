@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A total eclipse. Can you catch the moment?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Press the moment the sun is fully covered."
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 2.75,
    "words": 9,
    "text": "真的日食，不能直接看。",
-   "y": null
+   "y": null,
+   "en": "Never look straight at a real eclipse."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "要戴，日食眼鏡。",
-   "y": null
+   "y": null,
+   "en": "Wear proper eclipse glasses."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 2.75,
    "words": 9,
    "text": "太陽刺眼？舉手擋住它。",
-   "y": null
+   "y": null,
+   "en": "Sun in your eyes? Block it with your hand."
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "等一年，就等這一秒。",
-   "y": null
+   "y": null,
+   "en": "A whole year of waiting for this second."
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「我擋到了嗎？」",
-   "y": null
+   "y": null,
+   "en": "\"Am I in the way?\""
   }
  ],
  "labels": [
@@ -273,7 +280,7 @@
    58.5
   ]
  ],
- "ig": "太陽全部不見的，只有一格。\n\n看準那一格，按住螢幕，停在哪裡就是幾分。\n差一格，太陽就會漏出來一點點。\n\n五關五顆星球：有兩個月亮的，有快蓋住了又停一下的，\n最後一關蓋住太陽的是一顆網球。\n\n真的日食不能直接看，要戴專用的日食眼鏡，墨鏡不行。\n打高壓球太陽很刺眼的時候，用另一隻手舉起來擋住它，球就看得到了。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "太陽全部不見的，只有一格。\n\n看準那一格，按住螢幕，停在哪裡就是幾分。\n差一格，太陽就會漏出來一點點。\n\n五關五顆星球：有兩個月亮的，有快蓋住了又停一下的，\n最後一關蓋住太陽的是一顆網球。\n\n真的日食不能直接看，要戴專用的日食眼鏡，墨鏡不行。\n打高壓球太陽很刺眼的時候，用另一隻手舉起來擋住它，球就看得到了。\n\n你按到幾分？\n\nOnly one frame is completely dark 🌑 Press right then. One frame off and the sun leaks out. For a real eclipse, wear proper eclipse glasses. Sunglasses aren't enough. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "日全食，太陽全部不見的只有一格。\n\n看準那一格，按住螢幕，停在哪裡就是幾分。\n第四關月亮會停一下，很煩。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -288,5 +295,10 @@
    "太陽刺眼就舉手擋住它",
    "打高壓球要舉起沒拿拍的手（USTA 高壓球教學、University of Georgia 網球教材）；用那隻手順便擋太陽是教練常講的方法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "e47b8cc9bb8b56e9c14286580c5834497edf02de",
+ "en": {
+  "title": "A total eclipse. Can you catch the moment?",
+  "ig": "Only one frame is completely dark 🌑 Press right then. One frame off and the sun leaks out. For a real eclipse, wear proper eclipse glasses. Sunglasses aren't enough. How high did you score?"
+ }
 }

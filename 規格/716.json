@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "First gear turns right. And the last one?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一個，往哪轉？",
-   "y": null
+   "y": null,
+   "en": "Which way does the last one turn?"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "身體，也是一節傳一節。",
-   "y": null
+   "y": null,
+   "en": "Feet, hips, shoulders, hand, racket. A chain."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "中間一節卡住，",
-   "y": null
+   "y": null,
+   "en": "One link gets stuck,"
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "後面，全部不動。",
-   "y": null
+   "y": null,
+   "en": "and everything after it stops."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "卡住的，是他。",
-   "y": null
+   "y": null,
+   "en": "He's the one who's stuck."
   }
  ],
  "labels": [
@@ -261,7 +267,7 @@
    47.88
   ]
  ],
- "ig": "第一個齒輪往右轉，最後一個往哪邊⚙️\n\n三個、六個、加皮帶、皮帶交叉，\n最後一關圍成一圈……\n先選好，再看答案。\n\n小抄：碰在一起的齒輪方向相反，\n皮帶同方向，皮帶打叉就反過來。\n\n身體打球也是一節傳一節：腳、腰、肩、手、拍。\n中間一節卡住，後面就不會動。\n今天打球先看看，你是哪一節沒轉？\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "第一個齒輪往右轉，最後一個往哪邊⚙️\n\n三個、六個、加皮帶、皮帶交叉，\n最後一關圍成一圈……\n先選好，再看答案。\n\n小抄：碰在一起的齒輪方向相反，\n皮帶同方向，皮帶打叉就反過來。\n\n身體打球也是一節傳一節：腳、腰、肩、手、拍。\n中間一節卡住，後面就不會動。\n今天打球先看看，你是哪一節沒轉？\n\n你答對幾關？\n\nThe first gear turns right. Which way does the last one go? ⚙️ Three gears, six, a belt, a crossed belt, and then a full circle. Touching gears turn opposite ways. Your swing is a chain, too: feet, hips, shoulders, hand, racket.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰⚙️\n\n第一個齒輪往右轉，最後一個往哪邊？\n五關，最後一關很多人會生氣。\n\n我自己的身體大概是腰那一節卡住。\n\n腳、腰、肩、手、拍，一節傳一節。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +286,10 @@
    "卡住的是他",
    "劇情"
   ]
- ]
+ ],
+ "zh": "4f8664e4fa0e57d02b34bd4f6e5779612d1b00f8",
+ "en": {
+  "title": "First gear turns right. And the last one?",
+  "ig": "The first gear turns right. Which way does the last one go? ⚙️ Three gears, six, a belt, a crossed belt, and then a full circle. Touching gears turn opposite ways. Your swing is a chain, too: feet, hips, shoulders, hand, racket."
+ }
 }
