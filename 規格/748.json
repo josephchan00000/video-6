@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Seen from above. What is this thing?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.25,
    "words": 7,
    "text": "從頭頂看，這是誰？",
-   "y": null
+   "y": null,
+   "en": "From above, who is this?"
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 1.8,
    "words": 3,
    "text": "向日葵。",
-   "y": null
+   "y": null,
+   "en": "A sunflower."
   },
   {
    "t": [
@@ -110,7 +113,8 @@
    "need": 1.8,
    "words": 3,
    "text": "衛生紙！",
-   "y": null
+   "y": null,
+   "en": "Toilet paper!"
   },
   {
    "t": [
@@ -132,7 +136,8 @@
    "need": 1.8,
    "words": 3,
    "text": "椰子樹！",
-   "y": null
+   "y": null,
+   "en": "A palm tree!"
   },
   {
    "t": [
@@ -154,7 +159,8 @@
    "need": 1.8,
    "words": 3,
    "text": "平底鍋！",
-   "y": null
+   "y": null,
+   "en": "A frying pan!"
   },
   {
    "t": [
@@ -176,7 +182,8 @@
    "need": 1.8,
    "words": 3,
    "text": "番茄醬！",
-   "y": null
+   "y": null,
+   "en": "Ketchup!"
   },
   {
    "t": [
@@ -187,7 +194,8 @@
    "need": 2.75,
    "words": 9,
    "text": "被拉到場外，打高、打深。",
-   "y": null
+   "y": null,
+   "en": "Pulled off court? Hit it high and deep."
   },
   {
    "t": [
@@ -198,7 +206,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球在天上，才跑得回來。",
-   "y": null
+   "y": null,
+   "en": "It buys you time to run back."
   },
   {
    "t": [
@@ -220,7 +229,8 @@
    "need": 1.8,
    "words": 5,
    "text": "是你的影子。",
-   "y": null
+   "y": null,
+   "en": "It's your shadow."
   }
  ],
  "labels": [
@@ -317,7 +327,7 @@
    51.58
   ]
  ],
- "ig": "空拍機停在正上方，只看得到頭頂，你認得出他們嗎？🚁\n\n第一關是一個圈，第二關是一個叉，第三關是一條線，第四關是一顆紅色按鈕。\n最後一關，沒有人。\n\n從上面看球場也很有意思。\n被拉到場外的時候，不要急著打平的，打高、打深，球在天上飛久一點，你才有時間跑回中間。\n\n你猜對幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #空拍",
+ "ig": "空拍機停在正上方，只看得到頭頂，你認得出他們嗎？🚁\n\n第一關是一個圈，第二關是一個叉，第三關是一條線，第四關是一顆紅色按鈕。\n最後一關，沒有人。\n\n從上面看球場也很有意思。\n被拉到場外的時候，不要急著打平的，打高、打深，球在天上飛久一點，你才有時間跑回中間。\n\n你猜對幾個？\n\nThe drone only sees the tops of their heads. Can you tell who they are? 🚁 From up there you also see why a high, deep ball works: when you're pulled off court, it buys you time to run back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #空拍",
  "threads": "空拍機停在正上方，只看得到頭頂，你認得出他們嗎？🚁\n\n一個圈、一個叉、一條線、一顆紅色按鈕，最後一關沒有人。\n\n從上面看就懂了：被拉到場外，打高、打深，球在天上久一點，你才跑得回來。\n\n你猜對幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -328,5 +338,10 @@
    "被拉到場外打高打深",
    "一般教練做法：防守時用高又深的球爭取回位的時間（跟 423 同一個出處）"
   ]
- ]
+ ],
+ "zh": "2a78b67c2704432a8b50f08a7b46bca6ecd7d3ce",
+ "en": {
+  "title": "Seen from above. What is this thing?",
+  "ig": "The drone only sees the tops of their heads. Can you tell who they are? 🚁 From up there you also see why a high, deep ball works: when you're pulled off court, it buys you time to run back."
+ }
 }

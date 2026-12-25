@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Follow that leaf. Where does it stop?"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盯住葉子，別眨眼。",
-   "y": null
+   "y": null,
+   "en": "Eyes on the leaf. Don't blink."
   },
   {
    "t": [
@@ -139,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "等一下，看後面。",
-   "y": null
+   "y": null,
+   "en": "Wait. Look behind it."
   },
   {
    "t": [
@@ -150,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你有發現嗎？",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -161,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "三十秒，過了一年。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -172,7 +177,8 @@
    "need": 2.75,
    "words": 9,
    "text": "風跟太陽，也一直在變。",
-   "y": null
+   "y": null,
+   "en": "Wind and sun keep changing, too."
   },
   {
    "t": [
@@ -183,7 +189,8 @@
    "need": 2.5,
    "words": 8,
    "text": "換邊，先抬頭看一次。",
-   "y": null
+   "y": null,
+   "en": "At changeovers, look up first."
   },
   {
    "t": [
@@ -194,7 +201,8 @@
    "need": 1.8,
    "words": 4,
    "text": "葉子沒動。",
-   "y": null
+   "y": null,
+   "en": "The leaf didn't move."
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "need": 1.8,
    "words": 5,
    "text": "是季節走了。",
-   "y": null
+   "y": null,
+   "en": "The seasons did."
   }
  ],
  "labels": [],
@@ -235,7 +244,7 @@
    41.96
   ]
  ],
- "ig": "盯住那片葉子，別眨眼。\n最後它停在幾號？先選好，再看答案。\n\n答對了嗎？那後面呢？\n樹、草地、長椅上的人，還有樹上的那一位……\n三十秒，過了一年。\n\n不是你眼睛不好，是人盯著一個東西的時候，慢慢變的東西本來就很難發現。\n\n球場的風和太陽也是這樣，一直在變，只是你在看球。\n每次換邊，先抬頭看一次。\n\n你第一個發現的是哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "盯住那片葉子，別眨眼。\n最後它停在幾號？先選好，再看答案。\n\n答對了嗎？那後面呢？\n樹、草地、長椅上的人，還有樹上的那一位……\n三十秒，過了一年。\n\n不是你眼睛不好，是人盯著一個東西的時候，慢慢變的東西本來就很難發現。\n\n球場的風和太陽也是這樣，一直在變，只是你在看球。\n每次換邊，先抬頭看一次。\n\n你第一個發現的是哪裡？\n\nEyes on the leaf. Now, did you see what happened behind it? 🍁 When you stare at one thing, you miss slow changes. Wind and sun shift during a match, too, so look up at every changeover.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "盯住那片葉子，最後停在幾號？\n\n答對了嗎？那後面變了幾個地方？\n三十秒，過了一年。\n\n你第一個發現的是哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -254,5 +263,10 @@
    "每次換邊先抬頭看一次",
    "教學建議：換邊以後風向和太陽的位置跟剛剛相反"
   ]
- ]
+ ],
+ "zh": "ae18544024dff44952b3e531ce1cdf4aff7951de",
+ "en": {
+  "title": "Follow that leaf. Where does it stop?",
+  "ig": "Eyes on the leaf. Now, did you see what happened behind it? 🍁 When you stare at one thing, you miss slow changes. Wind and sun shift during a match, too, so look up at every changeover."
+ }
 }
