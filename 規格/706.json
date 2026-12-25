@@ -1,0 +1,300 @@
+{
+ "id": "706",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "有辦健身房的人_他在皮夾裡等你",
+ "file": "影片/706_有辦健身房的人_他在皮夾裡等你.mp4",
+ "cover": "首圖/706_有辦健身房的人_他在皮夾裡等你.jpg",
+ "music": "音軌/706_有辦健身房的人_他在皮夾裡等你_音樂.m4a",
+ "sfx": "音軌/706_有辦健身房的人_他在皮夾裡等你_音效.m4a",
+ "key": "皮夾裡",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 53.5,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   8.0
+  ],
+  [
+   8.0,
+   12.0
+  ],
+  [
+   12.0,
+   16.0
+  ],
+  [
+   16.0,
+   20.0
+  ],
+  [
+   20.0,
+   24.5
+  ],
+  [
+   24.5,
+   27.5
+  ],
+  [
+   27.5,
+   32.0
+  ],
+  [
+   32.0,
+   37.0
+  ],
+  [
+   37.0,
+   41.5
+  ],
+  [
+   41.5,
+   45.0
+  ],
+  [
+   45.0,
+   49.0
+  ],
+  [
+   49.0,
+   53.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "有辦健身房的人／他在皮夾裡等你",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Got a gym card? He's waiting for you."
+  },
+  {
+   "t": [
+    4.5,
+    7.25
+   ],
+   "stays": 7.25,
+   "need": 2.75,
+   "words": 9,
+   "text": "我們一月見過一次面。",
+   "y": null,
+   "en": "We met once, in January."
+  },
+  {
+   "t": [
+    8.29,
+    10.54
+   ],
+   "stays": 10.54,
+   "need": 2.25,
+   "words": 7,
+   "text": "他說，他會天天來。",
+   "y": null,
+   "en": "He said he'd come every day."
+  },
+  {
+   "t": [
+    12.29,
+    15.29
+   ],
+   "stays": 15.29,
+   "need": 3.0,
+   "words": 10,
+   "text": "二月，他說這禮拜比較忙。",
+   "y": null,
+   "en": "February. He said he was busy this week."
+  },
+  {
+   "t": [
+    16.29,
+    19.54
+   ],
+   "stays": 19.54,
+   "need": 3.25,
+   "words": 11,
+   "text": "手搖飲的集點卡，天天出門。",
+   "y": null,
+   "en": "The boba card goes out every day."
+  },
+  {
+   "t": [
+    20.42,
+    22.92
+   ],
+   "stays": 22.92,
+   "need": 2.5,
+   "words": 8,
+   "text": "五月，他看了我一眼。",
+   "y": null,
+   "en": "In May, he looked at me."
+  },
+  {
+   "t": [
+    24.79,
+    26.59
+   ],
+   "stays": 26.59,
+   "need": 1.8,
+   "words": 5,
+   "text": "他在找零錢。",
+   "y": null,
+   "en": "He was looking for change."
+  },
+  {
+   "t": [
+    27.79,
+    30.79
+   ],
+   "stays": 30.79,
+   "need": 3.0,
+   "words": 10,
+   "text": "發票說，他昨天吃鹽酥雞。",
+   "y": null,
+   "en": "The receipt says he had fried chicken last night."
+  },
+  {
+   "t": [
+    32.42,
+    34.92
+   ],
+   "stays": 34.92,
+   "need": 2.5,
+   "words": 8,
+   "text": "沒關係，我自己先練。",
+   "y": null,
+   "en": "It's fine. I'll start without him."
+  },
+  {
+   "t": [
+    37.42,
+    40.17
+   ],
+   "stays": 40.17,
+   "need": 2.75,
+   "words": 9,
+   "text": "跨年那天，他拿我出來。",
+   "y": null,
+   "en": "New Year's Eve. He took me out."
+  },
+  {
+   "t": [
+    42.0,
+    43.8
+   ],
+   "stays": 43.8,
+   "need": 1.8,
+   "words": 4,
+   "text": "「明年，一定。」",
+   "y": null,
+   "en": "\"Next year. I promise.\""
+  },
+  {
+   "t": [
+    45.29,
+    48.54
+   ],
+   "stays": 48.54,
+   "need": 3.25,
+   "words": 11,
+   "text": "一月一號，他真的帶我去了。",
+   "y": null,
+   "en": "January 1st. He really took me there."
+  },
+  {
+   "t": [
+    49.58,
+    51.58
+   ],
+   "stays": 51.58,
+   "need": 2.0,
+   "words": 6,
+   "text": "今年的，見完了。",
+   "y": null,
+   "en": "That's this year done."
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   7.25,
+   8.29
+  ],
+  [
+   10.54,
+   12.29
+  ],
+  [
+   15.29,
+   16.29
+  ],
+  [
+   19.54,
+   20.42
+  ],
+  [
+   22.92,
+   24.79
+  ],
+  [
+   26.59,
+   27.79
+  ],
+  [
+   30.79,
+   32.42
+  ],
+  [
+   34.92,
+   37.42
+  ],
+  [
+   40.17,
+   42.0
+  ],
+  [
+   43.8,
+   45.29
+  ],
+  [
+   48.54,
+   49.58
+  ],
+  [
+   51.58,
+   53.5
+  ]
+ ],
+ "ig": "有辦健身房的人，他在皮夾裡等你。🌧️\n\n我們一月見過一次面。\n他說，他會天天來。\n\n二月，他說這禮拜比較忙。\n五月，他看了我一眼。\n他在找零錢。\n\n跨年那天，他拿我出來：「明年，一定。」\n一月一號，他真的帶我去了。\n門口拍一張照，然後去隔壁買鹽酥雞。🍗\n\n傳給那個有辦卡的人。他還在等。\n\nA love story from inside a wallet. I'm a gym card. We met once, in January. The boba card goes out every day. In May he looked at me. He was looking for change. On January 1st he really took me there: one selfie at the door, then next door for fried chicken. 🍗 Send this to the friend with a gym card.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #健身房 #新年新希望",
+ "threads": "我是一張健身房的會員卡。\n\n我們一月見過一次面。\n他說，他會天天來。\n\n五月，他看了我一眼。\n他在找零錢。\n\n一月一號，他真的帶我去了。\n門口拍一張照，然後去隔壁買鹽酥雞。\n\n今年的，見完了。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "Got a gym card? He's waiting for you.",
+  "ig": "A love story from inside a wallet. I'm a gym card. We met once, in January. The boba card goes out every day. In May he looked at me. He was looking for change. On January 1st he really took me there: one selfie at the door, then next door for fried chicken. 🍗 Send this to the friend with a gym card."
+ }
+}
