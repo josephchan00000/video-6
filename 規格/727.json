@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold the screen to name your racket."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "按住螢幕，它叫什麼？",
-   "y": null
+   "y": null,
+   "en": "Hold the screen. What's its name?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一輪，你的球拍。",
-   "y": null
+   "y": null,
+   "en": "Round 1: your racket."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它叫「第三支了」。",
-   "y": null
+   "y": null,
+   "en": "Its name is \"Number Three.\""
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二輪，你的球鞋。",
-   "y": null
+   "y": null,
+   "en": "Round 2: your shoes."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.5,
    "words": 8,
    "text": "左腳跟右腳，不同姓。",
-   "y": null
+   "y": null,
+   "en": "Left and right have different last names."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三輪，你的膝蓋。",
-   "y": null
+   "y": null,
+   "en": "Round 3: your knees."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.5,
    "words": 8,
    "text": "線不打，也會慢慢鬆。",
-   "y": null
+   "y": null,
+   "en": "Strings go loose even if you never play."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "半年沒換，帶它去換。",
-   "y": null
+   "y": null,
+   "en": "Six months old? Get it restrung."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它有話跟你說。",
-   "y": null
+   "y": null,
+   "en": "It has something to tell you."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它說，你先練習。",
-   "y": null
+   "y": null,
+   "en": "It says: \"Practice first.\""
   }
  ],
  "labels": [
@@ -273,7 +284,7 @@
    39.21
   ]
  ],
- "ig": "按住螢幕，幫你的球拍取名字👇\n\n第一輪：你的球拍\n第二輪：你的球鞋\n第三輪：你的膝蓋\n\n一共 156 個名字，一個只出現 0.17 秒。\n停在哪一張，就去登記，不能退。\n\n取了名字就要照顧它：\n球拍線就算不打，也會慢慢鬆。放半年沒換，帶它去換一次。\n握把布滑了、髒了就換，大約打 10 個小時換一條。\n\n你的球拍叫什麼名字？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #網球教學",
+ "ig": "按住螢幕，幫你的球拍取名字👇\n\n第一輪：你的球拍\n第二輪：你的球鞋\n第三輪：你的膝蓋\n\n一共 156 個名字，一個只出現 0.17 秒。\n停在哪一張，就去登記，不能退。\n\n取了名字就要照顧它：\n球拍線就算不打，也會慢慢鬆。放半年沒換，帶它去換一次。\n握把布滑了、髒了就換，大約打 10 個小時換一條。\n\n你的球拍叫什麼名字？\n\nHold the screen and find out what your racket is called, then your shoes, then your knees. 156 names, 0.17 seconds each, no refunds 📝 And strings go loose even if you never play, so restring them every six months.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #網球教學",
  "threads": "按住螢幕，幫你的球拍取名字。\n\n156 個名字，一個只出現 0.17 秒。\n第二輪是你的球鞋，第三輪是你的膝蓋。\n\n順便提醒：球拍線不打也會慢慢鬆，半年沒換就帶它去換。\n\n你的球拍叫什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -292,5 +303,10 @@
    "握把布 10 小時左右",
    "Babolat 官方說明：每打 5～10 小時換一次；mytennishq.com：10～15 小時"
   ]
- ]
+ ],
+ "zh": "e1427285eda8c68ac61001c03ab06cea61e68432",
+ "en": {
+  "title": "Hold the screen to name your racket.",
+  "ig": "Hold the screen and find out what your racket is called, then your shoes, then your knees. 156 names, 0.17 seconds each, no refunds 📝 And strings go loose even if you never play, so restring them every six months."
+ }
 }
