@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Headphones on. Where does the ball fly?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "戴耳機，閉眼睛聽。",
-   "y": null
+   "y": null,
+   "en": "Headphones on, eyes closed. Listen."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "沒耳機，就看蠟燭。",
-   "y": null
+   "y": null,
+   "en": "No headphones? Watch the candles."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打球，也要用聽的。",
-   "y": null
+   "y": null,
+   "en": "You play tennis with your ears, too."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "拍子越大聲，球越深。",
-   "y": null
+   "y": null,
+   "en": "The louder the hit, the deeper the ball."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先聽到，先起跑。",
-   "y": null
+   "y": null,
+   "en": "Hear it first, start first."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 2,
    "text": "後面。",
-   "y": null
+   "y": null,
+   "en": "Behind you."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……騙你的。",
-   "y": null
+   "y": null,
+   "en": "…Just kidding."
   }
  ],
  "labels": [
@@ -268,7 +276,7 @@
    49.42
   ]
  ],
- "ig": "戴上耳機，閉上眼睛。\n球從左邊、右邊、後面，還是頭頂飛過去？\n\n沒有耳機也可以玩：看蠟燭，哪一支的火會歪。\n\n一共五關，第四關有兩顆，\n最後一關，它會停在你耳邊。\n\n打球也要用聽的。\n有研究找打網球的人看影片猜落點：\n拍子打到球的聲音越大，大家就猜球會飛得越深。\n\n下次練球試試看：對手打到球的那一下，先聽。\n很小聲，準備往前；很大聲，準備往後。\n\n你有沒有回頭看後面？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #戴耳機 #網球教學",
+ "ig": "戴上耳機，閉上眼睛。\n球從左邊、右邊、後面，還是頭頂飛過去？\n\n沒有耳機也可以玩：看蠟燭，哪一支的火會歪。\n\n一共五關，第四關有兩顆，\n最後一關，它會停在你耳邊。\n\n打球也要用聽的。\n有研究找打網球的人看影片猜落點：\n拍子打到球的聲音越大，大家就猜球會飛得越深。\n\n下次練球試試看：對手打到球的那一下，先聽。\n很小聲，準備往前；很大聲，準備往後。\n\n你有沒有回頭看後面？\n\nHeadphones on, eyes closed. Did the ball fly left, right, behind you or over your head? 🎧 No headphones? Watch which candle bends. In one study, the louder the hit, the deeper people guessed the ball would land. So listen: soft, move up; loud, move back. Did you look behind you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #戴耳機 #網球教學",
  "threads": "戴上耳機，閉上眼睛🎧\n\n球從左、右、後面，還是頭頂飛過去？\n沒耳機就看蠟燭，哪一支的火歪了。\n\n打球也要用聽的：很大聲，球通常比較深；很小聲，準備往前。\n\n你有沒有回頭看後面？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -287,5 +295,10 @@
    "最後那句話",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c2e44c4fbc27b562e7c6213a66b21fd2357fdc71",
+ "en": {
+  "title": "Headphones on. Where does the ball fly?",
+  "ig": "Headphones on, eyes closed. Did the ball fly left, right, behind you or over your head? 🎧 No headphones? Watch which candle bends. In one study, the louder the hit, the deeper people guessed the ball would land. So listen: soft, move up; loud, move back. Did you look behind you?"
+ }
 }

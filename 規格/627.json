@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Coach says! Can you keep up?"
   },
   {
    "t": [
@@ -68,7 +69,8 @@
    "y": [
     451,
     554
-   ]
+   ],
+   "en": "Move only if you hear \"Coach says.\""
   },
   {
    "t": [
@@ -79,7 +81,8 @@
    "need": 2.0,
    "words": 6,
    "text": "沒說，就不要動。",
-   "y": null
+   "y": null,
+   "en": "If he doesn't say it, don't move."
   },
   {
    "t": [
@@ -145,7 +148,8 @@
    "need": 1.8,
    "words": 5,
    "text": "教練，你動了。",
-   "y": null
+   "y": null,
+   "en": "Coach, you moved."
   },
   {
    "t": [
@@ -156,7 +160,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你被騙了幾次？",
-   "y": null
+   "y": null,
+   "en": "How many times did he fool you?"
   },
   {
    "t": [
@@ -170,7 +175,8 @@
    "y": [
     414,
     521
-   ]
+   ],
+   "en": "Dino's turn to say it."
   },
   {
    "t": [
@@ -181,7 +187,8 @@
    "need": 2.5,
    "words": 8,
    "text": "場上，每個人都在喊。",
-   "y": null
+   "y": null,
+   "en": "On court, everyone's shouting at you."
   },
   {
    "t": [
@@ -192,7 +199,8 @@
    "need": 2.5,
    "words": 8,
    "text": "上場前，只選一句話。",
-   "y": null
+   "y": null,
+   "en": "Before you play, pick just one tip."
   },
   {
    "t": [
@@ -203,7 +211,8 @@
    "need": 2.0,
    "words": 6,
    "text": "只聽一個人的。",
-   "y": null
+   "y": null,
+   "en": "Listen to just one person."
   }
  ],
  "labels": [
@@ -777,7 +786,7 @@
    46.71
   ]
  ],
- "ig": "站起來玩🦖\n\n聽到「教練說」才可以動。\n沒說，就不要動。\n\n一共五關，越來越快。\n最後一關，連教練自己都做錯。\n\n打球也是這樣：\n隊友在喊、朋友在喊、旁邊的叔叔也在喊。\n每一句都聽，手腳就亂了。\n\n上場前，跟教練說好一句話，今天只聽這一句。\n其他的，下場再說。\n\n你被騙了幾次？老實說。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "站起來玩🦖\n\n聽到「教練說」才可以動。\n沒說，就不要動。\n\n一共五關，越來越快。\n最後一關，連教練自己都做錯。\n\n打球也是這樣：\n隊友在喊、朋友在喊、旁邊的叔叔也在喊。\n每一句都聽，手腳就亂了。\n\n上場前，跟教練說好一句話，今天只聽這一句。\n其他的，下場再說。\n\n你被騙了幾次？老實說。\n\nStand up and play 🦖 Move only when you hear \"Coach says.\" Five levels, faster every time, and in the last one even the coach gets it wrong. On court, everyone shouts advice. Pick one tip with your coach before you play, and listen only to that. How many times did he fool you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "教練說！站起來玩🦖\n\n聽到「教練說」才可以動，沒說就不要動。\n五關，越來越快，最後連教練自己都做錯。\n\n上場也一樣：很多人在喊的時候，只聽一個人的。\n\n你被騙了幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -800,5 +809,10 @@
    "教練掉下去、恐龍當教練",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c2e44c4fbc27b562e7c6213a66b21fd2357fdc71",
+ "en": {
+  "title": "Coach says! Can you keep up?",
+  "ig": "Stand up and play 🦖 Move only when you hear \"Coach says.\" Five levels, faster every time, and in the last one even the coach gets it wrong. On court, everyone shouts advice. Pick one tip with your coach before you play, and listen only to that. How many times did he fool you?"
+ }
 }

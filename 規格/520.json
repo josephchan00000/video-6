@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "So many lines. How many can you name?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Every line on the court has a name."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Hop on. Let's meet them one by one."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     242,
     1500
-   ]
+   ],
+   "en": "The one at the back: the baseline."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "You usually stand behind it."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     242,
     1500
-   ]
+   ],
+   "en": "Along the sides: the sidelines."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1005,
     1497
-   ]
+   ],
+   "en": "Inside for singles, outside for doubles."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     242,
     1497
-   ]
+   ],
+   "en": "Across the front: the service line."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "It's 6.4 meters from the net."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     242,
     1500
-   ]
+   ],
+   "en": "Down the middle: the center line."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Serves have to land in these two boxes."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "There's one more little piece."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     242,
     1497
-   ]
+   ],
+   "en": "The center mark. Just 10 centimeters."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Quiz time. What's this one called?"
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "And this one?"
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     242,
     1500
-   ]
+   ],
+   "en": "Next stop: doubles sideline."
   },
   {
    "t": [
@@ -294,7 +310,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Which one do you step on the most?"
   }
  ],
  "labels": [
@@ -364,7 +381,7 @@
    44.12
   ]
  ],
- "ig": "球場上的線，每一條都有名字。坐車認一次就會了🚃\n\n1 底線：最後面那條，平常站在它後面\n2 邊線：裡面是單打，外面是雙打\n3 發球線：離網子 6.4 公尺\n4 中線：把發球區分成左右兩格\n5 中心標：底線中間那一小段，只有 10 公分\n\n以後教練說「退到底線後面」「踩到發球線」，你就聽得懂了。\n\n你最常踩到哪一條？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球新手",
+ "ig": "球場上的線，每一條都有名字。坐車認一次就會了🚃\n\n1 底線：最後面那條，平常站在它後面\n2 邊線：裡面是單打，外面是雙打\n3 發球線：離網子 6.4 公尺\n4 中線：把發球區分成左右兩格\n5 中心標：底線中間那一小段，只有 10 公分\n\n以後教練說「退到底線後面」「踩到發球線」，你就聽得懂了。\n\n你最常踩到哪一條？\n\nEvery line on the court has a name. One train ride, and you'll know them all 🚃 Baseline at the back, sidelines for singles and doubles, the service line 6.4 meters from the net, the center service line, and the tiny center mark. Which one do you step on the most?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球新手",
  "threads": "球場上的線，都有名字：\n\n底線、單打邊線、雙打邊線、發球線、中線，還有底線中間那一小段，叫中心標，只有十公分。\n\n你最常踩到哪一條？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -379,5 +396,10 @@
    "單打場寬 8.23、雙打場寬 10.97 公尺",
    "同上；場地照這個尺寸畫"
   ]
- ]
+ ],
+ "zh": "c2e44c4fbc27b562e7c6213a66b21fd2357fdc71",
+ "en": {
+  "title": "So many lines. How many can you name?",
+  "ig": "Every line on the court has a name. One train ride, and you'll know them all 🚃 Baseline at the back, sidelines for singles and doubles, the service line 6.4 meters from the net, the center service line, and the tiny center mark. Which one do you step on the most?"
+ }
 }
