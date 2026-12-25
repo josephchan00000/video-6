@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tie a knot without letting go?"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩隻手，抓住兩頭。",
-   "y": null
+   "y": null,
+   "en": "Grab one end in each hand."
   },
   {
    "t": [
@@ -104,7 +106,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不放手，打一個結。",
-   "y": null
+   "y": null,
+   "en": "Tie a knot. Don't let go."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "給你十秒想。",
-   "y": null
+   "y": null,
+   "en": "You have ten seconds."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先把手臂交叉。",
-   "y": null
+   "y": null,
+   "en": "Cross your arms first."
   },
   {
    "t": [
@@ -137,7 +142,8 @@
    "need": 1.8,
    "words": 5,
    "text": "再去抓兩頭。",
-   "y": null
+   "y": null,
+   "en": "Then grab both ends."
   },
   {
    "t": [
@@ -148,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "手拉開，結就好了。",
-   "y": null
+   "y": null,
+   "en": "Pull apart. There's your knot."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二題，綁在手腕上。",
-   "y": null
+   "y": null,
+   "en": "Round two: tied at the wrists."
   },
   {
    "t": [
@@ -170,7 +178,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不解開，分得開嗎？",
-   "y": null
+   "y": null,
+   "en": "Can they split without untying?"
   },
   {
    "t": [
@@ -181,7 +190,8 @@
    "need": 2.25,
    "words": 7,
    "text": "塞進他手腕的圈。",
-   "y": null
+   "y": null,
+   "en": "Push it through his wrist loop."
   },
   {
    "t": [
@@ -192,7 +202,8 @@
    "need": 1.8,
    "words": 5,
    "text": "繞過他的手。",
-   "y": null
+   "y": null,
+   "en": "Over his hand."
   },
   {
    "t": [
@@ -203,7 +214,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拉出來，就分開了。",
-   "y": null
+   "y": null,
+   "en": "Pull it out. You're free."
   },
   {
    "t": [
@@ -214,7 +226,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先轉好，後面就不趕。",
-   "y": null
+   "y": null,
+   "en": "Turn early, and nothing's rushed."
   },
   {
    "t": [
@@ -225,7 +238,8 @@
    "need": 2.5,
    "words": 8,
    "text": "放開以後，我不會解。",
-   "y": null
+   "y": null,
+   "en": "I let go. Now I can't undo it."
   }
  ],
  "labels": [
@@ -311,7 +325,7 @@
    54.21
   ]
  ],
- "ig": "拿一條毛巾，兩隻手各抓一頭。\n不可以放手，打一個結。🧖\n\n想十秒。\n……\n答案：\n1. 毛巾先放著，手臂交叉\n2. 交叉著去抓毛巾的兩頭\n3. 手拉開\n\n結本來就在你的手臂上，你只是把它送給毛巾。\n\n第二題：兩個人的繩子綁在手腕上，互相套住。\n不解開，分得開嗎？\n分得開。圈要鬆一點，繩子塞進他手腕的圈，\n繞過他的手，再拉出來就好了。\n（不要綁太緊，會痛就鬆開。）\n\n打球也一樣，難的事先做完，後面就輕鬆。\n球還沒到，先把身體轉好，揮拍就不用趕。\n\n你幾秒想出來的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "拿一條毛巾，兩隻手各抓一頭。\n不可以放手，打一個結。🧖\n\n想十秒。\n……\n答案：\n1. 毛巾先放著，手臂交叉\n2. 交叉著去抓毛巾的兩頭\n3. 手拉開\n\n結本來就在你的手臂上，你只是把它送給毛巾。\n\n第二題：兩個人的繩子綁在手腕上，互相套住。\n不解開，分得開嗎？\n分得開。圈要鬆一點，繩子塞進他手腕的圈，\n繞過他的手，再拉出來就好了。\n（不要綁太緊，會痛就鬆開。）\n\n打球也一樣，難的事先做完，後面就輕鬆。\n球還沒到，先把身體轉好，揮拍就不用趕。\n\n你幾秒想出來的？\n\nHold both ends of a towel. Don't let go. Now tie a knot 🧖 The trick: cross your arms before you grab it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "拿一條毛巾，兩手各抓一頭，不可以放手，打一個結。\n\n想十秒再看答案。\n\n祕密是：先把手臂交叉，再去抓。\n\n結本來就在你的手臂上。\n\n你幾秒想出來的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -326,5 +340,10 @@
    "先轉好，後面就不趕",
    "一般正手教法：看到球往哪邊來，先轉肩膀和身體，再等球"
   ]
- ]
+ ],
+ "zh": "9e10a6752bdba5380280001e85ac9f6bef58dbaa",
+ "en": {
+  "title": "Tie a knot without letting go?",
+  "ig": "Hold both ends of a towel. Don't let go. Now tie a knot 🧖 The trick: cross your arms before you grab it."
+ }
 }
