@@ -1,0 +1,341 @@
+{
+ "id": "598",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "烏龜送外送_您的餐點快到了",
+ "file": "影片/598_烏龜送外送_您的餐點快到了.mp4",
+ "cover": "首圖/598_烏龜送外送_您的餐點快到了.jpg",
+ "music": "音軌/598_烏龜送外送_您的餐點快到了_音樂.m4a",
+ "sfx": "音軌/598_烏龜送外送_您的餐點快到了_音效.m4a",
+ "key": "快到了",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 43.0,
+ "opening": [
+  0,
+  3.5
+ ],
+ "shots": [
+  [
+   0.0,
+   3.5
+  ],
+  [
+   3.5,
+   6.0
+  ],
+  [
+   6.0,
+   11.0
+  ],
+  [
+   11.0,
+   16.0
+  ],
+  [
+   16.0,
+   20.5
+  ],
+  [
+   20.5,
+   26.5
+  ],
+  [
+   26.5,
+   31.0
+  ],
+  [
+   31.0,
+   38.0
+  ],
+  [
+   38.0,
+   43.0
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.5
+   ],
+   "need": 3.5,
+   "words": 12,
+   "text": "烏龜送外送／您的餐點快到了",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A turtle is delivering your food"
+  },
+  {
+   "t": [
+    3.79,
+    5.59
+   ],
+   "stays": 5.59,
+   "need": 1.8,
+   "words": 3,
+   "text": "「我好餓。」",
+   "y": null,
+   "en": "\"I'm so hungry.\""
+  },
+  {
+   "t": [
+    7.92,
+    10.42
+   ],
+   "stays": 10.42,
+   "need": 2.5,
+   "words": 8,
+   "text": "您的外送員，出發了。",
+   "y": null,
+   "en": "Your driver is on the way."
+  },
+  {
+   "t": [
+    11.71,
+    13.96
+   ],
+   "stays": 13.96,
+   "need": 2.25,
+   "words": 7,
+   "text": "「您的餐點，快到了。」",
+   "y": null,
+   "en": "\"Your order is almost there.\""
+  },
+  {
+   "t": [
+    17.42,
+    19.22
+   ],
+   "stays": 19.22,
+   "need": 1.8,
+   "words": 2,
+   "text": "「借過。」",
+   "y": null,
+   "en": "\"Excuse me.\""
+  },
+  {
+   "t": [
+    20.92,
+    22.72
+   ],
+   "stays": 22.72,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……那是我的嗎？」",
+   "y": null,
+   "en": "\"...Is that mine?\""
+  },
+  {
+   "t": [
+    23.58,
+    25.58
+   ],
+   "stays": 25.58,
+   "need": 2.0,
+   "words": 6,
+   "text": "「要送到府上喔。」",
+   "y": null,
+   "en": "\"I have to bring it to your door.\""
+  },
+  {
+   "t": [
+    27.79,
+    29.59
+   ],
+   "stays": 29.59,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……快到了。」",
+   "y": null,
+   "en": "\"...Almost there.\""
+  },
+  {
+   "t": [
+    32.5,
+    34.3
+   ],
+   "stays": 34.3,
+   "need": 1.8,
+   "words": 5,
+   "text": "「您的鹹酥雞。」",
+   "y": null,
+   "en": "\"Your fried chicken.\""
+  },
+  {
+   "t": [
+    35.29,
+    37.09
+   ],
+   "stays": 37.09,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……還是熱的。」",
+   "y": null,
+   "en": "\"...It's still hot.\""
+  },
+  {
+   "t": [
+    38.42,
+    40.22
+   ],
+   "stays": 40.22,
+   "need": 1.8,
+   "words": 4,
+   "text": "「珍奶，去冰。」",
+   "y": null,
+   "en": "\"A bubble tea, no ice.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    7.25,
+    32.12
+   ],
+   "text": "距離",
+   "y": [
+    235,
+    292
+   ]
+  },
+  {
+   "t": [
+    7.25,
+    32.12
+   ],
+   "text": "0.3 公尺",
+   "y": [
+    280,
+    364
+   ]
+  },
+  {
+   "t": [
+    7.25,
+    32.12
+   ],
+   "text": "預計",
+   "y": [
+    235,
+    292
+   ]
+  },
+  {
+   "t": [
+    7.25,
+    32.12
+   ],
+   "text": "30 分鐘",
+   "y": [
+    280,
+    364
+   ]
+  },
+  {
+   "t": [
+    40.62,
+    42.99
+   ],
+   "text": "距離",
+   "y": [
+    235,
+    292
+   ]
+  },
+  {
+   "t": [
+    40.62,
+    42.99
+   ],
+   "text": "6.0 公尺",
+   "y": [
+    280,
+    364
+   ]
+  },
+  {
+   "t": [
+    40.62,
+    42.99
+   ],
+   "text": "預計",
+   "y": [
+    235,
+    292
+   ]
+  },
+  {
+   "t": [
+    40.62,
+    42.99
+   ],
+   "text": "30 分鐘",
+   "y": [
+    280,
+    364
+   ]
+  }
+ ],
+ "free": [
+  [
+   5.59,
+   7.92
+  ],
+  [
+   10.42,
+   11.71
+  ],
+  [
+   13.96,
+   17.42
+  ],
+  [
+   19.22,
+   20.92
+  ],
+  [
+   22.72,
+   23.58
+  ],
+  [
+   25.58,
+   27.79
+  ],
+  [
+   29.59,
+   32.5
+  ],
+  [
+   34.3,
+   35.29
+  ],
+  [
+   37.09,
+   38.42
+  ],
+  [
+   40.22,
+   43.0
+  ]
+ ],
+ "ig": "點了一份鹹酥雞，外送員是烏龜。🐢\n\n距離 6 公尺，預計 30 分鐘。\n\n春天：「您的餐點，快到了。」\n夏天：被蛞蝓超車。\n秋天：她結婚了，在路上遇到他。\n「……那是我的嗎？」\n「要送到府上喔。」\n冬天：「……快到了。」\n\n最後，還是熱的。\n\n傳給每次都說「我快到了」的那個人。\n\nShe ordered fried chicken. The driver is a turtle. 🐢 6 meters away, ETA 30 minutes. On her wedding day she meets him in the street: \"...Is that mine?\" \"I have to bring it to your door.\" It's still hot when it gets there. Send this to the one who's always \"almost there\".\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #外送 #鹹酥雞",
+ "threads": "烏龜送外送。\n\n距離 6 公尺，預計 30 分鐘。\n\n她在路上遇到他：「那是我的嗎？」\n他說：「要送到府上喔。」\n\n……最後送到的時候，她小孩都會走路了。\n\n還是熱的。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A turtle is delivering your food",
+  "ig": "She ordered fried chicken. The driver is a turtle. 🐢 6 meters away, ETA 30 minutes. On her wedding day she meets him in the street: \"...Is that mine?\" \"I have to bring it to your door.\" It's still hot when it gets there. Send this to the one who's always \"almost there\"."
+ }
+}
