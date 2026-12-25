@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Count the bounces. See the floor?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.25,
    "words": 7,
    "text": "數一數，它彈幾下。",
-   "y": null
+   "y": null,
+   "en": "Count how many times it bounces."
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 1.8,
    "words": 1,
    "text": "停。",
-   "y": null
+   "y": null,
+   "en": "Stop."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你數到幾下？",
-   "y": null
+   "y": null,
+   "en": "How many did you count?"
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 1.8,
    "words": 4,
    "text": "三十四下！",
-   "y": null
+   "y": null,
+   "en": "34!"
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那你有看地板嗎？",
-   "y": null
+   "y": null,
+   "en": "But did you look at the floor?"
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "地板換了四種。",
-   "y": null
+   "y": null,
+   "en": "There were four different floors."
   },
   {
    "t": [
@@ -190,7 +197,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球也換了三顆。",
-   "y": null
+   "y": null,
+   "en": "The ball changed, too. Three of them."
   },
   {
    "t": [
@@ -201,7 +209,8 @@
    "need": 2.5,
    "words": 8,
    "text": "換場地，先丟三顆球。",
-   "y": null
+   "y": null,
+   "en": "New court? Drop three balls first"
   },
   {
    "t": [
@@ -212,7 +221,8 @@
    "need": 1.8,
    "words": 5,
    "text": "看它彈多高。",
-   "y": null
+   "y": null,
+   "en": "and see how high they bounce."
   },
   {
    "t": [
@@ -223,7 +233,8 @@
    "need": 2.5,
    "words": 8,
    "text": "你一路，走到海裡了。",
-   "y": null
+   "y": null,
+   "en": "You walked all the way into the sea."
   }
  ],
  "labels": [
@@ -361,7 +372,7 @@
    54.08
   ]
  ],
- "ig": "一顆球，自己在地上彈。\n從頭數到尾，一共幾下？\n\n先寫下你的答案，再看結果。\n\n答對了嗎？\n那你有看地板嗎？\n\n很專心數的時候，旁邊的東西真的會看不見。\n打球也會這樣：只想著贏，忘了今天換了場地。\n\n草地彈得低，紅土彈得高，硬地在中間。\n所以換場地，先丟三顆球看它彈多高，再開始打。\n\n你是第幾秒發現的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一顆球，自己在地上彈。\n從頭數到尾，一共幾下？\n\n先寫下你的答案，再看結果。\n\n答對了嗎？\n那你有看地板嗎？\n\n很專心數的時候，旁邊的東西真的會看不見。\n打球也會這樣：只想著贏，忘了今天換了場地。\n\n草地彈得低，紅土彈得高，硬地在中間。\n所以換場地，先丟三顆球看它彈多高，再開始打。\n\n你是第幾秒發現的？\n\nOne ball, bouncing on its own. How many times? 🎾 Write down your number first. Got it right? Then did you notice the floor? When you're busy counting, everything around it disappears. So on a new court, drop three balls and see how high they bounce. How many seconds until you noticed?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰：這顆球一共彈了幾下？\n\n先數，再看答案。\n然後老實說，你有看地板嗎？\n\n草地彈得低，紅土彈得高。\n換場地，先丟三顆球看看再打。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -384,5 +395,10 @@
    "洗衣機在海上",
    "劇情"
   ]
- ]
+ ],
+ "zh": "4cfce0984fc10fabef97bd3ca8669da2fd8781e7",
+ "en": {
+  "title": "Count the bounces. See the floor?",
+  "ig": "One ball, bouncing on its own. How many times? 🎾 Write down your number first. Got it right? Then did you notice the floor? When you're busy counting, everything around it disappears. So on a new court, drop three balls and see how high they bounce. How many seconds until you noticed?"
+ }
 }

@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two photos. What's different?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     277,
     404
-   ]
+   ],
+   "en": "Two things are different."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     277,
     404
-   ]
+   ],
+   "en": "You have six seconds."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     295,
     386
-   ]
+   ],
+   "en": "There are two extra sticks under the net."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     277,
     404
-   ]
+   ],
+   "en": "They're called singles sticks."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     287,
     394
-   ]
+   ],
+   "en": "A doubles net needs them for singles."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     287,
     395
-   ]
+   ],
+   "en": "They prop up the sides."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     277,
     405
-   ]
+   ],
+   "en": "Almost 3 cm higher."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     292,
     389
-   ]
+   ],
+   "en": "91 cm outside the singles line."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     277,
     404
-   ]
+   ],
+   "en": "A bit longer than a racket."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     287,
     397
-   ]
+   ],
+   "en": "Look for them at your court today."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     287,
     397
-   ]
+   ],
+   "en": "There's one more. Did you find it?"
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     219,
     338
-   ]
+   ],
+   "en": "Answer: he changed his socks."
   }
  ],
  "labels": [
@@ -352,7 +365,7 @@
    44.29
   ]
  ],
- "ig": "找不同：兩張照片，兩個地方不一樣，給你六秒🔍\n\n（先不要往下看）\n.\n.\n.\n第一個：網子下面，多了兩根棍子。\n它叫「單打支柱」。大部分球場掛的是雙打的網子，照規則，打單打的時候，兩邊要各撐一根，離單打邊線 91 公分，把那裡的網子撐到 1.07 公尺，跟網柱一樣高。\n\n撐起來以後，單打邊線那裡的網子，會高快三公分。打直線的人，差很多喔。\n\n第二個：他換了襪子。\n\n今天就找：去你常去的球場看一眼，有沒有這兩根。\n\n你們球場，有還是沒有？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "找不同：兩張照片，兩個地方不一樣，給你六秒🔍\n\n（先不要往下看）\n.\n.\n.\n第一個：網子下面，多了兩根棍子。\n它叫「單打支柱」。大部分球場掛的是雙打的網子，照規則，打單打的時候，兩邊要各撐一根，離單打邊線 91 公分，把那裡的網子撐到 1.07 公尺，跟網柱一樣高。\n\n撐起來以後，單打邊線那裡的網子，會高快三公分。打直線的人，差很多喔。\n\n第二個：他換了襪子。\n\n今天就找：去你常去的球場看一眼，有沒有這兩根。\n\n你們球場，有還是沒有？\n\nTwo photos, two differences, six seconds 🔍 One: the two sticks under the net. They're called singles sticks. On a doubles net, they go 91 cm outside the singles line and lift the sides by almost 3 cm. Two: he changed his socks. Does your court have singles sticks?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "兩張照片，兩個地方不一樣，給你六秒。\n\n網子下面多了兩根「單打支柱」：雙打網打單打的時候，離單打邊線 91 公分各撐一根，邊邊會高快三公分。\n\n你們球場，有還是沒有？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -375,5 +388,10 @@
    "題目原本寫「看出來的人不到一成」",
    "沒有出處，所以片裡和文案都沒有寫"
   ]
- ]
+ ],
+ "zh": "4cfce0984fc10fabef97bd3ca8669da2fd8781e7",
+ "en": {
+  "title": "Two photos. What's different?",
+  "ig": "Two photos, two differences, six seconds 🔍 One: the two sticks under the net. They're called singles sticks. On a doubles net, they go 91 cm outside the singles line and lift the sides by almost 3 cm. Two: he changed his socks. Does your court have singles sticks?"
+ }
 }
