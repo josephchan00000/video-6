@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Blow at your screen. Go on."
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手機拿近一點。",
-   "y": null
+   "y": null,
+   "en": "Hold your phone closer."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.5,
    "words": 8,
    "text": "數到三，對著螢幕吹。",
-   "y": null
+   "y": null,
+   "en": "Count to three, then blow."
   },
   {
    "t": [
@@ -102,7 +105,8 @@
    "y": [
     218,
     317
-   ]
+   ],
+   "en": "Breath 1: a candle."
   },
   {
    "t": [
@@ -116,7 +120,8 @@
    "y": [
     219,
     316
-   ]
+   ],
+   "en": "Breath 2: a dandelion."
   },
   {
    "t": [
@@ -130,7 +135,8 @@
    "y": [
     219,
     316
-   ]
+   ],
+   "en": "Breath 3: his hair."
   },
   {
    "t": [
@@ -144,7 +150,8 @@
    "y": [
     219,
     316
-   ]
+   ],
+   "en": "Breath 4: a house of cards."
   },
   {
    "t": [
@@ -155,7 +162,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打球也不要憋氣。",
-   "y": null
+   "y": null,
+   "en": "Don't hold your breath in tennis."
   },
   {
    "t": [
@@ -169,7 +177,8 @@
    "y": [
     257,
     398
-   ]
+   ],
+   "en": "When you hit the ball, breathe out."
   },
   {
    "t": [
@@ -180,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一口，準備好。",
-   "y": null
+   "y": null,
+   "en": "Last one. Get ready."
   },
   {
    "t": [
@@ -191,7 +201,8 @@
    "need": 1.8,
    "words": 4,
    "text": "換我吹你。",
-   "y": null
+   "y": null,
+   "en": "My turn to blow at you."
   }
  ],
  "labels": [
@@ -329,7 +340,7 @@
    48.25
   ]
  ],
- "ig": "對著螢幕，吹一口氣。🕯️💨\n\n手機拿近一點，跟著數：三、二、一，吹！\n\n第一口：蠟燭\n第二口：蒲公英\n第三口：他的頭髮\n第四口：紙牌屋\n最後一口……換他吹你。\n\n（手機不知道你有沒有吹。你有吹，看起來就像真的。）\n\n打球也不要憋氣。拍子打到球那一下，把氣呼出來，力氣比較出得來，肩膀也比較不會硬。不用叫很大聲，小小聲「呼」就可以。\n\n你吹倒了幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "對著螢幕，吹一口氣。🕯️💨\n\n手機拿近一點，跟著數：三、二、一，吹！\n\n第一口：蠟燭\n第二口：蒲公英\n第三口：他的頭髮\n第四口：紙牌屋\n最後一口……換他吹你。\n\n（手機不知道你有沒有吹。你有吹，看起來就像真的。）\n\n打球也不要憋氣。拍子打到球那一下，把氣呼出來，力氣比較出得來，肩膀也比較不會硬。不用叫很大聲，小小聲「呼」就可以。\n\n你吹倒了幾個？\n\nHold your phone close, count to three and blow 🕯️ In tennis too, don't hold your breath: let the air out as you hit and your shoulders stay loose.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "對著螢幕，吹一口氣。🕯️💨\n\n三、二、一，吹！蠟燭、蒲公英、假髮、紙牌屋。\n\n最後一口，換他吹你。\n\n打球也不要憋氣：打到球那一下，呼出來。\n\n你吹倒了幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -344,5 +355,10 @@
    "影片不知道你有沒有吹",
    "數完「一」之後 0.72 秒是「吹！」，再過 0.34 秒東西才動：人看到字才開始吹大約要這麼久"
   ]
- ]
+ ],
+ "zh": "d984c9328a9505ea03f986195a25bda9c3ad1729",
+ "en": {
+  "title": "Blow at your screen. Go on.",
+  "ig": "Hold your phone close, count to three and blow 🕯️ In tennis too, don't hold your breath: let the air out as you hit and your shoulders stay loose."
+ }
 }
