@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The ruler drops. Can you catch it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "尺一掉，就按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen the moment it drops."
   },
   {
    "t": [
@@ -95,7 +97,8 @@
    "y": [
     319,
     392
-   ]
+   ],
+   "en": "Where it stops is your score."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，一把尺。",
-   "y": null
+   "y": null,
+   "en": "Round 1: a ruler."
   },
   {
    "t": [
@@ -120,7 +124,8 @@
    "y": [
     567,
     716
-   ]
+   ],
+   "en": "Round 2: a racket."
   },
   {
    "t": [
@@ -134,7 +139,8 @@
    "y": [
     567,
     716
-   ]
+   ],
+   "en": "Round 3: a baguette."
   },
   {
    "t": [
@@ -148,7 +154,8 @@
    "y": [
     574,
     709
-   ]
+   ],
+   "en": "Round 4: a candle."
   },
   {
    "t": [
@@ -162,7 +169,8 @@
    "y": [
     567,
     716
-   ]
+   ],
+   "en": "Final round: a person."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "need": 3.0,
    "words": 10,
    "text": "平均 0.2 秒，20 公分。",
-   "y": null
+   "y": null,
+   "en": "Average: 0.2 seconds, 20 cm."
   },
   {
    "t": [
@@ -184,7 +193,8 @@
    "need": 2.25,
    "words": 7,
    "text": "握緊，不會比較快。",
-   "y": null
+   "y": null,
+   "en": "Squeezing won't make you faster."
   },
   {
    "t": [
@@ -198,7 +208,8 @@
    "y": [
     263,
     400
-   ]
+   ],
+   "en": "Waiting for the ball? Hold it loosely."
   },
   {
    "t": [
@@ -209,7 +220,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「你，沒有接我。」",
-   "y": null
+   "y": null,
+   "en": "“You didn't catch me.”"
   }
  ],
  "labels": [
@@ -545,7 +557,7 @@
    53.17
   ]
  ],
- "ig": "學校做過的反應測試，手機版。\n\n玩法：\n1. 盯著他的手\n2. 一放開，馬上按住螢幕\n3. 停在幾公分，上面會寫，還會寫你用了幾秒\n\n都是用真的重力算的，跟真的尺掉下來一樣快。\n\n一把尺、一支球拍、一條法國麵包、一根蠟燭，最後掉下來的是一個人。\n\n參考：\n10 公分以內：超能力\n17 公分以內：外星人\n23 公分以內：職業\n35 公分以內：一般人\n\n後面幾關他會假裝放手，太早按就會看到「還沒放手」。\n\n很多人以為手握緊一點會比較快，其實不會。等球的時候，球拍輕輕握就好，手比較不累，也比較好換握拍。\n\n你最快幾公分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "學校做過的反應測試，手機版。\n\n玩法：\n1. 盯著他的手\n2. 一放開，馬上按住螢幕\n3. 停在幾公分，上面會寫，還會寫你用了幾秒\n\n都是用真的重力算的，跟真的尺掉下來一樣快。\n\n一把尺、一支球拍、一條法國麵包、一根蠟燭，最後掉下來的是一個人。\n\n參考：\n10 公分以內：超能力\n17 公分以內：外星人\n23 公分以內：職業\n35 公分以內：一般人\n\n後面幾關他會假裝放手，太早按就會看到「還沒放手」。\n\n很多人以為手握緊一點會比較快，其實不會。等球的時候，球拍輕輕握就好，手比較不累，也比較好換握拍。\n\n你最快幾公分？\n\nThe classic ruler-drop test, phone edition. It falls at real speed: under 10 cm is superhuman, around 20 cm is average 📏 And no, squeezing harder doesn't make you faster.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "學校做過的反應測試：尺一掉，馬上點一下畫面。\n\n停在幾公分，上面會寫。用真的重力算的。\n平均大概 20 公分。\n\n最後掉下來的是一個人。你最好接一下。\n\n你幾公分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -568,5 +580,10 @@
    "長度",
    "尺 100 公分、球拍 68.5 公分、法國麵包 60 公分、蠟燭 30 公分、人 172 公分"
   ]
- ]
+ ],
+ "zh": "4f58ac93d3515ac46fa956638664b097150a585b",
+ "en": {
+  "title": "The ruler drops. Can you catch it?",
+  "ig": "The classic ruler-drop test, phone edition. It falls at real speed: under 10 cm is superhuman, around 20 cm is average 📏 And no, squeezing harder doesn't make you faster."
+ }
 }

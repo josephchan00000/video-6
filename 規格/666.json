@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "12 things secretly changed in this video"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.5,
    "words": 8,
    "text": "正拍，只有三個重點。",
-   "y": null
+   "y": null,
+   "en": "A good forehand has three keys."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "y": [
     238,
     350
-   ]
+   ],
+   "en": "One: turn your shoulders."
   },
   {
    "t": [
@@ -98,7 +101,8 @@
    "need": 1.8,
    "words": 5,
    "text": "左手指向球。",
-   "y": null
+   "y": null,
+   "en": "Left hand points at the ball."
   },
   {
    "t": [
@@ -109,7 +113,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二，在身體前面打。",
-   "y": null
+   "y": null,
+   "en": "Two: hit it out in front."
   },
   {
    "t": [
@@ -120,7 +125,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不要等它過來。",
-   "y": null
+   "y": null,
+   "en": "Don't wait for it to reach you."
   },
   {
    "t": [
@@ -131,7 +137,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第三，往肩膀上面揮。",
-   "y": null
+   "y": null,
+   "en": "Three: swing up over the shoulder."
   },
   {
    "t": [
@@ -142,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "拍子繞過脖子。",
-   "y": null
+   "y": null,
+   "en": "Wrap the racket around your neck."
   },
   {
    "t": [
@@ -153,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "轉肩，打前面，繞過去。",
-   "y": null
+   "y": null,
+   "en": "Turn, hit in front, wrap around."
   },
   {
    "t": [
@@ -164,7 +173,8 @@
    "need": 1.8,
    "words": 4,
    "text": "很簡單吧？",
-   "y": null
+   "y": null,
+   "en": "Easy, right?"
   },
   {
    "t": [
@@ -175,7 +185,8 @@
    "need": 1.8,
    "words": 3,
    "text": "好，下課。",
-   "y": null
+   "y": null,
+   "en": "OK, class dismissed."
   },
   {
    "t": [
@@ -186,7 +197,8 @@
    "need": 1.8,
    "words": 3,
    "text": "等一下。",
-   "y": null
+   "y": null,
+   "en": "Hold on."
   },
   {
    "t": [
@@ -197,7 +209,8 @@
    "need": 2.75,
    "words": 9,
    "text": "剛剛換了十二樣東西。",
-   "y": null
+   "y": null,
+   "en": "Twelve things just changed."
   },
   {
    "t": [
@@ -208,7 +221,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你看到幾樣？",
-   "y": null
+   "y": null,
+   "en": "How many did you catch?"
   },
   {
    "t": [
@@ -219,7 +233,8 @@
    "need": 2.75,
    "words": 9,
    "text": "換一個人，一半沒發現。",
-   "y": null
+   "y": null,
+   "en": "Swap a person, and half don't notice."
   },
   {
    "t": [
@@ -230,7 +245,8 @@
    "need": 2.5,
    "words": 8,
    "text": "每一局，重新看對手。",
-   "y": null
+   "y": null,
+   "en": "Look at your opponent anew every game."
   },
   {
    "t": [
@@ -241,7 +257,8 @@
    "need": 3.0,
    "words": 10,
    "text": "我們連教練，都換過一次。",
-   "y": null
+   "y": null,
+   "en": "We even swapped the coach."
   }
  ],
  "labels": [
@@ -542,7 +559,7 @@
    52.25
   ]
  ],
- "ig": "這是一支很正經的正拍教學。\n我們在裡面，偷偷換了十二樣東西。\n\n先看一遍，數數看你抓到幾樣，再看答案。\n\n教學是真的：\n1. 先轉肩，左手指向球\n2. 在身體前面打\n3. 往肩膀上面揮，繞過脖子\n\n騙局也是真的：每一次換鏡頭，就換掉一樣。你越認真聽課，越看不到。\n\n有個很有名的實驗：問路問到一半，把問路的人換成另一個人，大約一半的人沒有發現。\n\n打球也一樣。對手換了站位、換了握拍，你以為自己會看到，其實不會。所以每一局開始，重新看一次。\n\n你抓到幾樣？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這是一支很正經的正拍教學。\n我們在裡面，偷偷換了十二樣東西。\n\n先看一遍，數數看你抓到幾樣，再看答案。\n\n教學是真的：\n1. 先轉肩，左手指向球\n2. 在身體前面打\n3. 往肩膀上面揮，繞過脖子\n\n騙局也是真的：每一次換鏡頭，就換掉一樣。你越認真聽課，越看不到。\n\n有個很有名的實驗：問路問到一半，把問路的人換成另一個人，大約一半的人沒有發現。\n\n打球也一樣。對手換了站位、換了握拍，你以為自己會看到，其實不會。所以每一局開始，重新看一次。\n\n你抓到幾樣？\n\nA perfectly serious forehand lesson, except twelve things change while you're listening. The harder you focus, the less you see 🙈\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "很正經的正拍教學，裡面偷偷換了十二樣東西。\n\n先數數看，再看答案。你越認真聽課，越看不到。\n\n（我們連教練都換過一次。）\n\n你抓到幾樣？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -561,5 +578,10 @@
    "每一局，重新看對手",
    "練習建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "a9adcd5e20c34c17ec440b8a33ccbc941456862d",
+ "en": {
+  "title": "12 things secretly changed in this video",
+  "ig": "A perfectly serious forehand lesson, except twelve things change while you're listening. The harder you focus, the less you see 🙈"
+ }
 }
