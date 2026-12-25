@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is he lying? Watch for one move."
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看身體，別聽嘴巴。",
-   "y": null
+   "y": null,
+   "en": "Watch the body, not the mouth."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "眼睛跟手指，會騙人。",
-   "y": null
+   "y": null,
+   "en": "Eyes and fingers can lie."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "肩膀跟腳尖，不會。",
-   "y": null
+   "y": null,
+   "en": "Shoulders and toes can't."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球，跟著身體走。",
-   "y": null
+   "y": null,
+   "en": "The ball goes where the body goes."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「我沒有說謊。」",
-   "y": null
+   "y": null,
+   "en": "\"I wasn't lying.\""
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「我是演員。」",
-   "y": null
+   "y": null,
+   "en": "\"I'm an actor.\""
   }
  ],
  "labels": [
@@ -335,7 +342,7 @@
    50.58
   ]
  ],
- "ig": "五個人，說同一句話：「我會打斜線。」\n誰在騙你？先選好，再看答案。\n\n嘴巴會騙人，手指會騙人，眼睛也會騙人。\n肩膀轉去哪、腳尖朝哪，比較難演。\n\n對面要打球的時候也一樣，不要看他的眼睛，\n看肩膀和腳尖，球會跟著身體走。\n\n最後那一位……他說他是演員。\n\n你抓到幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "五個人，說同一句話：「我會打斜線。」\n誰在騙你？先選好，再看答案。\n\n嘴巴會騙人，手指會騙人，眼睛也會騙人。\n肩膀轉去哪、腳尖朝哪，比較難演。\n\n對面要打球的時候也一樣，不要看他的眼睛，\n看肩膀和腳尖，球會跟著身體走。\n\n最後那一位……他說他是演員。\n\n你抓到幾個？\n\nFive players say the same thing: \"I'll go crosscourt.\" Who's lying? 🤥 Mouths, fingers and eyes can all fool you. Shoulders and toes are much harder to fake, and the ball goes where the body goes. How many did you catch?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "五個人，說同一句話：「我會打斜線。」\n\n看身體，別聽嘴巴，誰在騙你？\n肩膀跟腳尖，比眼睛老實多了。\n\n你抓到幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -350,5 +357,10 @@
    "眼睛跟手指會騙人",
    "教學講法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "ac525602e4d7e2edc242a16082cac2e83d41d505",
+ "en": {
+  "title": "Is he lying? Watch for one move.",
+  "ig": "Five players say the same thing: \"I'll go crosscourt.\" Who's lying? 🤥 Mouths, fingers and eyes can all fool you. Shoulders and toes are much harder to fake, and the ball goes where the body goes. How many did you catch?"
+ }
 }
