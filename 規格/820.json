@@ -90,7 +90,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Walk this street. Then take a quiz."
   },
   {
    "t": [
@@ -101,7 +102,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看清楚，等一下要考。",
-   "y": null
+   "y": null,
+   "en": "Look closely. There's a quiz."
   },
   {
    "t": [
@@ -115,7 +117,8 @@
    "y": [
     738,
     901
-   ]
+   ],
+   "en": "What did the first shop sell?"
   },
   {
    "t": [
@@ -126,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二題，哪一邊？",
-   "y": null
+   "y": null,
+   "en": "Question 2"
   },
   {
    "t": [
@@ -140,7 +144,8 @@
    "y": [
     728,
     911
-   ]
+   ],
+   "en": "What color was the bike?"
   },
   {
    "t": [
@@ -154,7 +159,8 @@
    "y": [
     738,
     901
-   ]
+   ],
+   "en": "How many balloons were there?"
   },
   {
    "t": [
@@ -165,7 +171,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一題，誰在睡？",
-   "y": null
+   "y": null,
+   "en": "Last question"
   },
   {
    "t": [
@@ -176,7 +183,8 @@
    "need": 2.75,
    "words": 9,
    "text": "到新的球場，先走一圈。",
-   "y": null
+   "y": null,
+   "en": "New court? Walk around it first."
   },
   {
    "t": [
@@ -187,7 +195,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看風、看太陽、看後面。",
-   "y": null
+   "y": null,
+   "en": "Check the wind, the sun, the space behind."
   },
   {
    "t": [
@@ -198,7 +207,8 @@
    "need": 1.8,
    "words": 5,
    "text": "那到底是誰？",
-   "y": null
+   "y": null,
+   "en": "So who was it?"
   },
   {
    "t": [
@@ -209,7 +219,8 @@
    "need": 1.8,
    "words": 5,
    "text": "睡覺的是我。",
-   "y": null
+   "y": null,
+   "en": "It was me."
   }
  ],
  "labels": [
@@ -420,7 +431,7 @@
    49.67
   ]
  ],
- "ig": "剛剛那條街，你記得嗎？👀\n\n跟著一顆球走過整條街，十七秒。然後考你五題：\n\n① 第一家店，賣什麼？\n② 紅色的招牌，在哪一邊？\n③ 腳踏車，什麼顏色？\n④ 氣球，有幾顆？\n⑤ 剛剛，誰在睡覺？\n\n最後一題，不要倒回去看。\n\n打球也一樣：到一個沒去過的球場，先走一圈。風往哪邊吹、太陽在哪一邊、底線後面有多大，先看好再開始打。\n\n你答對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "剛剛那條街，你記得嗎？👀\n\n跟著一顆球走過整條街，十七秒。然後考你五題：\n\n① 第一家店，賣什麼？\n② 紅色的招牌，在哪一邊？\n③ 腳踏車，什麼顏色？\n④ 氣球，有幾顆？\n⑤ 剛剛，誰在睡覺？\n\n最後一題，不要倒回去看。\n\n打球也一樣：到一個沒去過的球場，先走一圈。風往哪邊吹、太陽在哪一邊、底線後面有多大，先看好再開始打。\n\n你答對幾題？\n\nFollow the ball down the street, then five questions: what did the first shop sell? Who was asleep? 👀 On a new court, do the same: check the wind, the sun and the space behind you before you play.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "剛剛那條街，你記得嗎？👀\n\n跟著球走十七秒，然後考你五題。最後一題：剛剛，誰在睡覺？\n\n到新的球場也先走一圈：看風、看太陽、看後面有多大。\n\n你答對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -431,5 +442,10 @@
    "到新的球場先走一圈，看風、看太陽、看底線後面",
    "底線後面的空間每個球場不一樣：ITF 規則附錄的建議，一般球場至少 5.48 公尺、國際比賽 6.40 公尺（Tennis Australia 網站、ITF court-size 文件）。風和太陽會影響拋球和選邊，是教練常講的賽前檢查"
   ]
- ]
+ ],
+ "zh": "87bda9697e30cb90b0a5accb24d93a383dcef2fc",
+ "en": {
+  "title": "Walk this street. Then take a quiz.",
+  "ig": "Follow the ball down the street, then five questions: what did the first shop sell? Who was asleep? 👀 On a new court, do the same: check the wind, the sun and the space behind you before you play."
+ }
 }

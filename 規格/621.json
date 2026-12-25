@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stare at the cross. How many are left?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.5,
    "words": 8,
    "text": "盯著叉叉，眼睛別動。",
-   "y": null
+   "y": null,
+   "en": "Stare at the cross. Don't move your eyes."
   },
   {
    "t": [
@@ -80,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "粉紅球，十二顆都在。",
-   "y": null
+   "y": null,
+   "en": "All twelve pink balls were there."
   },
   {
    "t": [
@@ -94,7 +97,8 @@
    "y": [
     468,
     1155
-   ]
+   ],
+   "en": "No green ball, either. Just lights going off."
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "need": 2.25,
    "words": 7,
    "text": "再一次，數粉紅球。",
-   "y": null
+   "y": null,
+   "en": "Again. Count the pink ones."
   },
   {
    "t": [
@@ -116,7 +121,8 @@
    "need": 2.0,
    "words": 6,
    "text": "綠的，全是假的。",
-   "y": null
+   "y": null,
+   "en": "The green was never there."
   },
   {
    "t": [
@@ -127,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "盯著不動，旁邊會不見。",
-   "y": null
+   "y": null,
+   "en": "Stare too long and things vanish."
   },
   {
    "t": [
@@ -138,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等發球，眼睛要動。",
-   "y": null
+   "y": null,
+   "en": "Returning? Keep your eyes moving."
   },
   {
    "t": [
@@ -149,7 +157,8 @@
    "need": 1.8,
    "words": 4,
    "text": "腳也要動。",
-   "y": null
+   "y": null,
+   "en": "Your feet, too."
   },
   {
    "t": [
@@ -160,7 +169,8 @@
    "need": 3.0,
    "words": 10,
    "text": "眼睛不動，東西就不見了。",
-   "y": null
+   "y": null,
+   "en": "Hold your eyes still, and it's all gone."
   }
  ],
  "labels": [
@@ -206,7 +216,7 @@
    58.71
   ]
  ],
- "ig": "盯著中間的叉叉，眼睛別動。粉紅球剩幾顆？\n\n很多人看到粉紅球一顆一顆不見，還有一顆綠球在跑。\n其實十二顆一直都在，也沒有綠球，只是輪流關燈。\n\n眼睛一直盯著同一個地方，旁邊不動的東西就會慢慢變淡。\n動一下眼睛，全部都會回來。\n\n所以等對手發球的時候，不要瞪著發呆：眼睛動一動，腳也動一動。\n\n你最少的時候，剩幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "盯著中間的叉叉，眼睛別動。粉紅球剩幾顆？\n\n很多人看到粉紅球一顆一顆不見，還有一顆綠球在跑。\n其實十二顆一直都在，也沒有綠球，只是輪流關燈。\n\n眼睛一直盯著同一個地方，旁邊不動的東西就會慢慢變淡。\n動一下眼睛，全部都會回來。\n\n所以等對手發球的時候，不要瞪著發呆：眼睛動一動，腳也動一動。\n\n你最少的時候，剩幾顆？\n\nStare at the cross and don't move your eyes 👀 Many people see the pink balls vanish and a green one running around. All twelve were there the whole time. How few did you get down to?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "盯著中間的叉叉，眼睛別動，數一數粉紅球剩幾顆。\n\n答案：十二顆都在。綠球也是假的。\n\n眼睛不動，旁邊的東西就會慢慢不見。等對手發球的時候，眼睛要動，腳也要動。\n\n你最少剩幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -229,5 +239,10 @@
    "答案",
    "十二顆一直都在；每 4 格換下一顆、關 3 格（ep/621.py 的 ring）"
   ]
- ]
+ ],
+ "zh": "024e775cf6bc7b8ec55a0cdeb21a790f0dd1c6a7",
+ "en": {
+  "title": "Stare at the cross. How many are left?",
+  "ig": "Stare at the cross and don't move your eyes 👀 Many people see the pink balls vanish and a green one running around. All twelve were there the whole time. How few did you get down to?"
+ }
 }

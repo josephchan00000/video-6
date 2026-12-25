@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold your phone flat! It's rolling off!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手機放平，拿穩。",
-   "y": null
+   "y": null,
+   "en": "Hold your phone flat. Steady."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球滾走，就往另一邊歪。",
-   "y": null
+   "y": null,
+   "en": "If it rolls, tilt the other way."
   },
   {
    "t": [
@@ -147,7 +150,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一次，手不要動。",
-   "y": null
+   "y": null,
+   "en": "Last one. Don't move your hands."
   },
   {
    "t": [
@@ -158,7 +162,8 @@
    "need": 3.0,
    "words": 10,
    "text": "影片，不知道你有沒有動。",
-   "y": null
+   "y": null,
+   "en": "A video can't tell if you moved."
   },
   {
    "t": [
@@ -169,7 +174,8 @@
    "need": 2.75,
    "words": 9,
    "text": "站著不動，身體也在晃。",
-   "y": null
+   "y": null,
+   "en": "Even standing still, your body sways."
   },
   {
    "t": [
@@ -180,7 +186,8 @@
    "need": 2.75,
    "words": 9,
    "text": "等球的時候，腳不要停。",
-   "y": null
+   "y": null,
+   "en": "So while you wait, keep your feet moving."
   },
   {
    "t": [
@@ -191,7 +198,8 @@
    "need": 2.5,
    "words": 8,
    "text": "「影片怎麼可能知道。」",
-   "y": null
+   "y": null,
+   "en": "\"How would a video know?\""
   }
  ],
  "labels": [
@@ -490,7 +498,7 @@
    57.67
   ]
  ],
- "ig": "手機放平，球要掉下去了！📱\n\n玩法：\n1. 坐好，手機放平，拿穩\n2. 球往哪邊滾，手機就往另一邊歪\n3. 一顆球、兩顆球、一碗湯、一隻企鵝\n\n最後一次，手不要動。\n然後你就會發現一件事……\n\n知道是假的，再看一次，手還是會歪。\n\n身體其實從來沒有真的「不動」：站著的時候，重心一直在小小地晃，一直在小小地調整。\n等球的時候也一樣，腳不要停，小小的步一直動，才來得及出發。\n\n你的手機歪了幾次？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "手機放平，球要掉下去了！📱\n\n玩法：\n1. 坐好，手機放平，拿穩\n2. 球往哪邊滾，手機就往另一邊歪\n3. 一顆球、兩顆球、一碗湯、一隻企鵝\n\n最後一次，手不要動。\n然後你就會發現一件事……\n\n知道是假的，再看一次，手還是會歪。\n\n身體其實從來沒有真的「不動」：站著的時候，重心一直在小小地晃，一直在小小地調整。\n等球的時候也一樣，腳不要停，小小的步一直動，才來得及出發。\n\n你的手機歪了幾次？\n\nHold your phone flat, the ball's rolling off! 📱 One ball, two balls, a bowl of soup, a penguin. Then one last time without moving your hands… How many times did you tilt it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "手機放平！球要掉下去了。\n\n球往哪邊滾，手機就往另一邊歪。\n最後一次，手不要動。\n\n你的手機歪了幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -509,5 +517,10 @@
    "等球腳不要停",
    "WTA〈Fit for tennis: the importance of footwork〉：前三步要快；有風的時候用小小的步一直到打到球"
   ]
- ]
+ ],
+ "zh": "c12a35126c115e56300701da84a26c343063fb61",
+ "en": {
+  "title": "Hold your phone flat! It's rolling off!",
+  "ig": "Hold your phone flat, the ball's rolling off! 📱 One ball, two balls, a bowl of soup, a penguin. Then one last time without moving your hands… How many times did you tilt it?"
+ }
 }
