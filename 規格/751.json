@@ -94,7 +94,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Why did he throw his racket in the lake?"
   },
   {
    "t": [
@@ -105,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看五個線索，猜原因。",
-   "y": null
+   "y": null,
+   "en": "Five clues. Can you guess why?"
   },
   {
    "t": [
@@ -116,7 +118,8 @@
    "need": 1.8,
    "words": 3,
    "text": "他在哭。",
-   "y": null
+   "y": null,
+   "en": "He's crying."
   },
   {
    "t": [
@@ -127,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球拍，是新的。",
-   "y": null
+   "y": null,
+   "en": "The racket is brand new."
   },
   {
    "t": [
@@ -138,7 +142,8 @@
    "need": 2.25,
    "words": 7,
    "text": "湖面，一直冒泡泡。",
-   "y": null
+   "y": null,
+   "en": "Bubbles keep coming up from the lake."
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 2.5,
    "words": 8,
    "text": "旁邊，站著他的老闆。",
-   "y": null
+   "y": null,
+   "en": "His boss is standing next to him."
   },
   {
    "t": [
@@ -160,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "地上，有一條小毛巾。",
-   "y": null
+   "y": null,
+   "en": "There's a little towel on the dock."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他為什麼要丟？",
-   "y": null
+   "y": null,
+   "en": "So why did he throw it?"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "need": 2.25,
    "words": 7,
    "text": "C，它自己要求的。",
-   "y": null
+   "y": null,
+   "en": "C. The racket asked him to."
   },
   {
    "t": [
@@ -193,7 +202,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他哭，是感動。",
-   "y": null
+   "y": null,
+   "en": "The tears? Pure pride."
   },
   {
    "t": [
@@ -204,7 +214,8 @@
    "need": 2.0,
    "words": 6,
    "text": "泡泡，是練換氣。",
-   "y": null
+   "y": null,
+   "en": "The bubbles? Breathing practice."
   },
   {
    "t": [
@@ -215,7 +226,8 @@
    "need": 2.0,
    "words": 6,
    "text": "老闆，是救生員。",
-   "y": null
+   "y": null,
+   "en": "The boss? He's the lifeguard."
   },
   {
    "t": [
@@ -226,7 +238,8 @@
    "need": 2.25,
    "words": 7,
    "text": "打不到，別怪球拍。",
-   "y": null
+   "y": null,
+   "en": "Missed it? Don't blame the racket."
   },
   {
    "t": [
@@ -240,7 +253,8 @@
    "y": [
     279,
     376
-   ]
+   ],
+   "en": "First ask: did your feet get there?"
   },
   {
    "t": [
@@ -251,7 +265,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它為什麼下水？",
-   "y": null
+   "y": null,
+   "en": "So why did it go in the water?"
   },
   {
    "t": [
@@ -262,7 +277,8 @@
    "need": 2.5,
    "words": 8,
    "text": "因為，它說它想游泳。",
-   "y": null
+   "y": null,
+   "en": "It said it wanted to swim."
   }
  ],
  "labels": [
@@ -296,7 +312,7 @@
    26.83
   ]
  ],
- "ig": "他為什麼把球拍丟進湖裡？🌫️\n\n五個線索，猜猜看：\n① 他在哭\n② 球拍是新的\n③ 湖面一直冒泡泡\n④ 旁邊站著他的老闆\n⑤ 地上有一條小毛巾\n\n先猜，再看答案。\n\n打輸的時候，很多人第一個怪球拍。其實大部分打不好的球，是腳沒有到位，手只好去硬湊。先看自己的腳到了沒，球拍沒有做錯事。\n\n你在第幾個線索就猜到了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他為什麼把球拍丟進湖裡？🌫️\n\n五個線索，猜猜看：\n① 他在哭\n② 球拍是新的\n③ 湖面一直冒泡泡\n④ 旁邊站著他的老闆\n⑤ 地上有一條小毛巾\n\n先猜，再看答案。\n\n打輸的時候，很多人第一個怪球拍。其實大部分打不好的球，是腳沒有到位，手只好去硬湊。先看自己的腳到了沒，球拍沒有做錯事。\n\n你在第幾個線索就猜到了？\n\nA new racket, a crying man, bubbles in the lake. Which clue gave it away? 🌫️ And next time you miss, check your feet before you blame the racket.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "他為什麼把球拍丟進湖裡？🌫️\n\n他在哭。球拍是新的。湖面有泡泡。\n旁邊站著他的老闆。地上有一條小毛巾。\n\n打不到球，先別怪球拍，先看你的腳到了沒。\n\n你在第幾個線索就猜到了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -307,5 +323,10 @@
    "五個線索和答案",
    "自己編的故事：哭是感動、泡泡是練換氣、老闆是救生員、小毛巾上印著球拍，是給它擦乾用的"
   ]
- ]
+ ],
+ "zh": "273043c77352ebc6c0330aa1297eab9b5a6c9cb3",
+ "en": {
+  "title": "Why did he throw his racket in the lake?",
+  "ig": "A new racket, a crying man, bubbles in the lake. Which clue gave it away? 🌫️ And next time you miss, check your feet before you blame the racket."
+ }
 }
