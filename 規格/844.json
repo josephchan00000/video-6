@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#FF961E",
- "name": "反應挑戰_第一滴雨",
- "file": "影片/844_反應挑戰_第一滴雨.mp4",
- "cover": "首圖/844_反應挑戰_第一滴雨.jpg",
- "music": "音軌/844_反應挑戰_第一滴雨_音樂.m4a",
- "sfx": "音軌/844_反應挑戰_第一滴雨_音效.m4a",
- "key": "按",
+ "name": "反應挑戰_衣服還沒收完_第一滴雨落地",
+ "file": "影片/844_反應挑戰_衣服還沒收完_第一滴雨落地.mp4",
+ "cover": "首圖/844_反應挑戰_衣服還沒收完_第一滴雨落地.jpg",
+ "music": "音軌/844_反應挑戰_衣服還沒收完_第一滴雨落地_音樂.m4a",
+ "sfx": "音軌/844_反應挑戰_衣服還沒收完_第一滴雨落地_音效.m4a",
+ "key": "第一滴雨",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "第一滴雨碰到地／那一格，按！",
+   "text": "衣服還沒收完／第一滴雨落地，按！",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Laundry's out! Press when rain lands."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 5,
    "text": "雨滴碰到地，",
-   "y": null
+   "y": null,
+   "en": "When the drop hits the ground,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.75,
    "words": 9,
    "text": "等球過網才跑：來不及。",
-   "y": null
+   "y": null,
+   "en": "Wait till it's over the net? Too late."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他轉肩，你就跑。",
-   "y": null
+   "y": null,
+   "en": "When his shoulders turn, run."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "「那是隔壁在澆花。」",
-   "y": null
+   "y": null,
+   "en": "\"That's the neighbor watering plants.\""
   }
  ],
  "labels": [
@@ -479,7 +485,7 @@
    58.67
   ]
  ],
- "ig": "下雨了，快收衣服！☔\n\n玩法：\n1. 只看雲掉下來的那一滴\n2. 碰到地的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n冷氣會滴水、鳥會……，隔壁也在澆花，都不算。\n最後一關，雨是往上的。\n\n打球也一樣，先看上面，再看下面：\n對手一轉肩膀，就知道他準備往哪邊打，那時候就要動。\n等球過網才跑，常常已經來不及。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "下雨了，快收衣服！☔\n\n玩法：\n1. 只看雲掉下來的那一滴\n2. 碰到地的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n冷氣會滴水、鳥會……，隔壁也在澆花，都不算。\n最後一關，雨是往上的。\n\n打球也一樣，先看上面，再看下面：\n對手一轉肩膀，就知道他準備往哪邊打，那時候就要動。\n等球過網才跑，常常已經來不及。\n\n你按到幾分？\n\nRain! Get the laundry in ☔ Hold the screen when the first drop from the cloud hits the ground. The AC drips too, and so does the neighbor. In tennis, watch his shoulders: when they turn, start running.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "下雨了，快收衣服！\n\n第一滴雨碰到地的那一格，按住螢幕。\n冷氣滴水不算，鳥也不算。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -498,5 +504,10 @@
    "分腿墊步",
    "PMC5304278：職業球員在對手碰球前後就先小跳一下，準備往球的方向跑"
   ]
- ]
+ ],
+ "zh": "051a8767a7c1e281ba97fe03a29c0b5a041e13df",
+ "en": {
+  "title": "Laundry's out! Press when rain lands.",
+  "ig": "Rain! Get the laundry in ☔ Hold the screen when the first drop from the cloud hits the ground. The AC drips too, and so does the neighbor. In tennis, watch his shoulders: when they turn, start running."
+ }
 }

@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "128 players. How many matches to win it?"
   },
   {
    "t": [
@@ -64,7 +65,8 @@
    "y": [
     801,
     918
-   ]
+   ],
+   "en": "Lose once and you go home."
   },
   {
    "t": [
@@ -130,7 +132,8 @@
    "need": 2.5,
    "words": 8,
    "text": "拿冠軍，要連贏七場。",
-   "y": null
+   "y": null,
+   "en": "To win it, you win seven in a row."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "need": 2.5,
    "words": 8,
    "text": "別想七場，想下一場。",
-   "y": null
+   "y": null,
+   "en": "Don't think seven. Think next one."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我輸一場，就懂了。",
-   "y": null
+   "y": null,
+   "en": "I got it after one loss."
   }
  ],
  "labels": [
@@ -367,7 +372,7 @@
    51.58
   ]
  ],
- "ig": "128 個人比賽，輸一場就回家。一共要打幾場，才會剩下一個冠軍？🏆\n\n先不要算 64 加 32 加 16……\n有一個一秒就知道的方法。\n\n每打一場，就有一個人回家。\n要剩下一個人，就要有 127 個人回家。\n所以是 127 場。\n\n100 個人？99 場。幾個人都一樣，少一就對了。\n\n最後一關不一樣：8 個人，每個人都要跟每個人打一次。\n\n這也是比賽時最好用的想法：冠軍要連贏七場，聽起來很可怕，但是你每次要打的，永遠只有下一場。\n\n五關你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "128 個人比賽，輸一場就回家。一共要打幾場，才會剩下一個冠軍？🏆\n\n先不要算 64 加 32 加 16……\n有一個一秒就知道的方法。\n\n每打一場，就有一個人回家。\n要剩下一個人，就要有 127 個人回家。\n所以是 127 場。\n\n100 個人？99 場。幾個人都一樣，少一就對了。\n\n最後一關不一樣：8 個人，每個人都要跟每個人打一次。\n\n這也是比賽時最好用的想法：冠軍要連贏七場，聽起來很可怕，但是你每次要打的，永遠只有下一場。\n\n五關你答對幾關？\n\n128 players, one loss and you're out. How many matches until there's a champion? 🏆 Don't add 64 + 32 + 16. Every match sends one person home, and 127 people have to go home. So, 127.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "128 個人比賽，輸一場就回家。一共要打幾場，才會剩下一個冠軍？🏆\n\n先不要算 64 加 32。\n\n有一個一秒就知道的方法：每打一場，就有一個人回家。\n\n五關你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +391,10 @@
    "100 個人的對戰表",
    "第一輪 36 場、28 個人輪空，之後 64 人照常打，加起來 99 場"
   ]
- ]
+ ],
+ "zh": "3a513d01b28e7439e3720213935607055c8ef940",
+ "en": {
+  "title": "128 players. How many matches to win it?",
+  "ig": "128 players, one loss and you're out. How many matches until there's a champion? 🏆 Don't add 64 + 32 + 16. Every match sends one person home, and 127 people have to go home. So, 127."
+ }
 }
