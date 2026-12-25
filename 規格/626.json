@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pancake in the air! Can you catch it?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "飛到最高，又剛好平。",
-   "y": null
+   "y": null,
+   "en": "At its highest, and perfectly flat:"
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "hold the screen on that frame."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "發球拋球，也一樣。",
-   "y": null
+   "y": null,
+   "en": "A serve toss is the same."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最高的地方，最慢。",
-   "y": null
+   "y": null,
+   "en": "It's slowest at the very top."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那一下，最好打。",
-   "y": null
+   "y": null,
+   "en": "That's the easiest moment to hit."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 4,
    "text": "翻過頭了。",
-   "y": null
+   "y": null,
+   "en": "Flipped too far."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他說，再來一次。",
-   "y": null
+   "y": null,
+   "en": "He says, once more."
   }
  ],
  "labels": [
@@ -294,7 +302,7 @@
    54.13
   ]
  ],
- "ig": "鬆餅飛到最高、又剛好平的那一格，按住螢幕🥞\n\n停在哪一格，上面就是你的分數。五關，每關兩次機會：第一次看，第二次按。\n\n是不是覺得在最高的地方，時間變慢了？\n真的變慢了。東西往上丟，最高點前後最慢。\n\n🎾 發球的拋球也一樣：最高點的前後 0.1 秒，球只動 5 公分\n🎾 所以球拋到最高的附近再打，最不會打歪\n🎾 拋太高，等它掉下來再打，球已經很快了\n\n今天練發球，先看一次你的球停在哪裡。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "鬆餅飛到最高、又剛好平的那一格，按住螢幕🥞\n\n停在哪一格，上面就是你的分數。五關，每關兩次機會：第一次看，第二次按。\n\n是不是覺得在最高的地方，時間變慢了？\n真的變慢了。東西往上丟，最高點前後最慢。\n\n🎾 發球的拋球也一樣：最高點的前後 0.1 秒，球只動 5 公分\n🎾 所以球拋到最高的附近再打，最不會打歪\n🎾 拋太高，等它掉下來再打，球已經很快了\n\n今天練發球，先看一次你的球停在哪裡。\n\n你按到幾分？\n\nHold the screen when the pancake is at its highest and perfectly flat 🥞 Your serve toss slows down at the top too: 0.1 s either side, it moves just 5 cm.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "鬆餅飛到最高、又剛好平的那一格，按住螢幕。\n停在哪一格，上面就是你的分數。\n\n發球拋球也一樣：最高點前後 0.1 秒，球只動 5 公分，那一下最好打。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -313,5 +321,10 @@
    "鬆餅黏在天花板",
    "劇情"
   ]
- ]
+ ],
+ "zh": "574082a2addfc19cf1216c4301a512c5f80c514c",
+ "en": {
+  "title": "Pancake in the air! Can you catch it?",
+  "ig": "Hold the screen when the pancake is at its highest and perfectly flat 🥞 Your serve toss slows down at the top too: 0.1 s either side, it moves just 5 cm."
+ }
 }

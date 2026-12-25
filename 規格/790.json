@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You want bus 307. Stop the right one!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "車頭碰到黃線，",
-   "y": null
+   "y": null,
+   "en": "Nose on the yellow line:"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他一揮拍，先不要跑。",
-   "y": null
+   "y": null,
+   "en": "He swings. Don't run yet."
   },
   {
    "t": [
@@ -172,7 +176,8 @@
    "y": [
     737,
     827
-   ]
+   ],
+   "en": "Racket face up: short ball. Go in."
   },
   {
    "t": [
@@ -186,7 +191,8 @@
    "y": [
     737,
     827
-   ]
+   ],
+   "en": "Swinging forward: deep. Back up."
   },
   {
    "t": [
@@ -197,7 +203,8 @@
    "need": 2.0,
    "words": 6,
    "text": "「末班車。上來睡。」",
-   "y": null
+   "y": null,
+   "en": "\"Last bus. Hop in and sleep.\""
   }
  ],
  "labels": [
@@ -452,7 +459,7 @@
    59.58
   ]
  ],
- "ig": "你的公車是 307。看清楚，來了才招手！🚌\n\n玩法：\n1. 一直會有別的公車：301、370、397\n2. 只有 307，車頭剛好碰到黃線的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n每一關有兩次機會。第二次，它不會停。\n最後一班來的東西，我也沒看過。\n\n打球也一樣，不要對手一揮就跑，先看清楚：\n拍面打開朝天、從上往下切，多半是短球，往前衝。\n拍子往前、往上揮，多半是深球，往後退。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "你的公車是 307。看清楚，來了才招手！🚌\n\n玩法：\n1. 一直會有別的公車：301、370、397\n2. 只有 307，車頭剛好碰到黃線的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n每一關有兩次機會。第二次，它不會停。\n最後一班來的東西，我也沒看過。\n\n打球也一樣，不要對手一揮就跑，先看清楚：\n拍面打開朝天、從上往下切，多半是短球，往前衝。\n拍子往前、往上揮，多半是深球，往後退。\n\n你按到幾分？\n\n301, 370, 397… only the 307 is yours 🚌 On court, read before you run: racket face up usually means a short ball, a full forward swing usually means a deep one.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "你的公車是 307，車頭碰到黃線那一格，按！\n\n前面會一直來 301、370、397，不要上錯車。\n停在哪一格，上面就是你的分數。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -467,5 +474,10 @@
    "一眼就看得出不是平常的抽球",
    "Tennis.com, Quick Tip（2020 年代）：大陸式握拍引拍，拍面打開很多，有經驗的對手馬上知道不是一般正拍"
   ]
- ]
+ ],
+ "zh": "574082a2addfc19cf1216c4301a512c5f80c514c",
+ "en": {
+  "title": "You want bus 307. Stop the right one!",
+  "ig": "301, 370, 397… only the 307 is yours 🚌 On court, read before you run: racket face up usually means a short ball, a full forward swing usually means a deep one."
+ }
 }
