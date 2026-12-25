@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Slides too fast. You'll miss ball two."
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "裡面有兩張是球。",
-   "y": null
+   "y": null,
+   "en": "Two of these slides are balls."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二顆什麼色？",
-   "y": null
+   "y": null,
+   "en": "What color was the second one?"
   },
   {
    "t": [
@@ -94,7 +97,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二顆什麼色？",
-   "y": null
+   "y": null,
+   "en": "What color was the second one?"
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "need": 1.8,
    "words": 4,
    "text": "離得太近。",
-   "y": null
+   "y": null,
+   "en": "They were too close together."
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二顆什麼色？",
-   "y": null
+   "y": null,
+   "en": "What color was the second one?"
   },
   {
    "t": [
@@ -138,7 +144,8 @@
    "need": 1.8,
    "words": 5,
    "text": "隔遠就看到。",
-   "y": null
+   "y": null,
+   "en": "Farther apart, and you see it."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三顆什麼色？",
-   "y": null
+   "y": null,
+   "en": "What color was the third one?"
   },
   {
    "t": [
@@ -171,7 +179,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三顆更難。",
-   "y": null
+   "y": null,
+   "en": "The third one's even harder."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     424,
     575
-   ]
+   ],
+   "en": "​  ​"
   },
   {
    "t": [
@@ -207,7 +217,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他也舉手了。",
-   "y": null
+   "y": null,
+   "en": "He had his hands up, too."
   },
   {
    "t": [
@@ -229,7 +240,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二顆什麼色？",
-   "y": null
+   "y": null,
+   "en": "What color was the second one?"
   },
   {
    "t": [
@@ -240,7 +252,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那你有看到他嗎？",
-   "y": null
+   "y": null,
+   "en": "And did you see him?"
   },
   {
    "t": [
@@ -251,7 +264,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他出現了兩次。",
-   "y": null
+   "y": null,
+   "en": "He was there twice."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看到一個，會漏下一個。",
-   "y": null
+   "y": null,
+   "en": "You catch one and miss the next."
   },
   {
    "t": [
@@ -273,7 +288,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先看球，別一直換。",
-   "y": null
+   "y": null,
+   "en": "Eyes on the ball. Stop switching."
   },
   {
    "t": [
@@ -284,7 +300,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我站了兩次。",
-   "y": null
+   "y": null,
+   "en": "I stood there twice."
   }
  ],
  "labels": [
@@ -341,7 +358,7 @@
    55.5
   ]
  ],
- "ig": "一秒十張投影片，裡面有兩張是球🎞️\n第二顆是什麼顏色？\n\n很多人只看到第一顆。\n倒回去看，明明就有。\n\n一共五關。最後一關有一個人站在裡面，\n你有看到他嗎？\n\n這件事叫「注意力眨眼」。\n眼睛抓到一個東西以後，大概零點二到零點五秒，\n後面來的很容易漏掉。\n所以兩張離得近會漏，隔遠一點就看到了。\n\n打球也一樣。\n看對手、看球、又看對手，一直換來換去，\n剛好換的那一下，球就來了。\n他要打到球的時候，先看球就好。\n\n你漏掉第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一秒十張投影片，裡面有兩張是球🎞️\n第二顆是什麼顏色？\n\n很多人只看到第一顆。\n倒回去看，明明就有。\n\n一共五關。最後一關有一個人站在裡面，\n你有看到他嗎？\n\n這件事叫「注意力眨眼」。\n眼睛抓到一個東西以後，大概零點二到零點五秒，\n後面來的很容易漏掉。\n所以兩張離得近會漏，隔遠一點就看到了。\n\n打球也一樣。\n看對手、看球、又看對手，一直換來換去，\n剛好換的那一下，球就來了。\n他要打到球的時候，先看球就好。\n\n你漏掉第幾關？\n\nTen slides a second, and two of them are balls 🎞️ What color was the second one? Most people only see the first. It's called the attentional blink: for a moment after you catch one thing, you miss the next. When your opponent is about to hit, just watch the ball. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一秒十張投影片，裡面有兩張是球。\n\n第二顆是什麼顏色？\n\n很多人只看到第一顆，倒回去看，明明就有。\n\n眼睛抓到一個東西以後，會有一小段看不到下一個。\n\n最後一關，你有看到他站在裡面嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -356,5 +373,10 @@
    "先看球，別一直換",
    "同一個研究用在打球上的做法：對手要打到球的那一下，眼睛先放在球上"
   ]
- ]
+ ],
+ "zh": "c5cf020973fdb2612cfe7bd009fb44bce7a1d947",
+ "en": {
+  "title": "Slides too fast. You'll miss ball two.",
+  "ig": "Ten slides a second, and two of them are balls 🎞️ What color was the second one? Most people only see the first. It's called the attentional blink: for a moment after you catch one thing, you miss the next. When your opponent is about to hit, just watch the ball. Which level got you?"
+ }
 }

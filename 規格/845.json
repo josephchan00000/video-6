@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Colors change. Spin it, and they stop?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一百顆球，一直在變色。",
-   "y": null
+   "y": null,
+   "en": "100 balls, changing color all the time."
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "盯著中間那顆網球。",
-   "y": null
+   "y": null,
+   "en": "Stare at the tennis ball in the middle."
   },
   {
    "t": [
@@ -87,7 +90,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一轉，就不變色了？",
-   "y": null
+   "y": null,
+   "en": "They spin, and the colors stop?"
   },
   {
    "t": [
@@ -98,7 +102,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一停下來，又在變。",
-   "y": null
+   "y": null,
+   "en": "They stop, and it's back."
   },
   {
    "t": [
@@ -109,7 +114,8 @@
    "need": 2.75,
    "words": 9,
    "text": "其實它從來沒有停過。",
-   "y": null
+   "y": null,
+   "en": "Actually, it never stopped."
   },
   {
    "t": [
@@ -120,7 +126,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這次跟著一顆看。",
-   "y": null
+   "y": null,
+   "en": "This time, follow just one ball."
   },
   {
    "t": [
@@ -131,7 +138,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它一直都在變。",
-   "y": null
+   "y": null,
+   "en": "It keeps changing the whole time."
   },
   {
    "t": [
@@ -142,7 +150,8 @@
    "need": 2.0,
    "words": 6,
    "text": "外圈停，內圈轉。",
-   "y": null
+   "y": null,
+   "en": "Outer ring still, inner ring turning."
   },
   {
    "t": [
@@ -153,7 +162,8 @@
    "need": 2.5,
    "words": 8,
    "text": "轉的那圈，好像沒變？",
-   "y": null
+   "y": null,
+   "en": "The turning one seems to freeze?"
   },
   {
    "t": [
@@ -164,7 +174,8 @@
    "need": 1.8,
    "words": 3,
    "text": "換過來。",
-   "y": null
+   "y": null,
+   "en": "Now swap."
   },
   {
    "t": [
@@ -175,7 +186,8 @@
    "need": 2.25,
    "words": 7,
    "text": "又換外圈不變了。",
-   "y": null
+   "y": null,
+   "en": "Now the outer one seems to freeze."
   },
   {
    "t": [
@@ -186,7 +198,8 @@
    "need": 3.0,
    "words": 10,
    "text": "一直跑，會看漏他的動作。",
-   "y": null
+   "y": null,
+   "en": "Keep running, and you miss what they do."
   },
   {
    "t": [
@@ -197,7 +210,8 @@
    "need": 3.0,
    "words": 10,
    "text": "他擊球那下，先小跳站穩。",
-   "y": null
+   "y": null,
+   "en": "As they hit, do a small hop and get set."
   },
   {
    "t": [
@@ -208,7 +222,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，變的是人。",
-   "y": null
+   "y": null,
+   "en": "Last level: the people change."
   },
   {
    "t": [
@@ -219,7 +234,8 @@
    "need": 2.5,
    "words": 8,
    "text": "轉的時候，誰都沒變？",
-   "y": null
+   "y": null,
+   "en": "Nobody changes while they spin?"
   },
   {
    "t": [
@@ -230,7 +246,8 @@
    "need": 2.0,
    "words": 6,
    "text": "一停，全都在換。",
-   "y": null
+   "y": null,
+   "en": "They stop, and everyone's changing."
   },
   {
    "t": [
@@ -241,7 +258,8 @@
    "need": 2.5,
    "words": 8,
    "text": "中間那顆，變橘子了。",
-   "y": null
+   "y": null,
+   "en": "The middle ball became an orange."
   },
   {
    "t": [
@@ -252,7 +270,8 @@
    "need": 2.25,
    "words": 7,
    "text": "你一直盯著它耶。",
-   "y": null
+   "y": null,
+   "en": "And you were staring at it."
   }
  ],
  "labels": [],
@@ -270,7 +289,7 @@
    31.25
   ]
  ],
- "ig": "一百顆球，每一顆都一直在變色。圈圈一轉，它們就全部停了？🎡\n\n玩法：\n1. 眼睛盯著中間那顆網球，不要亂跑\n2. 圈圈轉的時候，看看旁邊的球有沒有變色\n3. 最後一關，變的是人\n\n（先玩再往下看）\n.\n.\n.\n其實它們從頭到尾都在變，轉的時候也沒有停。\n只是東西一起動得很快，眼睛忙著看「在動」，就沒發現「在變」。\n不相信的話，再看一次，這次眼睛跟著其中一顆跑。\n\n打球也一樣：自己一直跑，對手的小動作就會看漏。\n他打到球那一下，先小跳一下、落地站穩，看清楚再追。\n\n還有，中間那顆球……你一直盯著它，它什麼時候變成橘子的？🍊\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #視覺錯覺",
+ "ig": "一百顆球，每一顆都一直在變色。圈圈一轉，它們就全部停了？🎡\n\n玩法：\n1. 眼睛盯著中間那顆網球，不要亂跑\n2. 圈圈轉的時候，看看旁邊的球有沒有變色\n3. 最後一關，變的是人\n\n（先玩再往下看）\n.\n.\n.\n其實它們從頭到尾都在變，轉的時候也沒有停。\n只是東西一起動得很快，眼睛忙著看「在動」，就沒發現「在變」。\n不相信的話，再看一次，這次眼睛跟著其中一顆跑。\n\n打球也一樣：自己一直跑，對手的小動作就會看漏。\n他打到球那一下，先小跳一下、落地站穩，看清楚再追。\n\n還有，中間那顆球……你一直盯著它，它什麼時候變成橘子的？🍊\n\n100 balls keep changing color. When the ring spins, they seem to stop 🎡 They never do. Your eyes are so busy with the movement that they miss the change. In tennis, too: hop and get set as they hit, so you don't miss what they do. When did you notice the orange?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #視覺錯覺",
  "threads": "一百顆球一直在變色。\n\n圈圈一轉起來，它們看起來就不變了。\n\n其實從來沒有停過，是你的眼睛漏看了。\n\n盯著中間那顆網球看到最後，還有一個驚喜。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -289,5 +308,10 @@
    "中間的球變成橘子",
    "從第 13 秒開始慢慢變，到第 47 秒才變完；慢慢變的東西很難發現（Simons, Franconeri & Reimer 2000，Perception：漸變的改變盲）"
   ]
- ]
+ ],
+ "zh": "c5cf020973fdb2612cfe7bd009fb44bce7a1d947",
+ "en": {
+  "title": "Colors change. Spin it, and they stop?",
+  "ig": "100 balls keep changing color. When the ring spins, they seem to stop 🎡 They never do. Your eyes are so busy with the movement that they miss the change. In tennis, too: hop and get set as they hit, so you don't miss what they do. When did you notice the orange?"
+ }
 }
