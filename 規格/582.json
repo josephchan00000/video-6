@@ -1,0 +1,271 @@
+{
+ "id": "582",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "雪人走進三溫暖_他說想流汗看看",
+ "file": "影片/582_雪人走進三溫暖_他說想流汗看看.mp4",
+ "cover": "首圖/582_雪人走進三溫暖_他說想流汗看看.jpg",
+ "music": "音軌/582_雪人走進三溫暖_他說想流汗看看_音樂.m4a",
+ "sfx": "音軌/582_雪人走進三溫暖_他說想流汗看看_音效.m4a",
+ "key": "流汗",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 44.5,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   8.5
+  ],
+  [
+   8.5,
+   13.25
+  ],
+  [
+   13.25,
+   17.5
+  ],
+  [
+   17.5,
+   22.5
+  ],
+  [
+   22.5,
+   27.5
+  ],
+  [
+   27.5,
+   33.5
+  ],
+  [
+   33.5,
+   38.5
+  ],
+  [
+   38.5,
+   44.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "雪人走進三溫暖／他說想流汗看看",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A snowman walks into a sauna"
+  },
+  {
+   "t": [
+    5.42,
+    7.92
+   ],
+   "stays": 7.92,
+   "need": 2.5,
+   "words": 8,
+   "text": "「不好意思，第一次來。」",
+   "y": null,
+   "en": "\"Excuse me. It's my first time.\""
+  },
+  {
+   "t": [
+    9.0,
+    10.8
+   ],
+   "stays": 10.8,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……你確定？」",
+   "y": null,
+   "en": "\"...Are you sure?\""
+  },
+  {
+   "t": [
+    10.96,
+    12.96
+   ],
+   "stays": 12.96,
+   "need": 2.0,
+   "words": 6,
+   "text": "「我想流汗看看。」",
+   "y": null,
+   "en": "\"I want to try sweating.\""
+  },
+  {
+   "t": [
+    14.0,
+    15.8
+   ],
+   "stays": 15.8,
+   "need": 1.8,
+   "words": 3,
+   "text": "「好舒服……」",
+   "y": null,
+   "en": "\"This is so nice...\""
+  },
+  {
+   "t": [
+    18.58,
+    21.08
+   ],
+   "stays": 21.08,
+   "need": 2.5,
+   "words": 8,
+   "text": "「大家怎麼都變高了？」",
+   "y": null,
+   "en": "\"Why is everyone getting taller?\""
+  },
+  {
+   "t": [
+    23.58,
+    25.83
+   ],
+   "stays": 25.83,
+   "need": 2.25,
+   "words": 7,
+   "text": "「我好像，有流汗了。」",
+   "y": null,
+   "en": "\"I think I'm sweating.\""
+  },
+  {
+   "t": [
+    31.0,
+    32.8
+   ],
+   "stays": 32.8,
+   "need": 1.8,
+   "words": 3,
+   "text": "「明天見。」",
+   "y": null,
+   "en": "\"See you tomorrow.\""
+  },
+  {
+   "t": [
+    35.21,
+    37.21
+   ],
+   "stays": 37.21,
+   "need": 2.0,
+   "words": 6,
+   "text": "「今天，好像瘦了。」",
+   "y": null,
+   "en": "\"I think I lost weight.\""
+  },
+  {
+   "t": [
+    39.0,
+    40.8
+   ],
+   "stays": 40.8,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……你確定？」",
+   "y": null,
+   "en": "\"...Are you sure?\""
+  },
+  {
+   "t": [
+    41.0,
+    42.8
+   ],
+   "stays": 42.8,
+   "need": 1.8,
+   "words": 4,
+   "text": "「再來一次。」",
+   "y": null,
+   "en": "\"One more time.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    13.5,
+    27.5
+   ],
+   "text": "3 分鐘",
+   "y": [
+    222,
+    311
+   ]
+  },
+  {
+   "t": [
+    33.88,
+    37.62
+   ],
+   "text": "隔天",
+   "y": [
+    222,
+    311
+   ]
+  }
+ ],
+ "free": [
+  [
+   4.0,
+   5.42
+  ],
+  [
+   7.92,
+   9.0
+  ],
+  [
+   12.96,
+   14.0
+  ],
+  [
+   15.8,
+   18.58
+  ],
+  [
+   21.08,
+   23.58
+  ],
+  [
+   25.83,
+   31.0
+  ],
+  [
+   32.8,
+   35.21
+  ],
+  [
+   37.21,
+   39.0
+  ],
+  [
+   42.8,
+   44.5
+  ]
+ ],
+ "ig": "雪人走進三溫暖。⛄🔥\n\n「不好意思，第一次來。」\n「……你確定？」\n「我想流汗看看。」\n\n一分鐘：「好舒服……」\n兩分鐘：「大家怎麼都變高了？」\n三分鐘：「我好像，有流汗了。」\n\n隔天他又來了。\n「今天，好像瘦了。」\n\n傳給每次都說「我只泡一下下」的朋友。\n\nA snowman walks into a sauna. ⛄🔥 \"I want to try sweating.\" One minute: \"This is so nice...\" Two minutes: \"Why is everyone getting taller?\" Three minutes: \"I think I'm sweating.\" The next day, he's back. Send this to the friend who always says \"just five more minutes\".\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #三溫暖 #雪人",
+ "threads": "雪人走進三溫暖。\n「我想流汗看看。」\n\n兩分鐘以後：「大家怎麼都變高了？」\n三分鐘以後：「我好像，有流汗了。」\n\n隔天他又來了，換了一個樣子。\n\n老闆，你冷凍庫的模具是不是放錯了？\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A snowman walks into a sauna",
+  "ig": "A snowman walks into a sauna. ⛄🔥 \"I want to try sweating.\" One minute: \"This is so nice...\" Two minutes: \"Why is everyone getting taller?\" Three minutes: \"I think I'm sweating.\" The next day, he's back. Send this to the friend who always says \"just five more minutes\"."
+ }
+}
