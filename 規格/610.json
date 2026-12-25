@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you stop him at the very top?"
   },
   {
    "t": [
@@ -68,7 +69,8 @@
    "y": [
     1528,
     1591
-   ]
+   ],
+   "en": "Hold the screen: stop at the top."
   },
   {
    "t": [
@@ -79,7 +81,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他沒有跳。",
-   "y": null
+   "y": null,
+   "en": "He didn't jump."
   },
   {
    "t": [
@@ -90,7 +93,8 @@
    "need": 1.8,
    "words": 5,
    "text": "是地板下降。",
-   "y": null
+   "y": null,
+   "en": "The floor went down."
   },
   {
    "t": [
@@ -101,7 +105,8 @@
    "need": 2.25,
    "words": 7,
    "text": "發球拋球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same with your serve toss."
   },
   {
    "t": [
@@ -115,7 +120,8 @@
    "y": [
     239,
     409
-   ]
+   ],
+   "en": "Near the top, you get 0.2 seconds."
   },
   {
    "t": [
@@ -126,7 +132,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他按太快了。",
-   "y": null
+   "y": null,
+   "en": "He pressed too early."
   },
   {
    "t": [
@@ -137,7 +144,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最高那一點，會等你。",
-   "y": null
+   "y": null,
+   "en": "The top will wait for you."
   }
  ],
  "labels": [
@@ -347,7 +355,7 @@
    45.79
   ]
  ],
- "ig": "他跳最高那一格，你停得住嗎？📸\n\n按住螢幕，停在最高點，看尺上的紅色數字。\n一共五關，越來越快。\n\n答案：55、63、47、70……第五關，你自己看。\n\n跳到最高點的時候，其實會停一下：\n離最高點五公分以內，大概有 0.2 秒。\n\n發球拋球也一樣。\n球往上的時候先不要急著揮，等它到最高，再打。\n\n五關你停到幾公分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他跳最高那一格，你停得住嗎？📸\n\n按住螢幕，停在最高點，看尺上的紅色數字。\n一共五關，越來越快。\n\n答案：55、63、47、70……第五關，你自己看。\n\n跳到最高點的時候，其實會停一下：\n離最高點五公分以內，大概有 0.2 秒。\n\n發球拋球也一樣。\n球往上的時候先不要急著揮，等它到最高，再打。\n\n五關你停到幾公分？\n\nCan you stop him at the very top? 📸 Hold the screen at the highest point and read the red number on the ruler. Five rounds, each one faster. At the top, a jump almost pauses: about 0.2 seconds within 5 cm. Same with your serve toss: let the ball reach the top, then swing. How close did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "他跳最高那一格，你停得住嗎？📸\n\n按住螢幕，看尺上的數字，五關越來越快。\n\n最高點附近，大概有 0.2 秒。\n發球拋球也一樣，不用急著揮，它會等你。\n\n五關你停到幾公分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -366,5 +374,10 @@
    "地板下降、停在半空中再掉下來",
    "劇情"
   ]
- ]
+ ],
+ "zh": "c148aa3135be54d8b82e31dbb82e622c5b6f0814",
+ "en": {
+  "title": "Can you stop him at the very top?",
+  "ig": "Can you stop him at the very top? 📸 Hold the screen at the highest point and read the red number on the ruler. Five rounds, each one faster. At the top, a jump almost pauses: about 0.2 seconds within 5 cm. Same with your serve toss: let the ball reach the top, then swing. How close did you get?"
+ }
 }
