@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Could you really build these shapes?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪一個角，是斷開的？",
-   "y": null
+   "y": null,
+   "en": "Which corner is broken?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.5,
    "words": 8,
    "text": "電視上，看起來不快。",
-   "y": null
+   "y": null,
+   "en": "On TV, it doesn't look fast."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "坐到場邊，一下就到。",
-   "y": null
+   "y": null,
+   "en": "Courtside, it's on you in a flash."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我有三根。",
-   "y": null
+   "y": null,
+   "en": "I have three prongs."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "也可能是兩根。",
-   "y": null
+   "y": null,
+   "en": "Or maybe two."
   }
  ],
  "labels": [
@@ -265,7 +271,7 @@
    48.67
   ]
  ],
- "ig": "走不完的樓梯、接成一圈的三角形，這種東西真的做得出來嗎？📐\n\n做得出來。只是要站在剛剛好的位置看。\n\n每一關先猜：哪一個角，其實是斷開的？\n猜完它會自己轉一圈給你看。\n\n換個位置看，東西會完全不一樣，打球也是。\n電視的鏡頭架得又高又遠，球看起來慢慢的。坐到場邊看一次，同樣的球一下就到眼前，你就會懂為什麼教練一直喊：早一點準備。\n\n五關你猜中幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "走不完的樓梯、接成一圈的三角形，這種東西真的做得出來嗎？📐\n\n做得出來。只是要站在剛剛好的位置看。\n\n每一關先猜：哪一個角，其實是斷開的？\n猜完它會自己轉一圈給你看。\n\n換個位置看，東西會完全不一樣，打球也是。\n電視的鏡頭架得又高又遠，球看起來慢慢的。坐到場邊看一次，同樣的球一下就到眼前，你就會懂為什麼教練一直喊：早一點準備。\n\n五關你猜中幾關？\n\nEndless stairs, an impossible triangle. You can build them, but they only work from one exact spot 📐 Guess the broken corner before it turns. Tennis changes with the view too: slow on TV, scary from courtside.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "走不完的樓梯、接成一圈的三角形，真的做得出來嗎？📐\n\n每一關先猜：哪一個角，其實是斷開的？猜完它會自己轉一圈給你看。\n\n你猜中幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +286,10 @@
    "叉子有三根還是兩根",
    "「不可能的叉子」是很早就有的錯覺圖，這裡自己重畫"
   ]
- ]
+ ],
+ "zh": "b7c4655b0881743e6d220886fc9c2cbbbafce748",
+ "en": {
+  "title": "Could you really build these shapes?",
+  "ig": "Endless stairs, an impossible triangle. You can build them, but they only work from one exact spot 📐 Guess the broken corner before it turns. Tennis changes with the view too: slow on TV, scary from courtside."
+ }
 }

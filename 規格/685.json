@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One more block. Dare to let go?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "晃到正中間，按！",
-   "y": null
+   "y": null,
+   "en": "Press when it's dead center!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……他有點重。",
-   "y": null
+   "y": null,
+   "en": "…He's a bit heavy."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "擊球點，也是那一格。",
-   "y": null
+   "y": null,
+   "en": "Contact in tennis is one moment too."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "y": [
     340,
     499
-   ]
+   ],
+   "en": "Too early or too late, it goes wide."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打在身體前面，剛剛好。",
-   "y": null
+   "y": null,
+   "en": "Hit it out in front. Just right."
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "need": 1.8,
    "words": 4,
    "text": "再疊一次。",
-   "y": null
+   "y": null,
+   "en": "Let's stack it again."
   },
   {
    "t": [
@@ -185,7 +192,8 @@
    "need": 1.8,
    "words": 4,
    "text": "從我開始。",
-   "y": null
+   "y": null,
+   "en": "Start with me."
   }
  ],
  "labels": [
@@ -348,7 +356,7 @@
    33.71
   ]
  ],
- "ig": "方塊晃到正中間的那一格，你按得準嗎？🧱\n\n看準那一格，按住螢幕，上面就是你的分數。\n五關，越疊越高、越晃越快。第四關會騙你，最後一塊……有點重。\n\n秘訣：不要盯著方塊跑。眼睛放在正中間，等它自己過來。\n\n打球的擊球點也是剛好那一格。太早，球會往一邊拉；太晚，球會往另一邊飄。正拍打在身體前面一點，球才會走直的。\n\n今天就練：正拍慢慢打，碰到球的那一下停住不動，看看拍子是不是在你前面。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "方塊晃到正中間的那一格，你按得準嗎？🧱\n\n看準那一格，按住螢幕，上面就是你的分數。\n五關，越疊越高、越晃越快。第四關會騙你，最後一塊……有點重。\n\n秘訣：不要盯著方塊跑。眼睛放在正中間，等它自己過來。\n\n打球的擊球點也是剛好那一格。太早，球會往一邊拉；太晚，球會往另一邊飄。正拍打在身體前面一點，球才會走直的。\n\n今天就練：正拍慢慢打，碰到球的那一下停住不動，看看拍子是不是在你前面。\n\n你最高按到幾分？\n\nCan you drop the block at dead center? 🧱 It gets taller and faster, round four tries to trick you, and the last block is a bit heavy. Don't chase it with your eyes. Look at the middle and wait.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🧱 方塊晃到正中間，你按得準嗎？\n\n看準就按住螢幕，停在哪一格，上面就是你的分數。最後一塊有點重。\n\n打球也一樣：正拍打在身體前面一點，太早太晚都會歪。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -367,5 +375,10 @@
    "從我開始",
    "玩笑"
   ]
- ]
+ ],
+ "zh": "b7c4655b0881743e6d220886fc9c2cbbbafce748",
+ "en": {
+  "title": "One more block. Dare to let go?",
+  "ig": "Can you drop the block at dead center? 🧱 It gets taller and faster, round four tries to trick you, and the last block is a bit heavy. Don't chase it with your eyes. Look at the middle and wait."
+ }
 }
