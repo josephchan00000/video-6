@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One new move each round. #7 will get you"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "站起來，跟著他做。",
-   "y": null
+   "y": null,
+   "en": "Stand up and copy him."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打球，也是一串動作。",
-   "y": null
+   "y": null,
+   "en": "Tennis is a chain of moves, too."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先練順序，再練力氣。",
-   "y": null
+   "y": null,
+   "en": "Learn the order first, then add power."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "y": [
     375,
     464
-   ]
+   ],
+   "en": "Move number eight: collapse."
   }
  ],
  "labels": [
@@ -1118,7 +1123,7 @@
    55.96
   ]
  ],
- "ig": "站起來玩這支。他做一個動作，你跟著做一個，一次多一個，最後七個連在一起。\n\n正拍、蹲下、高壓、反拍、轉圈、截擊、跨步。他做完換你，不准看答案。\n\n後面那位大叔永遠慢一拍，跟著他做你就輸了。\n\n打球也是一串動作：墊步、轉肩、踏出去、揮拍、收拍。先慢慢把順序做對，再加力氣。\n\n旁邊先留一點空間，轉圈小心，會痛就停。\n\n你做到第幾關才亂掉？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "站起來玩這支。他做一個動作，你跟著做一個，一次多一個，最後七個連在一起。\n\n正拍、蹲下、高壓、反拍、轉圈、截擊、跨步。他做完換你，不准看答案。\n\n後面那位大叔永遠慢一拍，跟著他做你就輸了。\n\n打球也是一串動作：墊步、轉肩、踏出去、揮拍、收拍。先慢慢把順序做對，再加力氣。\n\n旁邊先留一點空間，轉圈小心，會痛就停。\n\n你做到第幾關才亂掉？\n\nStand up and copy him. One more move every round, seven in a row by the end 🕺 A tennis shot is a chain, too: get the order right first, then add power. Clear some space, and stop if anything hurts.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "站起來玩。七個動作，照順序做一遍。\n\n後面那位大叔慢一拍，不要跟著他。\n\n你做到第幾關亂掉？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -1133,5 +1138,10 @@
    "正拍的順序：墊步、轉肩、踏步、揮拍、收拍",
    "一般的正拍教學順序；先練順序再練力氣是教學建議"
   ]
- ]
+ ],
+ "zh": "517764d8c41a9c37d0d71c4878322ca909ddb927",
+ "en": {
+  "title": "One new move each round. #7 will get you",
+  "ig": "Stand up and copy him. One more move every round, seven in a row by the end 🕺 A tennis shot is a chain, too: get the order right first, then add power. Clear some space, and stop if anything hurts."
+ }
 }

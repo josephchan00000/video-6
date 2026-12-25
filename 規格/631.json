@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One count per hand. Your brain will knot"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "左右兩顆，一起數。",
-   "y": null
+   "y": null,
+   "en": "Two balls. Count both at once."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那，你有看到牠嗎？",
-   "y": null
+   "y": null,
+   "en": "But did you see that?"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一頭牛，走過去了。",
-   "y": null
+   "y": null,
+   "en": "A cow walked right by."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "y": [
     249,
     410
-   ]
+   ],
+   "en": "On returns, watch the ball and the player."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 2.75,
    "words": 9,
    "text": "兩件事，慢慢就會一起。",
-   "y": null
+   "y": null,
+   "en": "In time, you'll do both at once."
   }
  ],
  "labels": [
@@ -249,7 +255,7 @@
    48.92
   ]
  ],
- "ig": "左邊一顆，右邊一顆，同時數🎧\n\n五關，越彈越多。\n先把兩個數字講出來，再看答案。\n\n最後一關數得很認真的人，\n請問，你有看到那頭牛嗎？\n\n打球接發球也是這樣：要看球，也要看人。\n一開始一定顧這個、忘那個。\n先慢慢來，兩件事練久了就會一起。\n\n你數對幾關？牛有看到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "左邊一顆，右邊一顆，同時數🎧\n\n五關，越彈越多。\n先把兩個數字講出來，再看答案。\n\n最後一關數得很認真的人，\n請問，你有看到那頭牛嗎？\n\n打球接發球也是這樣：要看球，也要看人。\n一開始一定顧這個、忘那個。\n先慢慢來，兩件事練久了就會一起。\n\n你數對幾關？牛有看到嗎？\n\nOne ball on the left, one on the right. Count both 🎧 If you got the last round right, did you see the cow? Returning serve is the same: watch the ball and the player. Go slow, and it comes together.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🎧\n\n左邊彈幾下？右邊彈幾下？同時數。\n五關，最後一關有一件怪事。\n\n我做這支的時候，數到第四關腦袋就打結。\n\n接發球也一樣，看球也要看人。\n慢慢練，兩件事就會一起。\n\n你有看到那頭牛嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -268,5 +274,10 @@
    "牛",
    "劇情"
   ]
- ]
+ ],
+ "zh": "517764d8c41a9c37d0d71c4878322ca909ddb927",
+ "en": {
+  "title": "One count per hand. Your brain will knot",
+  "ig": "One ball on the left, one on the right. Count both 🎧 If you got the last round right, did you see the cow? Returning serve is the same: watch the ball and the player. Go slow, and it comes together."
+ }
 }
