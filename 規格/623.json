@@ -75,7 +75,7 @@
     1240,
     1560
    ],
-   "en": "One second. How many balls in the box?"
+   "en": "How many balls? You get one second."
   },
   {
    "t": [
@@ -87,7 +87,7 @@
    "words": 7,
    "text": "只開一秒，猜幾顆。",
    "y": null,
-   "en": "Open for one second. Guess how many."
+   "en": "It opens for one second. Take a guess."
   },
   {
    "t": [
@@ -169,7 +169,7 @@
     1117,
     1229
    ],
-   "en": "More than four, and you're guessing."
+   "en": "Past four, everybody's guessing."
   },
   {
    "t": [
@@ -181,7 +181,7 @@
    "words": 9,
    "text": "今天就練：先數好一籃。",
    "y": null,
-   "en": "Today: count your basket first."
+   "en": "Today: count one full basket first."
   },
   {
    "t": [
@@ -309,7 +309,7 @@
    53.5
   ]
  ],
- "ig": "箱子只開一秒，裡面有幾顆球？\n\n五關，一關比一關多。先在心裡猜一個數字，再看木桶一顆一顆數給你看。\n\n四顆以內，看一眼就知道，不用數。\n超過四顆，大家都是用猜的，越多差越遠。\n\n打球也用得到：練發球的時候，你真的知道自己發了幾顆嗎？\n\n今天就練：先把一籃數好，記住是幾顆。以後打完一籃，就知道自己練了多少。\n\n你最後一關猜幾顆？差多少？\n\nUp to four balls, you just know. More than four, everybody guesses, and the more there are, the further off you get 📦 So count your basket once, and you'll always know how much you practiced.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "箱子只開一秒，裡面有幾顆球？\n\n五關，一關比一關多。先在心裡猜一個數字，再看木桶一顆一顆數給你看。\n\n四顆以內，看一眼就知道，不用數。\n超過四顆，大家都是用猜的，越多差越遠。\n\n打球也用得到：練發球的時候，你真的知道自己發了幾顆嗎？\n\n今天就練：先把一籃數好，記住是幾顆。以後打完一籃，就知道自己練了多少。\n\n你最後一關猜幾顆？差多少？\n\nThe box opens for one second. How many balls are inside? 📦 Up to four, one look is enough. Past four, we all guess. So count your basket once, and you'll always know how many serves you've hit. What was your guess on the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "箱子只開一秒，裡面有幾顆球？\n\n四顆以內看一眼就知道，超過四顆就是用猜的。\n\n今天就練：先把一籃數好，才知道自己練了幾顆。\n\n最後一關你猜幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -327,7 +327,7 @@
  ],
  "zh": "2e4168a896e981c2f7e5927f7781e87bd13a8cb9",
  "en": {
-  "title": "One second. How many balls in the box?",
-  "ig": "Up to four balls, you just know. More than four, everybody guesses, and the more there are, the further off you get 📦 So count your basket once, and you'll always know how much you practiced."
+  "title": "How many balls? You get one second.",
+  "ig": "The box opens for one second. How many balls are inside? 📦 Up to four, one look is enough. Past four, we all guess. So count your basket once, and you'll always know how many serves you've hit. What was your guess on the last one?"
  }
 }

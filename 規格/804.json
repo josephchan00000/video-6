@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One domino falls. Which cup drops last?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪一個杯子，最後掉？",
-   "y": null
+   "y": null,
+   "en": "Which cup falls last?"
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發球前，先想好下一球。",
-   "y": null
+   "y": null,
+   "en": "Before you serve, plan the next shot."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發外角，再打空的那邊。",
-   "y": null
+   "y": null,
+   "en": "Serve wide, then hit to the open side."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我只是輕輕推一下。",
-   "y": null
+   "y": null,
+   "en": "I only gave it a little push."
   }
  ],
  "labels": [
@@ -318,7 +323,7 @@
    53.75
   ]
  ],
- "ig": "輕輕推一塊，最後掉下去的是哪個杯子？☕\n\n先選好，再看它倒。\n小心：路有長有短，有的走到一半就斷了，那個杯子永遠不會掉。\n\n第五關有一條路，繞一圈打到推骨牌的人。\n\n第一塊往哪裡倒，後面就跟著往哪裡走。發球也是：發球前先想好下一球要打哪裡。發到外角，對方被拉出去，另一邊就空了，下一球打那裡。\n\n五關你對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "輕輕推一塊，最後掉下去的是哪個杯子？☕\n\n先選好，再看它倒。\n小心：路有長有短，有的走到一半就斷了，那個杯子永遠不會掉。\n\n第五關有一條路，繞一圈打到推骨牌的人。\n\n第一塊往哪裡倒，後面就跟著往哪裡走。發球也是：發球前先想好下一球要打哪裡。發到外角，對方被拉出去，另一邊就空了，下一球打那裡。\n\n五關你對了幾關？\n\nOne little push. Which cup falls last? ☕ Pick first, then watch. Some paths are long, and some break off halfway, so that cup never falls. A serve is the first domino, too: go wide, and the other side opens up. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "輕輕推一塊，最後掉下去的是哪個杯子？☕\n\n先選好，再看它倒。有的路走到一半就斷了。\n\n第五關有一條路，繞一圈打到推骨牌的人。\n\n五關你對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -337,5 +342,10 @@
    "推的人被骨牌打到",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2e4168a896e981c2f7e5927f7781e87bd13a8cb9",
+ "en": {
+  "title": "One domino falls. Which cup drops last?",
+  "ig": "One little push. Which cup falls last? ☕ Pick first, then watch. Some paths are long, and some break off halfway, so that cup never falls. A serve is the first domino, too: go wide, and the other side opens up. How many of the five did you get?"
+ }
 }

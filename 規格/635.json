@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A race car flies by. What's its number?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "記住車牌，別眨眼。",
-   "y": null
+   "y": null,
+   "en": "Remember the number. Don't blink."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "抱歉，這一台是外送。",
-   "y": null
+   "y": null,
+   "en": "Sorry, that one's a delivery."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛轉，球會跟丟。",
-   "y": null
+   "y": null,
+   "en": "Eyes only? You lose the ball."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.75,
    "words": 9,
    "text": "頂尖打者，是頭跟著轉。",
-   "y": null
+   "y": null,
+   "en": "Top hitters turn their whole head."
   }
  ],
  "labels": [
@@ -259,7 +264,7 @@
    47.29
   ]
  ],
- "ig": "賽車衝過去，車牌是幾號？\n\n先選好，它會倒車回來給你對答案。\n兩碼、三碼、四碼、五碼，最後三台一起過。\n\n剛剛你的頭有沒有跟著轉？\n研究看頂尖打者怎麼看球，發現他們是整顆頭跟著球轉，不是只轉眼睛。\n\n你看到第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "賽車衝過去，車牌是幾號？\n\n先選好，它會倒車回來給你對答案。\n兩碼、三碼、四碼、五碼，最後三台一起過。\n\n剛剛你的頭有沒有跟著轉？\n研究看頂尖打者怎麼看球，發現他們是整顆頭跟著球轉，不是只轉眼睛。\n\n你看到第幾關？\n\nA race car flies by. What was its number? 🏎️ Two digits, three, four, five, and then three cars at once. Did your head turn with them? Studies of top hitters found that they follow the ball with the whole head, not just the eyes. How far did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "賽車衝過去，車牌幾號？五關，最後三台一起過，中間那台有鬼。\n\n你看到第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -270,5 +275,10 @@
    "頂尖打者的頭會跟著球轉，讓球一直在頭的同一個方向",
    "Mann、Spratford、Abernethy 2013，The Head Tracks and Gaze Predicts，PLOS ONE 8(3) e58289（兩位世界頂尖的板球打者）"
   ]
- ]
+ ],
+ "zh": "f84ee0b0271d1047127170ae07c8cfb51b578831",
+ "en": {
+  "title": "A race car flies by. What's its number?",
+  "ig": "A race car flies by. What was its number? 🏎️ Two digits, three, four, five, and then three cars at once. Did your head turn with them? Studies of top hitters found that they follow the ball with the whole head, not just the eyes. How far did you get?"
+ }
 }
