@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What number is hiding in this wall?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看到數字，就喊！",
-   "y": null
+   "y": null,
+   "en": "See a number? Shout it out!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球在對面，看不出去哪。",
-   "y": null
+   "y": null,
+   "en": "Over there, you can't tell where it's going."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 1.8,
    "words": 4,
    "text": "等它過網。",
-   "y": null
+   "y": null,
+   "en": "Wait till it crosses the net."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一過網，馬上看得出來。",
-   "y": null
+   "y": null,
+   "en": "Once it's over, you can see right away."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "還有一個，你有看到嗎？",
-   "y": null
+   "y": null,
+   "en": "There was one more. Did you see it?"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我站在 7 的中間。",
-   "y": null
+   "y": null,
+   "en": "I was standing inside the 7."
   }
  ],
  "labels": [
@@ -352,7 +359,7 @@
    37.12
   ]
  ],
- "ig": "一千顆球貼滿一面牆，裡面藏了一個數字。你看得到嗎？👀\n\n五關，顏色一關比一關像。\n最後一關顏色完全一樣，要等球開始動才看得到，一停又不見。\n\n（這不是視力檢查，看不到也沒關係，只是好玩。）\n\n打球也是這樣：球還在對面的時候，真的看不太出來要去哪。不要急著猜，等它一過網，方向馬上就清楚了，那時候再跨步。\n\n今天就練：請朋友隨便打，你在球過網的那一下喊「左」或「右」。\n\n你看到第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一千顆球貼滿一面牆，裡面藏了一個數字。你看得到嗎？👀\n\n五關，顏色一關比一關像。\n最後一關顏色完全一樣，要等球開始動才看得到，一停又不見。\n\n（這不是視力檢查，看不到也沒關係，只是好玩。）\n\n打球也是這樣：球還在對面的時候，真的看不太出來要去哪。不要急著猜，等它一過網，方向馬上就清楚了，那時候再跨步。\n\n今天就練：請朋友隨便打，你在球過網的那一下喊「左」或「右」。\n\n你看到第幾關？\n\nA thousand balls on a wall, and a number is hiding in them 👀 The colors get closer every level, and the last one only shows up when the balls move. In tennis, too: wait until the ball crosses the net, then step. How far did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰👀 一千顆球的牆，藏著一個數字。\n\n最後一關顏色完全一樣，要等它動才看得到，一停又不見。（不是視力檢查，只是好玩）\n\n打球也一樣：等球過網，方向馬上就清楚。\n\n你看到第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -371,5 +378,10 @@
    "不是視力檢查",
    "題目要求寫清楚"
   ]
- ]
+ ],
+ "zh": "175c934669353912bbe28dc827e0cb59734337f0",
+ "en": {
+  "title": "What number is hiding in this wall?",
+  "ig": "A thousand balls on a wall, and a number is hiding in them 👀 The colors get closer every level, and the last one only shows up when the balls move. In tennis, too: wait until the ball crosses the net, then step. How far did you get?"
+ }
 }
