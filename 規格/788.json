@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you catch the perfect circle?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最圓那一格，按！",
-   "y": null
+   "y": null,
+   "en": "Press when it's perfectly round!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "高壓球，也是抬頭等。",
-   "y": null
+   "y": null,
+   "en": "An overhead is the same: look up, wait."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.0,
    "words": 10,
    "text": "左手指著球，等它掉下來。",
-   "y": null
+   "y": null,
+   "en": "Point your left hand at it. Let it drop."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "掉到手前面，再打。",
-   "y": null
+   "y": null,
+   "en": "Hit it once it's in front of you."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "那張臉是我。",
-   "y": null
+   "y": null,
+   "en": "That face is me."
   }
  ],
  "labels": [
@@ -371,7 +377,7 @@
    53.0
   ]
  ],
- "ig": "煙火炸開，只有一格是最圓的。你按得到嗎？🎆\n\n看準就按住螢幕，截下來就是你的桌布。\n五關：一朵、兩朵疊在一起、會轉的愛心、只在水裡的那朵，最後一朵炸出來是一張臉。\n\n秘訣：不要盯著中間，看最外面那一圈，每一顆都一樣遠的時候就是了。\n\n打高壓球也是抬頭等：左手先舉起來指著球，等球掉到手的前面再打。（左撇子換手）\n\n今天就練：請搭檔餵十顆高球，先不揮拍，只用左手去接，接得到才算站對。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "煙火炸開，只有一格是最圓的。你按得到嗎？🎆\n\n看準就按住螢幕，截下來就是你的桌布。\n五關：一朵、兩朵疊在一起、會轉的愛心、只在水裡的那朵，最後一朵炸出來是一張臉。\n\n秘訣：不要盯著中間，看最外面那一圈，每一顆都一樣遠的時候就是了。\n\n打高壓球也是抬頭等：左手先舉起來指著球，等球掉到手的前面再打。（左撇子換手）\n\n今天就練：請搭檔餵十顆高球，先不揮拍，只用左手去接，接得到才算站對。\n\n你最高按到幾分？\n\nNew Year's fireworks, and only one frame is perfectly round 🎆 Hold the screen to catch it. Same trick for overheads: look up, point, wait.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🎆 煙火只有一格是最圓的，你按得到嗎？按到的那格可以當桌布。\n\n秘訣：不要看中間，看最外面那一圈。\n\n高壓球也是抬頭等：左手指著球，等它掉到手前面再打。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -386,5 +392,9 @@
    "愛心、兩朵、臉",
    "同一個算法：愛心剛好轉正、兩朵的中心剛好重疊、每顆火花剛好到臉上的位置"
   ]
- ]
+ ],
+ "en": {
+  "title": "Can you catch the perfect circle?",
+  "ig": "New Year's fireworks, and only one frame is perfectly round 🎆 Hold the screen to catch it. Same trick for overheads: look up, point, wait."
+ }
 }
