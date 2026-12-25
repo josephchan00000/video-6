@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stare at him for 30 seconds. Who blinks?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看著他，不准眨眼。",
-   "y": null
+   "y": null,
+   "en": "Look at him. No blinking."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先眨的，輸。",
-   "y": null
+   "y": null,
+   "en": "First to blink loses."
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 1.8,
    "words": 4,
    "text": "三十秒，到。",
-   "y": null
+   "y": null,
+   "en": "Thirty seconds. Time."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他，沒有眨。",
-   "y": null
+   "y": null,
+   "en": "He didn't blink."
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一專心，就忘了眨眼。",
-   "y": null
+   "y": null,
+   "en": "When you focus, you forget to blink."
   },
   {
    "t": [
@@ -195,7 +201,8 @@
    "need": 2.5,
    "words": 8,
    "text": "走回去，慢慢眨兩下。",
-   "y": null
+   "y": null,
+   "en": "Between points, blink twice, slowly."
   },
   {
    "t": [
@@ -206,7 +213,8 @@
    "need": 2.75,
    "words": 9,
    "text": "「我的眼睛，是畫上去的。」",
-   "y": null
+   "y": null,
+   "en": "\"My eyes are painted on.\""
   }
  ],
  "labels": [
@@ -311,7 +319,7 @@
    56.83
   ]
  ],
- "ig": "跟他比，誰先眨眼？👁️\n\n規則：看著他，三十秒，不准眨。\n有風、有沙、有蒼蠅、有人走過去，還有球飛過來。\n旁邊的時間是真的，沒有剪、沒有放慢。\n\n（眼睛不舒服就眨，輸給他不丟臉，看到最後你就懂了。）\n\n為什麼會酸？\n人很專心看東西的時候，會忘記眨眼。\n打球追球、看手機都一樣，眼睛就乾了。\n所以打完一分，走回去撿球的時候，慢慢眨兩下，要整個閉起來。\n\n你撐了幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "跟他比，誰先眨眼？👁️\n\n規則：看著他，三十秒，不准眨。\n有風、有沙、有蒼蠅、有人走過去，還有球飛過來。\n旁邊的時間是真的，沒有剪、沒有放慢。\n\n（眼睛不舒服就眨，輸給他不丟臉，看到最後你就懂了。）\n\n為什麼會酸？\n人很專心看東西的時候，會忘記眨眼。\n打球追球、看手機都一樣，眼睛就乾了。\n所以打完一分，走回去撿球的時候，慢慢眨兩下，要整個閉起來。\n\n你撐了幾秒？\n\nThirty real seconds, no cuts: wind, sand, a fly and a tennis ball. Who blinks first? 👁️ When you focus hard you forget to blink, so between points, close your eyes slowly, twice.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "跟他比，誰先眨眼？\n\n三十秒，看著他，不准眨。中間會有風、有沙、有一顆球。\n\n你撐了幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -330,5 +338,10 @@
    "慢慢眨兩下",
    "小建議，不是治療：眨完整，淚水才會重新鋪一層；眼睛一直不舒服要看醫生"
   ]
- ]
+ ],
+ "zh": "a9adcd5e20c34c17ec440b8a33ccbc941456862d",
+ "en": {
+  "title": "Stare at him for 30 seconds. Who blinks?",
+  "ig": "Thirty real seconds, no cuts: wind, sand, a fly and a tennis ball. Who blinks first? 👁️ When you focus hard you forget to blink, so between points, close your eyes slowly, twice."
+ }
 }

@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Draw a 6 and your foot turns around"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     257,
     327
-   ]
+   ],
+   "en": "Sit down. Lift your right foot."
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     256,
     327
-   ]
+   ],
+   "en": "Draw circles, clockwise. Don't stop."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     257,
     327
-   ]
+   ],
+   "en": "Keep going. Right hand, draw a 6."
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腳，是不是反過來了？",
-   "y": null
+   "y": null,
+   "en": "Did your foot switch direction?"
   },
   {
    "t": [
@@ -138,7 +143,8 @@
    "need": 1.8,
    "words": 4,
    "text": "忍得住嗎？",
-   "y": null
+   "y": null,
+   "en": "Can you stop it?"
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "need": 2.25,
    "words": 7,
    "text": "你看，真的換方向。",
-   "y": null
+   "y": null,
+   "en": "See? It really turned around."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "need": 2.25,
    "words": 7,
    "text": "想忍住，也忍不住。",
-   "y": null
+   "y": null,
+   "en": "You can't help it."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     257,
     327
-   ]
+   ],
+   "en": "Now draw the 6 left-handed."
   },
   {
    "t": [
@@ -185,7 +194,8 @@
    "need": 2.25,
    "words": 7,
    "text": "比較不會亂了吧？",
-   "y": null
+   "y": null,
+   "en": "Easier, right?"
   },
   {
    "t": [
@@ -199,7 +209,8 @@
    "y": [
     817,
     931
-   ]
+   ],
+   "en": "The hand and foot on one side move together."
   },
   {
    "t": [
@@ -221,7 +232,8 @@
    "need": 3.0,
    "words": 10,
    "text": "學揮拍也一樣，先只練腳。",
-   "y": null
+   "y": null,
+   "en": "Same with your swing: feet first, alone."
   },
   {
    "t": [
@@ -232,7 +244,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腳順了，手再加上去。",
-   "y": null
+   "y": null,
+   "en": "Once your feet get it, add the arm."
   },
   {
    "t": [
@@ -243,7 +256,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後，換他試試看。",
-   "y": null
+   "y": null,
+   "en": "Finally, his turn."
   },
   {
    "t": [
@@ -254,7 +268,8 @@
    "need": 2.75,
    "words": 9,
    "text": "我的腳，有自己的想法。",
-   "y": null
+   "y": null,
+   "en": "My foot has its own ideas."
   }
  ],
  "labels": [
@@ -438,7 +453,7 @@
    55.33
   ]
  ],
- "ig": "右手寫一個 6，你的右腳就會自己反過來。不信你試試看。✍️🦶\n\n坐著就可以玩：\n1. 右腳抬起來，順時針一直畫圈\n2. 腳不要停，右手在空中寫一個 6\n3. 看你的腳\n\n再換左手寫一次，是不是比較不會亂？\n\n（影片裡的企鵝也忍不住）\n\n同一邊的手和腳很喜歡一起走，手往左轉，腳也跟著往左轉。\n\n打球也一樣，腳步和揮拍一起學，會互相拉來拉去。\n先只練腳，跑到不用想了，再把拍子加上去。\n\n今天晚上就玩這一題，然後去考你旁邊的人。你做得到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "右手寫一個 6，你的右腳就會自己反過來。不信你試試看。✍️🦶\n\n坐著就可以玩：\n1. 右腳抬起來，順時針一直畫圈\n2. 腳不要停，右手在空中寫一個 6\n3. 看你的腳\n\n再換左手寫一次，是不是比較不會亂？\n\n（影片裡的企鵝也忍不住）\n\n同一邊的手和腳很喜歡一起走，手往左轉，腳也跟著往左轉。\n\n打球也一樣，腳步和揮拍一起學，會互相拉來拉去。\n先只練腳，跑到不用想了，再把拍子加上去。\n\n今天晚上就玩這一題，然後去考你旁邊的人。你做得到嗎？\n\nCircle your right foot clockwise, then draw a 6 in the air with your right hand. Your foot will switch direction by itself. 🦶 Hands and feet on the same side love to move together, so learn footwork first, then add the swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "坐著，右腳順時針畫圈。\n\n不要停，右手在空中寫一個 6。\n\n你的腳會自己反過來。\n\n我試了十次，十次都輸給自己的腳。\n\n換左手寫就好多了。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -457,5 +472,10 @@
    "腳寫的 6、起飛的便便",
    "劇情"
   ]
- ]
+ ],
+ "zh": "2dd8215abc9c85b7536e923fda15602560db7195",
+ "en": {
+  "title": "Draw a 6 and your foot turns around",
+  "ig": "Circle your right foot clockwise, then draw a 6 in the air with your right hand. Your foot will switch direction by itself. 🦶 Hands and feet on the same side love to move together, so learn footwork first, then add the swing."
+ }
 }
