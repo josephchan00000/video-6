@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Going once, going twice… now bid!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen on the last possible frame."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "放小球，也是越晚越好。",
-   "y": null
+   "y": null,
+   "en": "Drop shots: later is better too."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拉拍，跟正拍一樣。",
-   "y": null
+   "y": null,
+   "en": "Same backswing as your forehand."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後，才打開拍面。",
-   "y": null
+   "y": null,
+   "en": "Open the racket face at the very end."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 3,
    "text": "恭喜你，",
-   "y": null
+   "y": null,
+   "en": "Congratulations,"
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.0,
    "words": 6,
    "text": "買到一顆舊球。",
-   "y": null
+   "y": null,
+   "en": "you won an old tennis ball."
   }
  ],
  "labels": [
@@ -661,7 +668,7 @@
    56.21
   ]
  ],
- "ig": "拍賣會，三百一次，三百兩次……\n\n槌子碰到桌子前的最後一格，按住螢幕。\n越晚按分數越高，可是碰到了，就賣給別人。\n\n五關：花瓶、一隻襪子、咬過的三明治、一罐空氣，\n最後一關賣的是你的手機。\n\n放小球也是越晚決定越好藏：\n拉拍跟正拍一模一樣，最後才打開拍面，對手根本來不及跑。\n\n你按到幾分？買到什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "拍賣會，三百一次，三百兩次……\n\n槌子碰到桌子前的最後一格，按住螢幕。\n越晚按分數越高，可是碰到了，就賣給別人。\n\n五關：花瓶、一隻襪子、咬過的三明治、一罐空氣，\n最後一關賣的是你的手機。\n\n放小球也是越晚決定越好藏：\n拉拍跟正拍一模一樣，最後才打開拍面，對手根本來不及跑。\n\n你按到幾分？買到什麼？\n\nBid as late as you can, but if the hammer lands, it's gone 🔨 Drop shots too: same backswing as a forehand, open the face at the very end.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "拍賣會，槌子碰到桌子前的最後一格，按住螢幕。\n\n越晚按分數越高，碰到了就賣給別人。\n最後一關賣的是你的手機。\n\n你按到幾分？買到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -672,5 +679,10 @@
    "放小球，拉拍跟正拍一樣，最後才打開拍面",
    "教學說法：Nick Bollettieri（tennis.com〈On the Power of the Drop Shot〉）說準備動作、拉拍、轉肩都跟平常的正反拍一樣；TennisOne〈Dropshot〉說碰球前一刻才打開拍面、放鬆握拍。不是統計數字"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "Going once, going twice… now bid!",
+  "ig": "Bid as late as you can, but if the hammer lands, it's gone 🔨 Drop shots too: same backswing as a forehand, open the face at the very end."
+ }
 }
