@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A shooting star. Time to make a wish?"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Find the right moment and hold the screen."
   },
   {
    "t": [
@@ -159,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看到才按，就晚了。",
-   "y": null
+   "y": null,
+   "en": "Press when you see it, and it's too late."
   },
   {
    "t": [
@@ -170,7 +173,8 @@
    "need": 3.0,
    "words": 10,
    "text": "高手的眼睛先到落點等。",
-   "y": null
+   "y": null,
+   "en": "Good players look at the landing spot first."
   },
   {
    "t": [
@@ -181,7 +185,8 @@
    "need": 2.75,
    "words": 9,
    "text": "今天就練：盯著落點等。",
-   "y": null
+   "y": null,
+   "en": "Today: eyes on the landing spot, and wait."
   },
   {
    "t": [
@@ -192,7 +197,8 @@
    "need": 3.0,
    "words": 10,
    "text": "你的願望，飛到隔壁去了。",
-   "y": null
+   "y": null,
+   "en": "Your wish flew off to the neighbors."
   }
  ],
  "labels": [
@@ -370,7 +376,7 @@
    46.88
   ]
  ],
- "ig": "流星經過正中間那一格，按住螢幕。你按到幾分？\n\n五關，一關比一關快。第四關不告訴你從哪一邊來，最後一關同時三顆，只有一顆會過中間。\n\n會覺得很難，是因為看到才按，就已經晚了。人從看到到動手，平均要 0.2 秒。\n\n打網球也一樣。眼睛如果一直追在球後面，永遠慢半拍。厲害的打者，眼睛會先跳到落點那裡等。\n\n今天就練：對打的時候，球一離開對手的拍子，眼睛先去看它會落在哪裡。\n\n截圖留言，你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "流星經過正中間那一格，按住螢幕。你按到幾分？\n\n五關，一關比一關快。第四關不告訴你從哪一邊來，最後一關同時三顆，只有一顆會過中間。\n\n會覺得很難，是因為看到才按，就已經晚了。人從看到到動手，平均要 0.2 秒。\n\n打網球也一樣。眼睛如果一直追在球後面，永遠慢半拍。厲害的打者，眼睛會先跳到落點那裡等。\n\n今天就練：對打的時候，球一離開對手的拍子，眼睛先去看它會落在哪裡。\n\n截圖留言，你最高幾分？\n\nHold the screen when the shooting star crosses the center 🌠 Five levels, each one faster. If you press when you see it, you're already late. In tennis, good players look at the landing spot and wait for the ball there. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "流星經過正中間那一格，按！\n\n看到才按，就晚了 0.2 秒。打球也是，眼睛要先到落點等，不要追在球後面。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -389,5 +395,10 @@
    "願望飛到隔壁",
    "劇情"
   ]
- ]
+ ],
+ "zh": "275d8d1bbae390426e852d8c4cd812af4a3b244e",
+ "en": {
+  "title": "A shooting star. Time to make a wish?",
+  "ig": "Hold the screen when the shooting star crosses the center 🌠 Five levels, each one faster. If you press when you see it, you're already late. In tennis, good players look at the landing spot and wait for the ball there. How high did you score?"
+ }
 }

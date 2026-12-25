@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A clock in the mirror. What time is it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "鏡子裡，左右是反的。",
-   "y": null
+   "y": null,
+   "en": "In a mirror, left and right are swapped."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，整點。",
-   "y": null
+   "y": null,
+   "en": "Level 1: on the hour."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，有分針。",
-   "y": null
+   "y": null,
+   "en": "Level 2: with minutes."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三關，只看一下。",
-   "y": null
+   "y": null,
+   "en": "Level 3: just one look."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四關，掛反的。",
-   "y": null
+   "y": null,
+   "en": "Level 4: hung upside down."
   },
   {
    "t": [
@@ -147,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "誰的倒影不對？",
-   "y": null
+   "y": null,
+   "en": "Whose reflection is wrong?"
   },
   {
    "t": [
@@ -158,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他舉錯手了。",
-   "y": null
+   "y": null,
+   "en": "He raised the wrong hand."
   },
   {
    "t": [
@@ -172,7 +180,8 @@
    "y": [
     282,
     373
-   ]
+   ],
+   "en": "A right-hander's slice serve curves left."
   },
   {
    "t": [
@@ -186,7 +195,8 @@
    "y": [
     282,
     373
-   ]
+   ],
+   "en": "A lefty's does the opposite."
   },
   {
    "t": [
@@ -197,7 +207,8 @@
    "need": 2.0,
    "words": 6,
    "text": "大家都有倒影。",
-   "y": null
+   "y": null,
+   "en": "Everyone has a reflection."
   },
   {
    "t": [
@@ -208,7 +219,8 @@
    "need": 1.8,
    "words": 5,
    "text": "……沒有我的份。",
-   "y": null
+   "y": null,
+   "en": "…Except me."
   }
  ],
  "labels": [],
@@ -246,7 +258,7 @@
    52.17
   ]
  ],
- "ig": "鏡子裡的時鐘，現在幾點？🕰️\n\n鏡子裡，左右是反的。選實際的時間，不是看到的時間。\n① 整點\n② 有分針\n③ 只看一下，燈就關了\n④ 鐘掛反了，星星才是十二點\n⑤ 三個人照鏡子，誰的倒影不對？\n\n碰到左撇子會不習慣，就是這個道理。側旋的發球，右手打的往左彎，左手打的往右彎，全部反過來。\n\n先記住「他是左手」，球來的方向就不會嚇到你。\n\n你對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "鏡子裡的時鐘，現在幾點？🕰️\n\n鏡子裡，左右是反的。選實際的時間，不是看到的時間。\n① 整點\n② 有分針\n③ 只看一下，燈就關了\n④ 鐘掛反了，星星才是十二點\n⑤ 三個人照鏡子，誰的倒影不對？\n\n碰到左撇子會不習慣，就是這個道理。側旋的發球，右手打的往左彎，左手打的往右彎，全部反過來。\n\n先記住「他是左手」，球來的方向就不會嚇到你。\n\n你對了幾關？\n\nA clock in the mirror. What time is it really? 🕰️ Left and right are swapped. That's why lefties feel strange, too: a right-hander's slice serve curves left, and a lefty's curves right. Remember \"lefty\" first, and it won't surprise you. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "鏡子裡的時鐘，現在幾點？🕰️\n\n鏡子裡，左右是反的。\n第四關鐘掛反了，星星才是十二點。\n\n碰到左撇子也一樣：側旋發球，右手往左彎，左手往右彎，全部反過來。\n\n你對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -261,5 +273,10 @@
    "五關的答案：3:00、1:50、4:35、8:00、右邊",
    "程式從實際時間算出鏡子裡指針的角度；第四關先轉半圈再左右翻，揭曉時照同樣的步驟翻回來；第五關只有恐龍的倒影舉另一隻手"
   ]
- ]
+ ],
+ "zh": "275d8d1bbae390426e852d8c4cd812af4a3b244e",
+ "en": {
+  "title": "A clock in the mirror. What time is it?",
+  "ig": "A clock in the mirror. What time is it really? 🕰️ Left and right are swapped. That's why lefties feel strange, too: a right-hander's slice serve curves left, and a lefty's curves right. Remember \"lefty\" first, and it won't surprise you. How many of the five did you get?"
+ }
 }
