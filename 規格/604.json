@@ -1,0 +1,381 @@
+{
+ "id": "604",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "導航被無視三次_他說你自己開",
+ "file": "影片/604_導航被無視三次_他說你自己開.mp4",
+ "cover": "首圖/604_導航被無視三次_他說你自己開.jpg",
+ "music": "音軌/604_導航被無視三次_他說你自己開_音樂.m4a",
+ "sfx": "音軌/604_導航被無視三次_他說你自己開_音效.m4a",
+ "key": "你自己開",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 57.25,
+ "opening": [
+  0,
+  3.75
+ ],
+ "shots": [
+  [
+   0.0,
+   3.75
+  ],
+  [
+   3.75,
+   7.5
+  ],
+  [
+   7.5,
+   10.75
+  ],
+  [
+   10.75,
+   13.25
+  ],
+  [
+   13.25,
+   16.75
+  ],
+  [
+   16.75,
+   20.5
+  ],
+  [
+   20.5,
+   25.75
+  ],
+  [
+   25.75,
+   29.0
+  ],
+  [
+   29.0,
+   31.5
+  ],
+  [
+   31.5,
+   36.75
+  ],
+  [
+   36.75,
+   42.0
+  ],
+  [
+   42.0,
+   44.5
+  ],
+  [
+   44.5,
+   47.62
+  ],
+  [
+   47.62,
+   51.0
+  ],
+  [
+   51.0,
+   57.25
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.75
+   ],
+   "need": 3.75,
+   "words": 13,
+   "text": "導航被無視三次／他說：你自己開",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Ignored 3 times, the GPS says: you drive"
+  },
+  {
+   "t": [
+    4.21,
+    6.96
+   ],
+   "stays": 6.96,
+   "need": 2.75,
+   "words": 9,
+   "text": "前方三百公尺，請右轉。",
+   "y": [
+    1426,
+    1500
+   ],
+   "en": "In 300 meters, turn right."
+  },
+  {
+   "t": [
+    7.75,
+    10.5
+   ],
+   "stays": 10.5,
+   "need": 2.75,
+   "words": 9,
+   "text": "「我知道一條比較快的。」",
+   "y": null,
+   "en": "\"I know a faster way.\""
+  },
+  {
+   "t": [
+    11.04,
+    13.04
+   ],
+   "stays": 13.04,
+   "need": 2.0,
+   "words": 6,
+   "text": "重新規劃路線。",
+   "y": [
+    1416,
+    1511
+   ],
+   "en": "Recalculating."
+  },
+  {
+   "t": [
+    14.5,
+    16.5
+   ],
+   "stays": 16.5,
+   "need": 2.0,
+   "words": 6,
+   "text": "重新規劃路線。",
+   "y": [
+    1415,
+    1511
+   ],
+   "en": "Recalculating."
+  },
+  {
+   "t": [
+    17.0,
+    19.0
+   ],
+   "stays": 19.0,
+   "need": 2.0,
+   "words": 6,
+   "text": "右轉。右轉。右轉。",
+   "y": [
+    1410,
+    1511
+   ],
+   "en": "Right. Right. RIGHT."
+  },
+  {
+   "t": [
+    20.79,
+    23.04
+   ],
+   "stays": 23.04,
+   "need": 2.25,
+   "words": 7,
+   "text": "「他是不是生氣了？」",
+   "y": null,
+   "en": "\"Is he angry?\""
+  },
+  {
+   "t": [
+    23.25,
+    25.5
+   ],
+   "stays": 25.5,
+   "need": 2.25,
+   "words": 7,
+   "text": "「導航不會生氣啦。」",
+   "y": null,
+   "en": "\"A GPS doesn't get angry.\""
+  },
+  {
+   "t": [
+    26.67,
+    28.47
+   ],
+   "stays": 28.47,
+   "need": 1.8,
+   "words": 4,
+   "text": "你自己開。",
+   "y": [
+    1416,
+    1511
+   ],
+   "en": "You drive."
+  },
+  {
+   "t": [
+    32.42,
+    34.67
+   ],
+   "stays": 34.67,
+   "need": 2.25,
+   "words": 7,
+   "text": "「那我現在要往哪？」",
+   "y": null,
+   "en": "\"So where do I go now?\""
+  },
+  {
+   "t": [
+    34.83,
+    36.63
+   ],
+   "stays": 36.63,
+   "need": 1.8,
+   "words": 3,
+   "text": "看你啊。",
+   "y": [
+    1415,
+    1511
+   ],
+   "en": "You tell me."
+  },
+  {
+   "t": [
+    37.29,
+    39.09
+   ],
+   "stays": 39.09,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……對不起。」",
+   "y": null,
+   "en": "\"...Sorry.\""
+  },
+  {
+   "t": [
+    39.42,
+    41.22
+   ],
+   "stays": 41.22,
+   "need": 1.8,
+   "words": 5,
+   "text": "前方，請右轉。",
+   "y": [
+    1416,
+    1511
+   ],
+   "en": "Ahead, turn right."
+  },
+  {
+   "t": [
+    42.33,
+    44.13
+   ],
+   "stays": 44.13,
+   "need": 1.8,
+   "words": 5,
+   "text": "抵達目的地。",
+   "y": [
+    1415,
+    1511
+   ],
+   "en": "You have arrived."
+  },
+  {
+   "t": [
+    44.75,
+    47.5
+   ],
+   "stays": 47.5,
+   "need": 2.75,
+   "words": 9,
+   "text": "「我們只是要買衛生紙。」",
+   "y": null,
+   "en": "\"We just needed toilet paper.\""
+  },
+  {
+   "t": [
+    47.83,
+    50.08
+   ],
+   "stays": 50.08,
+   "need": 2.25,
+   "words": 7,
+   "text": "我也是有感覺的。",
+   "y": [
+    1415,
+    1511
+   ],
+   "en": "I have feelings too."
+  },
+  {
+   "t": [
+    51.25,
+    53.5
+   ],
+   "stays": 53.5,
+   "need": 2.25,
+   "words": 7,
+   "text": "回家，前方請左轉。",
+   "y": [
+    1417,
+    1509
+   ],
+   "en": "To go home, turn left."
+  },
+  {
+   "t": [
+    54.21,
+    56.96
+   ],
+   "stays": 56.96,
+   "need": 2.75,
+   "words": 9,
+   "text": "「我知道一條比較快的。」",
+   "y": null,
+   "en": "\"I know a faster way.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    20.75,
+    25.62
+   ],
+   "text": "沉默中",
+   "y": [
+    293,
+    363
+   ]
+  }
+ ],
+ "free": [
+  [
+   13.04,
+   14.5
+  ],
+  [
+   19.0,
+   20.79
+  ],
+  [
+   25.5,
+   26.67
+  ],
+  [
+   28.47,
+   32.42
+  ],
+  [
+   41.22,
+   42.33
+  ],
+  [
+   50.08,
+   51.25
+  ]
+ ],
+ "ig": "「前方三百公尺，請右轉。」\n沒轉。\n\n「重新規劃路線。」\n又沒轉。\n\n第三次，他整個人掛在方向盤上。\n還是沒轉。\n\n然後，他安靜了三分鐘。\n把吸盤拔起來，走到後座，繫好安全帶：\n\n「你自己開。」🚗\n\n傳給那個，每次都說「我知道一條比較快的」的人。\n\n\"In 300 meters, turn right.\" He doesn't. \"Recalculating.\" He doesn't. The third time, the GPS hangs off the steering wheel with his whole body. Then three minutes of silence, a pop, and: \"You drive.\" 🚗\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #導航 #公路電影",
+ "threads": "「前方請右轉。」沒轉。\n「重新規劃路線。」又沒轉。\n「右轉、右轉、右轉。」還是沒轉。\n\n導航安靜了三分鐘。\n\n然後他說：「你自己開。」\n自己走到後座，繫上安全帶。\n\n「那我現在要往哪？」\n「看你啊。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [],
+ "en": {
+  "title": "Ignored 3 times, the GPS says: you drive",
+  "ig": "\"In 300 meters, turn right.\" He doesn't. \"Recalculating.\" He doesn't. The third time, the GPS hangs off the steering wheel with his whole body. Then three minutes of silence, a pop, and: \"You drive.\" 🚗"
+ }
+}
