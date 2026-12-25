@@ -1,0 +1,246 @@
+{
+ "id": "601",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "番茄醬在高級餐廳_發出那個聲音",
+ "file": "影片/601_番茄醬在高級餐廳_發出那個聲音.mp4",
+ "cover": "首圖/601_番茄醬在高級餐廳_發出那個聲音.jpg",
+ "music": "音軌/601_番茄醬在高級餐廳_發出那個聲音_音樂.m4a",
+ "sfx": "音軌/601_番茄醬在高級餐廳_發出那個聲音_音效.m4a",
+ "key": "那個聲音",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 50.25,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   8.0
+  ],
+  [
+   8.0,
+   11.75
+  ],
+  [
+   11.75,
+   15.5
+  ],
+  [
+   15.5,
+   20.25
+  ],
+  [
+   20.25,
+   22.25
+  ],
+  [
+   22.25,
+   25.0
+  ],
+  [
+   25.0,
+   30.5
+  ],
+  [
+   30.5,
+   34.62
+  ],
+  [
+   34.62,
+   38.75
+  ],
+  [
+   38.75,
+   41.75
+  ],
+  [
+   41.75,
+   44.0
+  ],
+  [
+   44.0,
+   50.25
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "番茄醬在高級餐廳／發出那個聲音",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Ketchup made THAT sound in a fancy restaurant"
+  },
+  {
+   "t": [
+    4.71,
+    6.96
+   ],
+   "stays": 6.96,
+   "need": 2.25,
+   "words": 7,
+   "text": "這家餐廳，很安靜。",
+   "y": null,
+   "en": "This restaurant is very quiet."
+  },
+  {
+   "t": [
+    8.42,
+    11.17
+   ],
+   "stays": 11.17,
+   "need": 2.75,
+   "words": 9,
+   "text": "「不好意思，有番茄醬嗎？」",
+   "y": null,
+   "en": "\"Excuse me, do you have ketchup?\""
+  },
+  {
+   "t": [
+    13.54,
+    15.34
+   ],
+   "stays": 15.34,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……我第一次來。」",
+   "y": null,
+   "en": "\"...It's my first time here.\""
+  },
+  {
+   "t": [
+    22.5,
+    24.3
+   ],
+   "stays": 24.3,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……不是我。」",
+   "y": null,
+   "en": "\"...That wasn't me.\""
+  },
+  {
+   "t": [
+    41.96,
+    43.76
+   ],
+   "stays": 43.76,
+   "need": 1.8,
+   "words": 1,
+   "text": "「Bravo！」",
+   "y": null,
+   "en": "\"Bravo!\""
+  },
+  {
+   "t": [
+    44.29,
+    46.79
+   ],
+   "stays": 46.79,
+   "need": 2.5,
+   "words": 8,
+   "text": "「所以……我的番茄醬呢？」",
+   "y": null,
+   "en": "\"So... where's my ketchup?\""
+  },
+  {
+   "t": [
+    47.04,
+    49.29
+   ],
+   "stays": 49.29,
+   "need": 2.25,
+   "words": 7,
+   "text": "「我只剩一點點了。」",
+   "y": null,
+   "en": "\"I only have a little left.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    17.5,
+    19.25
+   ],
+   "text": "噗————",
+   "y": [
+    1116,
+    1311
+   ]
+  },
+  {
+   "t": [
+    30.88,
+    33.62
+   ],
+   "text": "番茄醬圓舞曲",
+   "y": [
+    1384,
+    1496
+   ]
+  },
+  {
+   "t": [
+    40.88,
+    41.74
+   ],
+   "text": "噗——！",
+   "y": [
+    1283,
+    1574
+   ]
+  }
+ ],
+ "free": [
+  [
+   6.96,
+   8.42
+  ],
+  [
+   11.17,
+   13.54
+  ],
+  [
+   15.34,
+   22.5
+  ],
+  [
+   24.3,
+   41.96
+  ],
+  [
+   49.29,
+   50.25
+  ]
+ ],
+ "ig": "高級餐廳。盤子很大，薯條一根。🍽️\n\n「不好意思，有番茄醬嗎？」\n\n企鵝把他倒過來，拍一下，拍兩下，拍三下。\n「噗——」\n\n全場，沒有人敢呼吸。\n\n「……不是我。」\n\n然後，台上的小提琴，接著拉下去了。🎻\n\n傳給那個，一緊張就會出聲音的朋友。\n\nA very fancy restaurant. One fry on a huge plate. 🍽️ \"Excuse me, do you have ketchup?\" One pat, two pats, three... PFFFFT. Nobody dares to breathe. \"...That wasn't me.\" Then the violin joins in. 🎻\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #番茄醬 #圓舞曲",
+ "threads": "高級餐廳裡，番茄醬發出那個聲音。\n\n全場停住。\n\n他說：「……不是我。」\n\n台上的小提琴手想了一下，\n跟著那個音，拉成一首圓舞曲。\n\n最後全場起立鼓掌，\n只有一個人還在等他的番茄醬。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "圓舞曲：小約翰．史特勞斯《藍色多瑙河》，1866 年，老曲子，自己彈",
+   "維基百科〈The Blue Danube〉：作者 1899 年過世，曲子早就沒有版權"
+  ]
+ ],
+ "en": {
+  "title": "Ketchup made THAT sound in a fancy restaurant",
+  "ig": "A very fancy restaurant. One fry on a huge plate. 🍽️ \"Excuse me, do you have ketchup?\" One pat, two pats, three... PFFFFT. Nobody dares to breathe. \"...That wasn't me.\" Then the violin joins in. 🎻"
+ }
+}
