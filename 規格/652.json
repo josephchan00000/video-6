@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A toss stops at the top. Catch it?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球停住那一格，按！",
-   "y": null
+   "y": null,
+   "en": "Press on the frame it stops!"
   },
   {
    "t": [
@@ -130,7 +132,8 @@
    "need": 1.8,
    "words": 5,
    "text": "發球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Serves are the same."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "need": 2.75,
    "words": 9,
    "text": "0.1 秒，只掉五公分。",
-   "y": null
+   "y": null,
+   "en": "In 0.1 s, it drops only 5 cm."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 1.8,
    "words": 5,
    "text": "趁它停住，打！",
-   "y": null
+   "y": null,
+   "en": "Hit it while it hangs!"
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球沒有下來。",
-   "y": null
+   "y": null,
+   "en": "The ball never came down."
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "need": 1.8,
    "words": 4,
    "text": "它是氣球。",
-   "y": null
+   "y": null,
+   "en": "It was a balloon."
   }
  ],
  "labels": [
@@ -399,7 +406,7 @@
    40.13
   ]
  ],
- "ig": "球拋上去，停住的那一格，你按得到嗎？🎈\n\n看準那一格，按住螢幕。停在哪一格，上面就是你的分數。\n五關，每關兩次：第一次先看，第二次再按。最後一關小心。\n\n秘訣：不要等它停了才按，看到它變慢就要準備。\n\n發球也是同一件事。球在最高點前後 0.1 秒，只比最高點低 5 公分，幾乎是停著的，那時候最好打。\n\n今天就練：站在底線拋十顆，先不要打，看看自己找不找得到它停住的那一下。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "球拋上去，停住的那一格，你按得到嗎？🎈\n\n看準那一格，按住螢幕。停在哪一格，上面就是你的分數。\n五關，每關兩次：第一次先看，第二次再按。最後一關小心。\n\n秘訣：不要等它停了才按，看到它變慢就要準備。\n\n發球也是同一件事。球在最高點前後 0.1 秒，只比最高點低 5 公分，幾乎是停著的，那時候最好打。\n\n今天就練：站在底線拋十顆，先不要打，看看自己找不找得到它停住的那一下。\n\n你最高按到幾分？\n\nAt the top of the toss, the ball almost stops: 0.1 s either side, it's only 5 cm lower 🎈 That's the easiest moment to hit your serve. Toss ten without hitting and find it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🎈 球停住的那一格，你按得到嗎？\n\n看準就按住螢幕，停在哪一格，上面就是你的分數。最後一關小心。\n\n發球也一樣：最高點前後 0.1 秒，球只掉 5 公分，趁它停住的時候打。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -418,5 +425,10 @@
    "最後一關沒有完美的一格",
    "那顆是氣球，第二次拋的時候下面有一條線"
   ]
- ]
+ ],
+ "zh": "9c1fbeaa2055f9c324e617f3ac803f7c14396fcc",
+ "en": {
+  "title": "A toss stops at the top. Catch it?",
+  "ig": "At the top of the toss, the ball almost stops: 0.1 s either side, it's only 5 cm lower 🎈 That's the easiest moment to hit your serve. Toss ten without hitting and find it."
+ }
 }

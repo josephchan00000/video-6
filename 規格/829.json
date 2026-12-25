@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#FF961E",
- "name": "反應挑戰_兩個影子牽到手那一格",
- "file": "影片/829_反應挑戰_兩個影子牽到手那一格.mp4",
- "cover": "首圖/829_反應挑戰_兩個影子牽到手那一格.jpg",
- "music": "音軌/829_反應挑戰_兩個影子牽到手那一格_音樂.m4a",
- "sfx": "音軌/829_反應挑戰_兩個影子牽到手那一格_音效.m4a",
- "key": "牽到手",
+ "name": "反應挑戰_影子先牽到手了_本人沒有牽",
+ "file": "影片/829_反應挑戰_影子先牽到手了_本人沒有牽.mp4",
+ "cover": "首圖/829_反應挑戰_影子先牽到手了_本人沒有牽.jpg",
+ "music": "音軌/829_反應挑戰_影子先牽到手了_本人沒有牽_音樂.m4a",
+ "sfx": "音軌/829_反應挑戰_影子先牽到手了_本人沒有牽_音效.m4a",
+ "key": "本人沒有牽",
  "size": [
   1080,
   1920
@@ -50,11 +50,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "影子牽到手，／那一格，按！",
+   "text": "影子先牽到手了／本人沒有牽",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Their shadows held hands. They didn't."
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen on that exact frame."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 3.0,
    "words": 10,
    "text": "雙打，中間像綁一條繩子。",
-   "y": null
+   "y": null,
+   "en": "Doubles: like a rope between you two."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他往左，你也往左。",
-   "y": null
+   "y": null,
+   "en": "He goes left, you go left."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "中間，就沒有洞。",
-   "y": null
+   "y": null,
+   "en": "And there's no gap in the middle."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "影子，牽到手了。",
-   "y": null
+   "y": null,
+   "en": "The shadows held hands."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「本人沒有牽。」",
-   "y": null
+   "y": null,
+   "en": "\"We didn't.\""
   }
  ],
  "labels": [
@@ -276,7 +283,7 @@
    55.04
   ]
  ],
- "ig": "兩個人站很遠，可是夕陽把他們的影子拉在一起。\n\n影子的手剛好碰到那一格，按住螢幕，停在哪裡就是幾分。\n\n五關：走過來、揮手、有人走過去、太陽下山，\n最後一關是一個人跟一棵樹。\n\n雙打也是這樣，兩個人都在網前的時候，中間像綁一條繩子：\n他往左，你也往左，中間才不會有洞。\n\n你按到幾分？想到誰，就叫他也按一次。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "兩個人站很遠，可是夕陽把他們的影子拉在一起。\n\n影子的手剛好碰到那一格，按住螢幕，停在哪裡就是幾分。\n\n五關：走過來、揮手、有人走過去、太陽下山，\n最後一關是一個人跟一棵樹。\n\n雙打也是這樣，兩個人都在網前的時候，中間像綁一條繩子：\n他往左，你也往左，中間才不會有洞。\n\n你按到幾分？想到誰，就叫他也按一次。\n\nFreeze it when the two shadows touch hands 🌇 Doubles works the same way at the net: imagine a rope between you, and move together so no gap opens up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "兩個人站很遠，可是夕陽把他們的影子拉在一起。\n\n影子的手剛好碰到那一格，按住螢幕。\n最後一關是一個人跟一棵樹。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -287,5 +294,10 @@
    "雙打中間像有一條繩子",
    "教學說法，兩個人並排（都在網前）時適用：tennis.com〈The proper way for teams to shift in doubles〉說球往左，兩個人都往左移；New York Tennis Magazine 用「中間綁一條繩子」形容。一前一後站的時候不一定，所以影片有標「兩個人都在網前的時候」"
   ]
- ]
+ ],
+ "zh": "311007802d4d18736c4d891156bd6cf7003d3408",
+ "en": {
+  "title": "Their shadows held hands. They didn't.",
+  "ig": "Freeze it when the two shadows touch hands 🌇 Doubles works the same way at the net: imagine a rope between you, and move together so no gap opens up."
+ }
 }
