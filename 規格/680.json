@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What happens next? Pick one."
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "停住的時候，選一個。",
-   "y": null
+   "y": null,
+   "en": "When it freezes, pick one."
   },
   {
    "t": [
@@ -132,7 +134,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打球也是猜下一秒。",
-   "y": null
+   "y": null,
+   "en": "Tennis is guessing the next second, too."
   },
   {
    "t": [
@@ -143,7 +146,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看他的肩膀和拍面。",
-   "y": null
+   "y": null,
+   "en": "Watch their shoulders and racket face."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 1.8,
    "words": 5,
    "text": "三個都不是。",
-   "y": null
+   "y": null,
+   "en": "None of the three."
   },
   {
    "t": [
@@ -176,7 +181,8 @@
    "need": 1.8,
    "words": 4,
    "text": "是外星人。",
-   "y": null
+   "y": null,
+   "en": "It was aliens."
   }
  ],
  "labels": [
@@ -262,7 +268,7 @@
    54.96
   ]
  ],
- "ig": "下一秒會怎樣？三選一。\n\n畫面會停五次，每次給你三秒。先選好，再看答案。\n.\n.\n第一關 A，第二關 B，第三關 C，第四關 B。\n最後一關……你自己看。\n\n第二關其實有提示：梯子站著的時候，中間就少了幾階。有看到的人才選得到 B。\n\n打球也是一直在猜下一秒。很會打的人不是跑得比較快，是比較早知道球要去哪裡。他們看的是對手的肩膀、身體，還有拍面。\n\n今天就練：對手揮拍的時候，在心裡先喊「左」或「右」，再看球飛去哪。喊十球，看你猜對幾球。\n\n你對了幾題？最後一關有人選對嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "下一秒會怎樣？三選一。\n\n畫面會停五次，每次給你三秒。先選好，再看答案。\n.\n.\n第一關 A，第二關 B，第三關 C，第四關 B。\n最後一關……你自己看。\n\n第二關其實有提示：梯子站著的時候，中間就少了幾階。有看到的人才選得到 B。\n\n打球也是一直在猜下一秒。很會打的人不是跑得比較快，是比較早知道球要去哪裡。他們看的是對手的肩膀、身體，還有拍面。\n\n今天就練：對手揮拍的時候，在心裡先喊「左」或「右」，再看球飛去哪。喊十球，看你猜對幾球。\n\n你對了幾題？最後一關有人選對嗎？\n\nWhat happens next? It freezes five times. Pick A, B or C before the answer 🛸 In tennis, good players aren't always faster. They read the shoulders and the racket face earlier. Did anyone get the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "下一秒會怎樣？停五次，每次三選一。\n\n打球也一樣，要猜下一秒：看他的肩膀和拍面，不要等球飛出來。\n\n今天就練：他揮拍的時候，心裡先喊左或右，喊十球看對幾球。\n\n你對了幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -285,5 +291,10 @@
    "喊左或右，喊十球",
    "練習建議"
   ]
- ]
+ ],
+ "zh": "273043c77352ebc6c0330aa1297eab9b5a6c9cb3",
+ "en": {
+  "title": "What happens next? Pick one.",
+  "ig": "What happens next? It freezes five times. Pick A, B or C before the answer 🛸 In tennis, good players aren't always faster. They read the shoulders and the racket face earlier. Did anyone get the last one?"
+ }
 }

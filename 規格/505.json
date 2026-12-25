@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's that white strap in the middle for?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1390,
     1495
-   ]
+   ],
+   "en": "Into the net again."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1390,
     1498
-   ]
+   ],
+   "en": "Don't blame yourself yet."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "The middle is 6 cm too high."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1394,
     1493
-   ]
+   ],
+   "en": "107 cm at the posts, 91.4 in the middle."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1390,
     1496
-   ]
+   ],
+   "en": "This strap pulls it down."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1390,
     1498
-   ]
+   ],
+   "en": "It's a belt."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "One notch tighter, a little lower."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "Just right."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Same shot. Try again."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1390,
     1497
-   ]
+   ],
+   "en": "Over."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Try this: measure before you play."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1390,
     1494
-   ]
+   ],
+   "en": "Remember where it comes up to on you."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1390,
     1493
-   ]
+   ],
+   "en": "\"I'm full. One notch looser.\""
   }
  ],
  "labels": [
@@ -352,7 +366,7 @@
    46.62
   ]
  ],
- "ig": "網子中間那條白帶子，在幹嘛？它就是網子的皮帶👖\n\n網子兩邊高 107 公分，中間只有 91.4 公分。\n差的那一段，就是靠這條帶子往下拉。\n\n沒扣好，中間就太高。\n你掛網的那幾顆，先別怪自己。\n\n開打前：\n① 拿尺量中間，91.4 公分\n② 太高，就把帶子扣緊一格\n③ 站到網子旁邊，看它到你身上哪裡，記起來，下次不用尺\n\n91.4 公分，到你身上哪裡？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #網球規則",
+ "ig": "網子中間那條白帶子，在幹嘛？它就是網子的皮帶👖\n\n網子兩邊高 107 公分，中間只有 91.4 公分。\n差的那一段，就是靠這條帶子往下拉。\n\n沒扣好，中間就太高。\n你掛網的那幾顆，先別怪自己。\n\n開打前：\n① 拿尺量中間，91.4 公分\n② 太高，就把帶子扣緊一格\n③ 站到網子旁邊，看它到你身上哪裡，記起來，下次不用尺\n\n91.4 公分，到你身上哪裡？\n\nThat white strap is the net's belt 👖 It pulls the middle down to 91.4 cm, while the posts stand at 107. If it's loose, the net is too high, and those balls weren't your fault. How high does 91.4 cm come up to on you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球 #網球規則",
  "threads": "網子中間那條白帶子，在幹嘛？它就是網子的皮帶👖\n\n兩邊 107 公分，中間 91.4 公分，靠它往下拉。\n沒扣好，中間就太高，掛網先別怪自己。\n\n量一次，看它到你身上哪裡，下次不用尺。\n\n91.4 公分，到你身上哪裡？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -375,5 +389,10 @@
    "慢動作",
    "過網那一段放慢 30 倍，畫面上有寫"
   ]
- ]
+ ],
+ "zh": "dccda1df6c657ef8e71d255267ed928a5cc0a81e",
+ "en": {
+  "title": "What's that white strap in the middle for?",
+  "ig": "That white strap is the net's belt 👖 It pulls the middle down to 91.4 cm, while the posts stand at 107. If it's loose, the net is too high, and those balls weren't your fault. How high does 91.4 cm come up to on you?"
+ }
 }

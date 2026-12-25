@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#FF961E",
- "name": "反應挑戰_棒球投過來，揮",
- "file": "影片/841_反應挑戰_棒球投過來，揮.mp4",
- "cover": "首圖/841_反應挑戰_棒球投過來，揮.jpg",
- "music": "音軌/841_反應挑戰_棒球投過來，揮_音樂.m4a",
- "sfx": "音軌/841_反應挑戰_棒球投過來，揮_音效.m4a",
- "key": "到本壘板",
+ "name": "反應挑戰_棒球投過來了_你打得到嗎",
+ "file": "影片/841_反應挑戰_棒球投過來了_你打得到嗎.mp4",
+ "cover": "首圖/841_反應挑戰_棒球投過來了_你打得到嗎.jpg",
+ "music": "音軌/841_反應挑戰_棒球投過來了_你打得到嗎_音樂.m4a",
+ "sfx": "音軌/841_反應挑戰_棒球投過來了_你打得到嗎_音效.m4a",
+ "key": "打得到",
  "size": [
   1080,
   1920
@@ -54,11 +54,12 @@
    ],
    "need": 3.0,
    "words": 10,
-   "text": "棒球投過來，／到本壘板，揮！",
+   "text": "棒球投過來了／你打得到嗎？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Here comes the pitch. Can you hit it?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen right as it reaches the plate."
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不要猜快慢。",
-   "y": null
+   "y": null,
+   "en": "Don't guess fast or slow."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 1.8,
    "words": 4,
    "text": "看他的手。",
-   "y": null
+   "y": null,
+   "en": "Watch the hand."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球一離手，腳就動。",
-   "y": null
+   "y": null,
+   "en": "Once it leaves the hand, move your feet."
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 1.8,
    "words": 3,
    "text": "接到了。",
-   "y": null
+   "y": null,
+   "en": "Got it."
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「……這是網球。」",
-   "y": null
+   "y": null,
+   "en": "\"…This is a tennis ball.\""
   }
  ],
  "labels": [
@@ -390,7 +397,7 @@
    55.88
   ]
  ],
- "ig": "捕手後面的位子讓給你。\n\n球到本壘板那一格，按住螢幕，停在哪裡就是幾分。\n\n五關：慢的、快的、會掉下去的，\n第四關有一顆是壞球，不要按。\n最後一關投過來的……你看了就知道。\n\n打網球接發球也一樣，不要先猜快還是慢，\n看他的手，球一離手，腳就開始動。\n\n你打到幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "捕手後面的位子讓給你。\n\n球到本壘板那一格，按住螢幕，停在哪裡就是幾分。\n\n五關：慢的、快的、會掉下去的，\n第四關有一顆是壞球，不要按。\n最後一關投過來的……你看了就知道。\n\n打網球接發球也一樣，不要先猜快還是慢，\n看他的手，球一離手，腳就開始動。\n\n你打到幾顆？\n\nYou're behind the catcher ⚾ Press the moment the ball reaches the plate. Slow, fast, one that drops, one you shouldn't swing at, and then… you'll see. How many did you hit?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "捕手後面的位子讓給你。球到本壘板那一格，按住螢幕。\n\n第四關有一顆是壞球，不要按。最後一關投過來的不是球。\n\n你打到幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -405,5 +412,10 @@
    "不要猜快慢，看他的手，球一離手腳就動",
    "教學講法：網球接發球在對手碰到球的時候做分腿墊步（split step）"
   ]
- ]
+ ],
+ "zh": "273043c77352ebc6c0330aa1297eab9b5a6c9cb3",
+ "en": {
+  "title": "Here comes the pitch. Can you hit it?",
+  "ig": "You're behind the catcher ⚾ Press the moment the ball reaches the plate. Slow, fast, one that drops, one you shouldn't swing at, and then… you'll see. How many did you hit?"
+ }
 }
