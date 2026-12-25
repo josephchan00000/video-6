@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tennis ball on a basketball. Drop both!"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一公尺高，一起放手。",
-   "y": null
+   "y": null,
+   "en": "One meter up. Let go together."
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "力氣一段一段往上傳。",
-   "y": null
+   "y": null,
+   "en": "The energy passes up, step by step."
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發球，腿先推，手最後甩。",
-   "y": null
+   "y": null,
+   "en": "On your serve: legs first, hand last."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 3.0,
    "words": 10,
    "text": "樓上的人說，撿到一顆球。",
-   "y": null
+   "y": null,
+   "en": "The neighbor upstairs found a ball."
   }
  ],
  "labels": [
@@ -380,7 +385,7 @@
    50.25
   ]
  ],
- "ig": "網球疊在籃球上，從一公尺高一起放手，會怎樣？\n\n先猜：到膝蓋、到頭，還是比籃框高？\n\n只有網球，彈半公尺。下面多一顆籃球，彈到三公尺多。再加一顆健身球，彈到二樓窗戶。四顆疊在一起，看不到了。\n\n因為下面那顆大的先彈起來，把力氣全部交給上面那顆小的。可是倒過來疊就沒有用。\n\n發球也是這樣。腿先推，身體轉，肩膀跟上，手最後才甩。力氣從大的地方一段一段傳到小的地方，球才會快。\n\n自己想試的話，去空曠的地方，臉不要靠近。\n\n第二關你猜哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "網球疊在籃球上，從一公尺高一起放手，會怎樣？\n\n先猜：到膝蓋、到頭，還是比籃框高？\n\n只有網球，彈半公尺。下面多一顆籃球，彈到三公尺多。再加一顆健身球，彈到二樓窗戶。四顆疊在一起，看不到了。\n\n因為下面那顆大的先彈起來，把力氣全部交給上面那顆小的。可是倒過來疊就沒有用。\n\n發球也是這樣。腿先推，身體轉，肩膀跟上，手最後才甩。力氣從大的地方一段一段傳到小的地方，球才會快。\n\n自己想試的話，去空曠的地方，臉不要靠近。\n\n第二關你猜哪一個？\n\nStack a tennis ball on a basketball and drop them together. How high does it go? Your serve works the same way: legs first, hand last 🏀\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "網球疊在籃球上一起放手，會彈多高？\n\n答案是比籃框還高。下面的大球把力氣交給上面的小球。\n\n發球也是，腿先推，手最後甩。第二關你猜對了嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -407,5 +412,9 @@
    "畫面上的球畫得比真的大一點",
    "看得清楚用"
   ]
- ]
+ ],
+ "en": {
+  "title": "Tennis ball on a basketball. Drop both!",
+  "ig": "Stack a tennis ball on a basketball and drop them together. How high does it go? Your serve works the same way: legs first, hand last 🏀"
+ }
 }
