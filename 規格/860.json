@@ -83,7 +83,7 @@
    "words": 9,
    "text": "燈只有一盞，要帶著走。",
    "y": null,
-   "en": "One lamp only, and it has to go with you."
+   "en": "One lamp, and it has to go with them."
   },
   {
    "t": [
@@ -95,7 +95,7 @@
    "words": 9,
    "text": "兩個人走，算慢的那個。",
    "y": null,
-   "en": "A pair moves at the slower one's speed."
+   "en": "A pair walks at the slower one's pace."
   },
   {
    "t": [
@@ -107,7 +107,7 @@
    "words": 9,
    "text": "全部過去，最快幾分鐘？",
    "y": null,
-   "en": "What's the fastest time for all four?"
+   "en": "How fast can all four get across?"
   },
   {
    "t": [
@@ -119,7 +119,7 @@
    "words": 6,
    "text": "很多人這樣走。",
    "y": null,
-   "en": "Most people do it like this."
+   "en": "Most people do it this way."
   },
   {
    "t": [
@@ -134,7 +134,7 @@
     216,
     289
    ],
-   "en": "19 minutes. You can beat that."
+   "en": "Nineteen minutes. It can be faster."
   },
   {
    "t": [
@@ -161,7 +161,7 @@
     216,
     289
    ],
-   "en": "1 brings the lamp back."
+   "en": "The one-minute one brings the lamp back."
   },
   {
    "t": [
@@ -188,7 +188,7 @@
     216,
     289
    ],
-   "en": "2 brings the lamp back."
+   "en": "The two-minute one brings it back."
   },
   {
    "t": [
@@ -203,7 +203,7 @@
     216,
     289
    ],
-   "en": "17 minutes!"
+   "en": "Seventeen minutes!"
   },
   {
    "t": [
@@ -227,7 +227,7 @@
    "words": 8,
    "text": "雙打也是，一起往前，",
    "y": null,
-   "en": "Doubles, too: move up together,"
+   "en": "Same in doubles. Move up together,"
   },
   {
    "t": [
@@ -251,7 +251,7 @@
    "words": 7,
    "text": "為什麼不等天亮？",
    "y": null,
-   "en": "Why not just wait for sunrise?"
+   "en": "Why didn't we just wait for morning?"
   }
  ],
  "labels": [
@@ -289,7 +289,7 @@
    51.88
   ]
  ],
- "ig": "晚上，四個人要過一座吊橋🌉\n\n一次最多兩個人，燈只有一盞，一定要帶著走。\n四個人分別要 1、2、5、10 分鐘，\n兩個人一起走，算慢的那個。\n\n全部過去，最快幾分鐘？\n\n很多人叫最快的那個來回帶路，算出來是 19。\n最快其實是 17：\n1 和 2 先過去，1 帶燈回來，\n5 和 10 一起走，2 帶燈回來，1 和 2 再過去。\n\n重點是兩個慢的一起走，5 就躲在 10 裡面。\n\n雙打也一樣，慢的事一起做：\n一起往前，一起往後，中間就不會有洞。\n\n你第一次算出幾分鐘？\n\nFour people cross a bridge at night with one lamp, two at a time. They need 1, 2, 5 and 10 minutes 🌉 Most people get 19. The best is 17: send the two slowest together. Doubles is the same, up together and back together. What was your first answer?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "晚上，四個人要過一座吊橋🌉\n\n一次最多兩個人，燈只有一盞，一定要帶著走。\n四個人分別要 1、2、5、10 分鐘，\n兩個人一起走，算慢的那個。\n\n全部過去，最快幾分鐘？\n\n很多人叫最快的那個來回帶路，算出來是 19。\n最快其實是 17：\n1 和 2 先過去，1 帶燈回來，\n5 和 10 一起走，2 帶燈回來，1 和 2 再過去。\n\n重點是兩個慢的一起走，5 就躲在 10 裡面。\n\n雙打也一樣，慢的事一起做：\n一起往前，一起往後，中間就不會有洞。\n\n你第一次算出幾分鐘？\n\n1, 2, 5 and 10 minutes, one lamp, two at a time. Most people get 19. The best is 17, because the two slowest cross together 🌉 In doubles, move up and back together too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "四個人過橋，一盞燈，一次兩個人。\n分別要 1、2、5、10 分鐘。\n\n我第一次算 19，拿紙出來又算了一次還是 19。\n\n答案是 17。最慢的兩個要一起走。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -312,6 +312,6 @@
  "zh": "a8aee3d61aebd7cd0a70321cf02506d182f69eb5",
  "en": {
   "title": "Four people, one lamp. How many minutes?",
-  "ig": "Four people cross a bridge at night with one lamp, two at a time. They need 1, 2, 5 and 10 minutes 🌉 Most people get 19. The best is 17: send the two slowest together. Doubles is the same, up together and back together. What was your first answer?"
+  "ig": "1, 2, 5 and 10 minutes, one lamp, two at a time. Most people get 19. The best is 17, because the two slowest cross together 🌉 In doubles, move up and back together too."
  }
 }
