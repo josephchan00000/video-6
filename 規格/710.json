@@ -1,0 +1,240 @@
+{
+ "id": "710",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "自動門不理我_是我的問題嗎",
+ "file": "影片/710_自動門不理我_是我的問題嗎.mp4",
+ "cover": "首圖/710_自動門不理我_是我的問題嗎.jpg",
+ "music": "音軌/710_自動門不理我_是我的問題嗎_音樂.m4a",
+ "sfx": "音軌/710_自動門不理我_是我的問題嗎_音效.m4a",
+ "key": "不理我",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 43.0,
+ "opening": [
+  0,
+  3.5
+ ],
+ "shots": [
+  [
+   0.0,
+   3.5
+  ],
+  [
+   3.5,
+   8.0
+  ],
+  [
+   8.0,
+   12.5
+  ],
+  [
+   12.5,
+   17.0
+  ],
+  [
+   17.0,
+   21.5
+  ],
+  [
+   21.5,
+   27.5
+  ],
+  [
+   27.5,
+   31.0
+  ],
+  [
+   31.0,
+   35.0
+  ],
+  [
+   35.0,
+   43.0
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.5
+   ],
+   "need": 3.5,
+   "words": 12,
+   "text": "自動門不理我／是我的問題嗎？",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "The automatic door ignores me. Is it me?"
+  },
+  {
+   "t": [
+    5.79,
+    7.59
+   ],
+   "stays": 7.59,
+   "need": 1.8,
+   "words": 4,
+   "text": "「歡迎光臨。」",
+   "y": null,
+   "en": "\"Welcome.\""
+  },
+  {
+   "t": [
+    9.92,
+    11.72
+   ],
+   "stays": 11.72,
+   "need": 1.8,
+   "words": 1,
+   "text": "「……咦？」",
+   "y": null,
+   "en": "\"...Huh?\""
+  },
+  {
+   "t": [
+    13.08,
+    15.08
+   ],
+   "stays": 15.08,
+   "need": 2.0,
+   "words": 6,
+   "text": "「哈囉？我在這裡。」",
+   "y": null,
+   "en": "\"Hello? I'm right here.\""
+  },
+  {
+   "t": [
+    19.08,
+    20.88
+   ],
+   "stays": 20.88,
+   "need": 1.8,
+   "words": 3,
+   "text": "「等一下！」",
+   "y": null,
+   "en": "\"Wait!\""
+  },
+  {
+   "t": [
+    23.42,
+    25.22
+   ],
+   "stays": 25.22,
+   "need": 1.8,
+   "words": 1,
+   "text": "「……啊。」",
+   "y": null,
+   "en": "\"...Oh.\""
+  },
+  {
+   "t": [
+    25.42,
+    27.22
+   ],
+   "stays": 27.22,
+   "need": 1.8,
+   "words": 5,
+   "text": "「對喔，我是鬼。」",
+   "y": null,
+   "en": "\"Right. I'm a ghost.\""
+  },
+  {
+   "t": [
+    31.71,
+    33.51
+   ],
+   "stays": 33.51,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……要加熱嗎？」",
+   "y": null,
+   "en": "\"...Should I heat that up?\""
+  },
+  {
+   "t": [
+    35.92,
+    37.92
+   ],
+   "stays": 37.92,
+   "need": 2.0,
+   "words": 6,
+   "text": "「你看得到我喔？」",
+   "y": null,
+   "en": "\"You can see me?\""
+  },
+  {
+   "t": [
+    38.71,
+    40.51
+   ],
+   "stays": 40.51,
+   "need": 1.8,
+   "words": 1,
+   "text": "「喵。」",
+   "y": null,
+   "en": "\"Meow.\""
+  },
+  {
+   "t": [
+    41.08,
+    42.88
+   ],
+   "stays": 42.88,
+   "need": 1.8,
+   "words": 4,
+   "text": "「歡迎光臨。」",
+   "y": null,
+   "en": "\"Welcome.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   3.5,
+   5.79
+  ],
+  [
+   7.59,
+   9.92
+  ],
+  [
+   11.72,
+   13.08
+  ],
+  [
+   15.08,
+   19.08
+  ],
+  [
+   20.88,
+   23.42
+  ],
+  [
+   27.22,
+   31.71
+  ],
+  [
+   33.51,
+   35.92
+  ]
+ ],
+ "ig": "半夜三點，便利店的自動門幫每個人開。\n只有他過去，不開。🚪\n\n他揮手。他跳。他退後再走一次。\n前面的人進去了，他差一步。\n手貼上去……穿過去了。\n\n「對喔，我是鬼。」\n\n後來一個便當自己飄到櫃台。\n大夜班的店員什麼都看過：\n「……要加熱嗎？」\n\n傳給上過大夜班的朋友。\n\n3 a.m. The store's automatic door opens for everyone but him. 🚪 He waves. He jumps. He tries again. Then his hand goes right through the glass. \"Right. I'm a ghost.\" A boxed meal floats up to the counter, and the night clerk doesn't even blink: \"...Should I heat that up?\" Send this to someone who has worked the night shift.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #便利商店 #大夜班",
+ "threads": "自動門一直不幫他開。\n\n揮手、跳、退後再走一次，都不開。\n手一伸，穿過去了。\n「對喔，我是鬼。」\n\n便當飄到櫃台，店員看了一眼：\n「……要加熱嗎？」\n\n大夜班的店員，真的什麼都看過。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "The automatic door ignores me. Is it me?",
+  "ig": "3 a.m. The store's automatic door opens for everyone but him. 🚪 He waves. He jumps. He tries again. Then his hand goes right through the glass. \"Right. I'm a ghost.\" A boxed meal floats up to the counter, and the night clerk doesn't even blink: \"...Should I heat that up?\" Send this to someone who has worked the night shift."
+ }
+}
