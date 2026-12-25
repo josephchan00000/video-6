@@ -1,0 +1,244 @@
+{
+ "id": "574",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "骷髏去照X光_醫生看了很久",
+ "file": "影片/574_骷髏去照X光_醫生看了很久.mp4",
+ "cover": "首圖/574_骷髏去照X光_醫生看了很久.jpg",
+ "music": "音軌/574_骷髏去照X光_醫生看了很久_音樂.m4a",
+ "sfx": "音軌/574_骷髏去照X光_醫生看了很久_音效.m4a",
+ "key": "看了很久",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 37.5,
+ "opening": [
+  0,
+  3.5
+ ],
+ "shots": [
+  [
+   0.0,
+   3.5
+  ],
+  [
+   3.5,
+   8.71
+  ],
+  [
+   8.71,
+   13.08
+  ],
+  [
+   13.08,
+   19.92
+  ],
+  [
+   19.92,
+   24.29
+  ],
+  [
+   24.29,
+   29.92
+  ],
+  [
+   29.92,
+   37.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.5
+   ],
+   "need": 3.5,
+   "words": 12,
+   "text": "骷髏去照 X 光／醫生看了很久",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A skeleton gets an X-ray"
+  },
+  {
+   "t": [
+    3.92,
+    5.72
+   ],
+   "stays": 5.72,
+   "need": 1.8,
+   "words": 5,
+   "text": "「哪裡不舒服？」",
+   "y": null,
+   "en": "\"Where does it hurt?\""
+  },
+  {
+   "t": [
+    6.29,
+    8.09
+   ],
+   "stays": 8.09,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……全身。」",
+   "y": null,
+   "en": "\"...Everywhere.\""
+  },
+  {
+   "t": [
+    8.92,
+    10.72
+   ],
+   "stays": 10.72,
+   "need": 1.8,
+   "words": 4,
+   "text": "「吸氣，憋住。」",
+   "y": null,
+   "en": "\"Breathe in. Hold it.\""
+  },
+  {
+   "t": [
+    17.04,
+    19.04
+   ],
+   "stays": 19.04,
+   "need": 2.0,
+   "words": 6,
+   "text": "「……哪一張是片子？」",
+   "y": null,
+   "en": "\"...Which one is the X-ray?\""
+  },
+  {
+   "t": [
+    20.21,
+    22.01
+   ],
+   "stays": 22.01,
+   "need": 1.8,
+   "words": 5,
+   "text": "「骨頭，很健康。」",
+   "y": null,
+   "en": "\"Your bones look great.\""
+  },
+  {
+   "t": [
+    22.29,
+    24.09
+   ],
+   "stays": 24.09,
+   "need": 1.8,
+   "words": 2,
+   "text": "「謝謝。」",
+   "y": null,
+   "en": "\"Thank you.\""
+  },
+  {
+   "t": [
+    25.0,
+    27.0
+   ],
+   "stays": 27.0,
+   "need": 2.0,
+   "words": 6,
+   "text": "「不過，你有點瘦。」",
+   "y": null,
+   "en": "\"You're a bit thin, though.\""
+  },
+  {
+   "t": [
+    27.62,
+    29.42
+   ],
+   "stays": 29.42,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……我有在吃。」",
+   "y": null,
+   "en": "\"...I do eat.\""
+  },
+  {
+   "t": [
+    31.12,
+    32.92
+   ],
+   "stays": 32.92,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……心跳呢？」",
+   "y": null,
+   "en": "\"...Where's your heartbeat?\""
+  },
+  {
+   "t": [
+    34.62,
+    36.42
+   ],
+   "stays": 36.42,
+   "need": 1.8,
+   "words": 4,
+   "text": "「今天，沒帶。」",
+   "y": null,
+   "en": "\"Left it at home today.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    25.0,
+    29.62
+   ],
+   "text": "3 公斤",
+   "y": [
+    284,
+    375
+   ]
+  }
+ ],
+ "free": [
+  [
+   8.09,
+   8.92
+  ],
+  [
+   10.72,
+   17.04
+  ],
+  [
+   19.04,
+   20.21
+  ],
+  [
+   24.09,
+   25.0
+  ],
+  [
+   29.42,
+   31.12
+  ],
+  [
+   32.92,
+   34.62
+  ],
+  [
+   36.42,
+   37.5
+  ]
+ ],
+ "ig": "骷髏今天去照 X 光。💀\n\n「哪裡不舒服？」\n「……全身。」\n\n片子出來了。醫生看看片子，看看他，看看片子，看看他。\n\n「骨頭，很健康。不過，你有點瘦。」\n「我有在吃。」\n\n傳給那個每次都說「我有在吃」的朋友。\n\nA skeleton goes to get an X-ray. 💀 \"Where does it hurt?\" \"...Everywhere.\" The doctor looks at the picture, at the patient, at the picture, at the patient. Which one is the X-ray?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #看醫生 #骷髏",
+ "threads": "骷髏去照 X 光。\n\n醫生拿著片子跟他比了很久，分不出哪張是片子。\n\n「骨頭很健康。」\n「謝謝。」\n「心跳呢？」\n「今天沒帶。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "X 光片上骨頭是白的",
+   "一般常識：骨頭擋住比較多 X 光"
+  ]
+ ],
+ "en": {
+  "title": "A skeleton gets an X-ray",
+  "ig": "A skeleton goes to get an X-ray. 💀 \"Where does it hurt?\" \"...Everywhere.\" The doctor looks at the picture, at the patient, at the picture, at the patient. Which one is the X-ray?"
+ }
+}
