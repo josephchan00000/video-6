@@ -1,0 +1,224 @@
+{
+ "id": "573",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "狼人想剪頭髮_走進寵物美容店",
+ "file": "影片/573_狼人想剪頭髮_走進寵物美容店.mp4",
+ "cover": "首圖/573_狼人想剪頭髮_走進寵物美容店.jpg",
+ "music": "音軌/573_狼人想剪頭髮_走進寵物美容店_音樂.m4a",
+ "sfx": "音軌/573_狼人想剪頭髮_走進寵物美容店_音效.m4a",
+ "key": "寵物美容店",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 42.54,
+ "opening": [
+  0,
+  3.75
+ ],
+ "shots": [
+  [
+   0.0,
+   3.75
+  ],
+  [
+   3.75,
+   10.33
+  ],
+  [
+   10.33,
+   12.75
+  ],
+  [
+   12.75,
+   18.33
+  ],
+  [
+   18.33,
+   24.17
+  ],
+  [
+   24.17,
+   29.33
+  ],
+  [
+   29.33,
+   35.17
+  ],
+  [
+   35.17,
+   42.54
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.75
+   ],
+   "need": 3.75,
+   "words": 13,
+   "text": "狼人想剪頭髮／走進寵物美容店",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Werewolf walks into a pet salon"
+  },
+  {
+   "t": [
+    4.21,
+    6.01
+   ],
+   "stays": 6.01,
+   "need": 1.8,
+   "words": 5,
+   "text": "「我想剪頭髮。」",
+   "y": null,
+   "en": "\"A haircut, please.\""
+  },
+  {
+   "t": [
+    6.46,
+    9.71
+   ],
+   "stays": 9.71,
+   "need": 3.25,
+   "words": 11,
+   "text": "「第一次來嗎？打過預防針嗎？」",
+   "y": null,
+   "en": "\"First visit? Had your shots?\""
+  },
+  {
+   "t": [
+    13.04,
+    14.84
+   ],
+   "stays": 14.84,
+   "need": 1.8,
+   "words": 5,
+   "text": "「其實，我是人……」",
+   "y": null,
+   "en": "\"Actually, I'm a person...\""
+  },
+  {
+   "t": [
+    15.21,
+    17.01
+   ],
+   "stays": 17.01,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……嗷嗚。」",
+   "y": null,
+   "en": "\"...Awoo.\""
+  },
+  {
+   "t": [
+    18.96,
+    20.96
+   ],
+   "stays": 20.96,
+   "need": 2.0,
+   "words": 6,
+   "text": "「好乖，不要動喔。」",
+   "y": null,
+   "en": "\"Good boy. Stay still.\""
+  },
+  {
+   "t": [
+    27.04,
+    28.84
+   ],
+   "stays": 28.84,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……我的頭髮呢？」",
+   "y": null,
+   "en": "\"...Where's my hair?\""
+  },
+  {
+   "t": [
+    29.75,
+    31.55
+   ],
+   "stays": 31.55,
+   "need": 1.8,
+   "words": 3,
+   "text": "「來，握手。」",
+   "y": null,
+   "en": "\"Paw, please!\""
+  },
+  {
+   "t": [
+    35.96,
+    38.21
+   ],
+   "stays": 38.21,
+   "need": 2.25,
+   "words": 7,
+   "text": "「……下禮拜三，我有約。」",
+   "y": null,
+   "en": "\"...I'm booked next Wednesday.\""
+  },
+  {
+   "t": [
+    39.33,
+    41.33
+   ],
+   "stays": 41.33,
+   "need": 2.0,
+   "words": 6,
+   "text": "「……他們剪蝙蝠嗎？」",
+   "y": null,
+   "en": "\"...Do they do bats?\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   9.71,
+   13.04
+  ],
+  [
+   17.01,
+   18.96
+  ],
+  [
+   20.96,
+   27.04
+  ],
+  [
+   28.84,
+   29.75
+  ],
+  [
+   31.55,
+   35.96
+  ],
+  [
+   38.21,
+   39.33
+  ],
+  [
+   41.33,
+   42.54
+  ]
+ ],
+ "ig": "狼人今天只是想剪個頭髮。🐺\n\n「第一次來嗎？打過預防針嗎？」\n「其實，我是人……」\n（熱水淋下來）\n「……嗷嗚。」\n\n他本來很生氣，直到她拿出一根骨頭，說：來，握手。\n\n傳給家裡有毛小孩的人。洗完澡會甩你一身水的那種。\n\nA werewolf just wanted a haircut. 🐺 \"First visit? Had your shots?\" \"Actually, I'm a person...\" (warm water) \"...Awoo.\" He was furious until she held up a biscuit and said: paw, please! Send this to someone whose dog shakes right next to them.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #養狗的日常 #寵物美容",
+ "threads": "狼人想剪頭髮，走進了寵物美容店。\n\n「打過預防針嗎？」\n「其實我是人……」\n\n一小時後他頭上有蝴蝶結。\n店員拿出骨頭說：握手。\n\n他想了三秒，伸手了。\n\n下禮拜三，他有約。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "狗洗完澡會甩水",
+   "一般常識"
+  ]
+ ],
+ "en": {
+  "title": "Werewolf walks into a pet salon",
+  "ig": "A werewolf just wanted a haircut. 🐺 \"First visit? Had your shots?\" \"Actually, I'm a person...\" (warm water) \"...Awoo.\" He was furious until she held up a biscuit and said: paw, please! Send this to someone whose dog shakes right next to them."
+ }
+}
