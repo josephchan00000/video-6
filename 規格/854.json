@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Something's slowly changing. See it?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "有一樣東西慢慢在變。",
-   "y": null
+   "y": null,
+   "en": "One thing is slowly changing."
   },
   {
    "t": [
@@ -89,7 +91,8 @@
    "y": [
     366,
     489
-   ]
+   ],
+   "en": "What changed?"
   },
   {
    "t": [
@@ -117,7 +120,8 @@
    "y": [
     358,
     497
-   ]
+   ],
+   "en": "What changed?"
   },
   {
    "t": [
@@ -131,7 +135,8 @@
    "y": [
     226,
     294
-   ]
+   ],
+   "en": "Last round: 20 seconds."
   },
   {
    "t": [
@@ -145,7 +150,8 @@
    "y": [
     358,
     497
-   ]
+   ],
+   "en": "How many did you find?"
   },
   {
    "t": [
@@ -156,7 +162,8 @@
    "need": 2.25,
    "words": 7,
    "text": "慢慢變，看不出來。",
-   "y": null
+   "y": null,
+   "en": "Slow changes are hard to see."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "need": 2.75,
    "words": 9,
    "text": "每個月，同角度錄一次。",
-   "y": null
+   "y": null,
+   "en": "Film your swing monthly, same angle."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我本來不在這裡。",
-   "y": null
+   "y": null,
+   "en": "I wasn't here before."
   }
  ],
  "labels": [
@@ -257,7 +266,7 @@
    55.79
   ]
  ],
- "ig": "這個房間裡，有一樣東西慢慢在變。\n沒有剪接，沒有跳一下，就在你眼前變。🪟\n\n第一關五秒。\n第二關七秒。\n最後一關二十秒，找找看有幾樣。\n\n（答案是八樣，連多了一個人都有人沒發現。）\n\n因為每一格都只差一點點，\n眼睛沒有「動了一下」可以抓，就看不出來。\n這件事真的有人做過實驗。\n\n打球也一樣。\n動作慢慢跑掉的時候，自己不會發現。\n每個月找一天，手機放同一個地方、同一個角度，錄一次。\n三個月放在一起看，就看出來了。\n\n最後一關你找到幾樣？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這個房間裡，有一樣東西慢慢在變。\n沒有剪接，沒有跳一下，就在你眼前變。🪟\n\n第一關五秒。\n第二關七秒。\n最後一關二十秒，找找看有幾樣。\n\n（答案是八樣，連多了一個人都有人沒發現。）\n\n因為每一格都只差一點點，\n眼睛沒有「動了一下」可以抓，就看不出來。\n這件事真的有人做過實驗。\n\n打球也一樣。\n動作慢慢跑掉的時候，自己不會發現。\n每個月找一天，手機放同一個地方、同一個角度，錄一次。\n三個月放在一起看，就看出來了。\n\n最後一關你找到幾樣？\n\nNo cuts, no jumps. Something in this room is changing right in front of you 🪟 In the last round there are eight changes, and some people even miss the new guy. How many did you find?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這個房間裡，有一樣東西慢慢在變。\n\n就在你眼前變，沒有剪接。\n\n最後一關二十秒，一共變了八樣，還多了一個人。\n\n動作跑掉也是這樣，慢慢變自己看不出來。每個月同一個角度錄一次就知道。\n\n你找到幾樣？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -272,5 +281,10 @@
    "每個月同角度錄一次",
    "把慢慢變的東西放在一起看，就會變成「一下子變」：跟快轉二十倍給你看是同一個道理"
   ]
- ]
+ ],
+ "zh": "24b7b533873224019b0532486ec7f457d982be17",
+ "en": {
+  "title": "Something's slowly changing. See it?",
+  "ig": "No cuts, no jumps. Something in this room is changing right in front of you 🪟 In the last round there are eight changes, and some people even miss the new guy. How many did you find?"
+ }
 }

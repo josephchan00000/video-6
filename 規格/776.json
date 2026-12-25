@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Catch the moon in your racket!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "月亮在拍面正中間，",
-   "y": null
+   "y": null,
+   "en": "When the moon is right in the middle,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.0,
    "words": 6,
    "text": "想打在正中間？",
-   "y": null
+   "y": null,
+   "en": "Want to hit the sweet spot?"
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 3.25,
    "words": 11,
    "text": "看著打到的地方，先別抬頭。",
-   "y": null
+   "y": null,
+   "en": "Look at the contact point. Head still."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我閉眼睛了，再一張。",
-   "y": null
+   "y": null,
+   "en": "I blinked. One more, please."
   }
  ],
  "labels": [
@@ -321,7 +327,7 @@
    45.58
   ]
  ],
- "ig": "月亮剛好卡進球拍正中間的那一格，按住螢幕！🌕\n\n球拍、湯匙、路燈、手指尖、相框，每一關月亮會來兩次。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n最後一關，月亮會自己停下來擺姿勢。\n\n打球想打在拍面正中間，也有一個小地方要記得：\n眼睛留在打到球的那個位置，打完再抬頭。有研究比對職業選手的照片，最頂尖的那幾位，打到球之後頭還朝著那裡。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "月亮剛好卡進球拍正中間的那一格，按住螢幕！🌕\n\n球拍、湯匙、路燈、手指尖、相框，每一關月亮會來兩次。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n最後一關，月亮會自己停下來擺姿勢。\n\n打球想打在拍面正中間，也有一個小地方要記得：\n眼睛留在打到球的那個位置，打完再抬頭。有研究比對職業選手的照片，最頂尖的那幾位，打到球之後頭還朝著那裡。\n\n你最高按到幾分？\n\nPress when the moon sits right in the middle of the racket 🌕 A racket, a spoon, a street lamp, a fingertip, a picture frame. On court, to hit the sweet spot, keep looking at the contact point after you hit. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "月亮剛好卡進球拍正中間的那一格，按！🌕\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n最後一關，月亮會自己停下來擺姿勢。\n\n想打在拍面正中間：眼睛留在打到球的地方，打完再抬頭。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -336,5 +342,10 @@
    "看著打到的地方，別急著抬頭",
    "Lafont 2008，International Journal of Performance Analysis in Sport 8(1):85–100：比對職業選手的照片，頂尖選手在擊球和隨揮時頭都固定朝向擊球區"
   ]
- ]
+ ],
+ "zh": "24b7b533873224019b0532486ec7f457d982be17",
+ "en": {
+  "title": "Catch the moon in your racket!",
+  "ig": "Press when the moon sits right in the middle of the racket 🌕 A racket, a spoon, a street lamp, a fingertip, a picture frame. On court, to hit the sweet spot, keep looking at the contact point after you hit. How high did you score?"
+ }
 }
