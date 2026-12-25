@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The ball breaks mid-point. Who wins it?"
   },
   {
    "t": [
@@ -72,7 +73,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Mid-rally…"
   },
   {
    "t": [
@@ -86,7 +88,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "The ball breaks."
   },
   {
    "t": [
@@ -100,7 +103,8 @@
    "y": [
     224,
     1500
-   ]
+   ],
+   "en": "Broken? Replay the point."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "The score stays the same."
   },
   {
    "t": [
@@ -128,7 +133,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "What if it just went soft?"
   },
   {
    "t": [
@@ -142,7 +148,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "No replay. The point counts."
   },
   {
    "t": [
@@ -156,7 +163,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "Change balls after the point."
   },
   {
    "t": [
@@ -170,7 +178,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "How to tell? Squeeze it."
   },
   {
    "t": [
@@ -184,7 +193,8 @@
    "y": [
     299,
     1500
-   ]
+   ],
+   "en": "Stays flat? It's broken."
   },
   {
    "t": [
@@ -198,7 +208,8 @@
    "y": [
     1372,
     1495
-   ]
+   ],
+   "en": "Pops back? It's only soft."
   },
   {
    "t": [
@@ -212,7 +223,8 @@
    "y": [
     1370,
     1497
-   ]
+   ],
+   "en": "\"Come on, cake time!\""
   },
   {
    "t": [
@@ -226,7 +238,8 @@
    "y": [
     1368,
     1499
-   ]
+   ],
+   "en": "\"Who was it this time?\""
   },
   {
    "t": [
@@ -240,7 +253,8 @@
    "y": [
     1365,
     1502
-   ]
+   ],
+   "en": "\"Not me.\""
   }
  ],
  "labels": [
@@ -338,7 +352,7 @@
    45.96
   ]
  ],
- "ig": "打到一半，球破了，這一分算誰的？\n\n誰的都不算，重打。\n可是球只是變軟，那一分照算，要換球等打完再換。\n\n怎麼分？用手壓壓看：\n扁下去回不來的，是破了。\n會彈回來的，只是軟。\n\n你有把球打破過嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "打到一半，球破了，這一分算誰的？\n\n誰的都不算，重打。\n可是球只是變軟，那一分照算，要換球等打完再換。\n\n怎麼分？用手壓壓看：\n扁下去回不來的，是破了。\n會彈回來的，只是軟。\n\n你有把球打破過嗎？\n\nThe ball breaks mid-rally. Who gets the point? Nobody, you replay it. If it only went soft, the point counts and you change it after 🎈 Not sure? Squeeze it.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "打到一半球破了：這一分重打。\n\n打到一半球變軟：這一分照算，打完再換。\n\n分不出來就壓壓看，扁了回不來的才叫破。\n\n你有把球打破過嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -353,5 +367,10 @@
    "不是我",
    "劇情；分數蠟燭 15:15 → 15:30 是示意"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "The ball breaks mid-point. Who wins it?",
+  "ig": "The ball breaks mid-rally. Who gets the point? Nobody, you replay it. If it only went soft, the point counts and you change it after 🎈 Not sure? Squeeze it."
+ }
 }
