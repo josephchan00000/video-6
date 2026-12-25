@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold your phone away. Who is it now?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "手機拿遠一點再看。",
-   "y": null
+   "y": null,
+   "en": "Now hold your phone further away."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "近看，只看到一個動作。",
-   "y": null
+   "y": null,
+   "en": "Up close, you only see one swing."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.0,
    "words": 10,
    "text": "退遠，先看四個人站哪裡。",
-   "y": null
+   "y": null,
+   "en": "Step back. See where all four stand."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "再遠一點，我就下班了。",
-   "y": null
+   "y": null,
+   "en": "Any further, and I'm off work."
   }
  ],
  "labels": [
@@ -261,7 +266,7 @@
    50.54
   ]
  ],
- "ig": "手機拿遠一點，他變成誰？\n\n同一張照片，近看是柳橙、木乃伊、花生、企鵝、冠軍，拿遠一點全部變成別人。手不夠長的話，把眼睛瞇起來也可以。\n\n近看的時候，眼睛抓的是細的線；離遠了細線看不見，只剩下大塊的亮跟暗。一張照片放兩個人，一個用線畫，一個用光畫。\n\n看雙打也一樣。近看只看到一個人的動作，退遠一點，先看四個人站在哪裡，空檔就在那裡。\n\n最後老闆自己那張，也有放。\n\n你要拿到多遠才看到熊？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "手機拿遠一點，他變成誰？\n\n同一張照片，近看是柳橙、木乃伊、花生、企鵝、冠軍，拿遠一點全部變成別人。手不夠長的話，把眼睛瞇起來也可以。\n\n近看的時候，眼睛抓的是細的線；離遠了細線看不見，只剩下大塊的亮跟暗。一張照片放兩個人，一個用線畫，一個用光畫。\n\n看雙打也一樣。近看只看到一個人的動作，退遠一點，先看四個人站在哪裡，空檔就在那裡。\n\n最後老闆自己那張，也有放。\n\n你要拿到多遠才看到熊？\n\nOne photo, two faces. Up close you see the fine lines, from across the room you see someone else 👀 Same with doubles: step back and look at where all four players stand.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "手機拿遠一點，他變成誰？\n\n同一張照片，近看是企鵝，拿遠是熊。瞇眼睛也可以。\n\n看雙打也一樣，先看四個人站哪裡。\n\n你是哪一張最早看出來的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -284,5 +289,9 @@
    "下班",
    "劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "Hold your phone away. Who is it now?",
+  "ig": "One photo, two faces. Up close you see the fine lines, from across the room you see someone else 👀 Same with doubles: step back and look at where all four players stand."
+ }
 }

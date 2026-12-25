@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "New Year feast: which dish vanished?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "記住桌上的菜。",
-   "y": null
+   "y": null,
+   "en": "Memorize the dishes."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 1.8,
    "words": 5,
    "text": "少了哪一道？",
-   "y": null
+   "y": null,
+   "en": "Which one's missing?"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "菜，一道都沒少。",
-   "y": null
+   "y": null,
+   "en": "The dishes? All there."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "少了一個人。",
-   "y": null
+   "y": null,
+   "en": "A guest is gone."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不用全部記，",
-   "y": null
+   "y": null,
+   "en": "Don't memorize it all."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.0,
    "words": 6,
    "text": "記它旁邊是誰。",
-   "y": null
+   "y": null,
+   "en": "Remember its neighbors."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.5,
    "words": 8,
    "text": "自己的落點也一樣，",
-   "y": null
+   "y": null,
+   "en": "Same with where your shots land:"
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.0,
    "words": 6,
    "text": "離哪條線最近？",
-   "y": null
+   "y": null,
+   "en": "which line was closest?"
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我去包紅包。",
-   "y": null
+   "y": null,
+   "en": "I was stuffing red envelopes."
   }
  ],
  "labels": [
@@ -338,7 +348,7 @@
    55.38
   ]
  ],
- "ig": "年夜飯開桌🧧\n先看清楚桌上有什麼，罩子蓋下去再打開，\n少了哪一道？\n\n一共五關，最後一關不要只看菜。\n\n小訣竅：不用全部背起來，\n記「它旁邊是誰」就好。\n打球記自己的落點也一樣，\n記它離哪一條線最近，比記整個球場簡單。\n\n年夜飯那天拿給全家人玩，\n輸的去洗碗。你會洗嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學 #過年",
+ "ig": "年夜飯開桌🧧\n先看清楚桌上有什麼，罩子蓋下去再打開，\n少了哪一道？\n\n一共五關，最後一關不要只看菜。\n\n小訣竅：不用全部背起來，\n記「它旁邊是誰」就好。\n打球記自己的落點也一樣，\n記它離哪一條線最近，比記整個球場簡單。\n\n年夜飯那天拿給全家人玩，\n輸的去洗碗。你會洗嗎？\n\nLunar New Year dinner is served 🧧 Look, the lid goes down, and one dish disappears. In the last round, don't just watch the food.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學 #過年",
  "threads": "年夜飯少了哪一道？五關。\n\n前四關少的是菜，最後一關不是。\n\n除夕拿給家人玩，輸的洗碗。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -353,5 +363,9 @@
    "不寫年份、不寫生肖",
    "只說年夜飯、除夕"
   ]
- ]
+ ],
+ "en": {
+  "title": "New Year feast: which dish vanished?",
+  "ig": "Lunar New Year dinner is served 🧧 Look, the lid goes down, and one dish disappears. In the last round, don't just watch the food."
+ }
 }
