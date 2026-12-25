@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This alien can't catch a cow. Help him!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "光圈套住牛，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Beam on the cow? Hold the screen."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "第一關，牛。",
-   "y": null
+   "y": null,
+   "en": "Round 1: the cow."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，稻草人。",
-   "y": null
+   "y": null,
+   "en": "Round 2: the scarecrow."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，會跑。",
-   "y": null
+   "y": null,
+   "en": "Round 3: the runaway chair."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，球場。",
-   "y": null
+   "y": null,
+   "en": "Round 4: the whole court."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，自己人。",
-   "y": null
+   "y": null,
+   "en": "Final round: one of his own."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.75,
    "words": 9,
    "text": "都在網前，後面就空了。",
-   "y": null
+   "y": null,
+   "en": "Both at the net? It's wide open behind them."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 3.0,
    "words": 10,
    "text": "高吊，丟他退不到的地方。",
-   "y": null
+   "y": null,
+   "en": "Lob it where they can't get back to."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "牛，你要回家嗎？",
-   "y": null
+   "y": null,
+   "en": "Cow, do you want to go home?"
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.75,
    "words": 9,
    "text": "牛說：我自己要上來的。",
-   "y": null
+   "y": null,
+   "en": "Cow: \"Coming up here was my idea.\""
   }
  ],
  "labels": [
@@ -427,7 +438,7 @@
    39.92
   ]
  ],
- "ig": "外星人要抓牛，光圈剛好套住的那一格，按住螢幕。🛸🐄\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：\n① 牛\n② 稻草人\n③ 會跑的椅子\n④ 一整個球場\n⑤ 最後一關，他抓到自己人\n\n雙打也是一樣。對面兩個人都站在網前，後面就空了。這時候高吊，不用打得很快，丟到他們退不到的那一塊就好。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "外星人要抓牛，光圈剛好套住的那一格，按住螢幕。🛸🐄\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：\n① 牛\n② 稻草人\n③ 會跑的椅子\n④ 一整個球場\n⑤ 最後一關，他抓到自己人\n\n雙打也是一樣。對面兩個人都站在網前，後面就空了。這時候高吊，不用打得很快，丟到他們退不到的那一塊就好。\n\n你按到幾分？\n\nThis alien keeps missing the cow. Hold the screen the moment the beam lands on it 🛸 Same idea in doubles: both at the net? Lob it over them.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "外星人要抓牛，光圈剛好套住那一格，按住螢幕🛸🐄\n\n五關，最後一關他抓到自己人。\n\n雙打對面兩個人都在網前，後面就空了：高吊，丟到他們退不到的地方。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -442,5 +453,10 @@
    "飛碟、牛",
    "劇情"
   ]
- ]
+ ],
+ "zh": "76c7f0d77237e7d6c7e52d5da71a234aa555a8a1",
+ "en": {
+  "title": "This alien can't catch a cow. Help him!",
+  "ig": "This alien keeps missing the cow. Hold the screen the moment the beam lands on it 🛸 Same idea in doubles: both at the net? Lob it over them."
+ }
 }
