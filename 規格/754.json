@@ -90,7 +90,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Guess who. The last one's in your home"
   },
   {
    "t": [
@@ -101,7 +102,8 @@
    "need": 2.0,
    "words": 6,
    "text": "用聽的，猜是誰。",
-   "y": null
+   "y": null,
+   "en": "Just listen, and guess who."
   },
   {
    "t": [
@@ -112,7 +114,8 @@
    "need": 2.25,
    "words": 7,
    "text": "紅紅的，站在路邊。",
-   "y": null
+   "y": null,
+   "en": "He's red and stands by the road."
   },
   {
    "t": [
@@ -123,7 +126,8 @@
    "need": 2.0,
    "words": 6,
    "text": "肚子裡，都是信。",
-   "y": null
+   "y": null,
+   "en": "His belly is full of letters."
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "need": 1.8,
    "words": 5,
    "text": "白白的，很軟。",
-   "y": null
+   "y": null,
+   "en": "White, and very soft."
   },
   {
    "t": [
@@ -145,7 +150,8 @@
    "need": 1.8,
    "words": 4,
    "text": "越用，越瘦。",
-   "y": null
+   "y": null,
+   "en": "Use him more, he gets thinner."
   },
   {
    "t": [
@@ -156,7 +162,8 @@
    "need": 2.5,
    "words": 8,
    "text": "頭尖尖，身上有條紋。",
-   "y": null
+   "y": null,
+   "en": "Pointy head, stripes on his body."
   },
   {
    "t": [
@@ -167,7 +174,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看到他，要繞過去。",
-   "y": null
+   "y": null,
+   "en": "When you see him, go around."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一直流汗，可是很冰。",
-   "y": null
+   "y": null,
+   "en": "Always sweating, but ice cold."
   },
   {
    "t": [
@@ -189,7 +198,8 @@
    "need": 2.0,
    "words": 6,
    "text": "頭上，插著一根。",
-   "y": null
+   "y": null,
+   "en": "Something sticks out of his head."
   },
   {
    "t": [
@@ -200,7 +210,8 @@
    "need": 2.5,
    "words": 8,
    "text": "方方的，半夜會發光。",
-   "y": null
+   "y": null,
+   "en": "He's boxy, and glows at midnight."
   },
   {
    "t": [
@@ -211,7 +222,8 @@
    "need": 2.25,
    "words": 7,
    "text": "你沒事就打開看。",
-   "y": null
+   "y": null,
+   "en": "You open him for no reason."
   },
   {
    "t": [
@@ -222,7 +234,8 @@
    "need": 2.5,
    "words": 8,
    "text": "教練講的，先畫成圖。",
-   "y": null
+   "y": null,
+   "en": "Turn your coach's words into a picture."
   },
   {
    "t": [
@@ -233,7 +246,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腦袋做一次，再揮拍。",
-   "y": null
+   "y": null,
+   "en": "Do it once in your head, then swing."
   },
   {
    "t": [
@@ -244,7 +258,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他畫的，是他前女友。",
-   "y": null
+   "y": null,
+   "en": "He's drawing his ex-girlfriend."
   }
  ],
  "labels": [
@@ -334,7 +349,7 @@
    55.33
   ]
  ],
- "ig": "聽他形容，你畫得出來嗎？\n\n咖啡杯看到一個人，他只會用嘴巴講。\n你先在腦袋裡畫，再從三個裡面選一個。\n\n一、紅紅的，站在路邊，肚子裡都是信。\n二、白白的，很軟，越用越瘦。\n三、頭尖尖，身上有條紋，看到他要繞過去。\n四、一直流汗，可是很冰，頭上插著一根。\n五、方方的，半夜會發光，你沒事就打開看。\n\n第五個，現在就在你家廚房。\n\n練球也是這樣。教練講「由下往上」，很多人點點頭，其實腦袋裡沒有畫面，一上場就忘了。\n\n今天就練：教練講完，先閉眼睛兩秒，看到自己做一次，再揮拍。\n\n標一個很會形容、你都聽不懂的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "聽他形容，你畫得出來嗎？\n\n咖啡杯看到一個人，他只會用嘴巴講。\n你先在腦袋裡畫，再從三個裡面選一個。\n\n一、紅紅的，站在路邊，肚子裡都是信。\n二、白白的，很軟，越用越瘦。\n三、頭尖尖，身上有條紋，看到他要繞過去。\n四、一直流汗，可是很冰，頭上插著一根。\n五、方方的，半夜會發光，你沒事就打開看。\n\n第五個，現在就在你家廚房。\n\n練球也是這樣。教練講「由下往上」，很多人點點頭，其實腦袋裡沒有畫面，一上場就忘了。\n\n今天就練：教練講完，先閉眼睛兩秒，看到自己做一次，再揮拍。\n\n標一個很會形容、你都聽不懂的朋友。\n\nCan you picture someone from words alone? 🖍️ Coaching works like this too: close your eyes for two seconds, see yourself do it, then swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "聽他形容，你畫得出來嗎？\n\n「方方的，半夜會發光，你沒事就打開看。」\n\n練球也一樣：教練講的話，先在腦袋裡變成一張圖，自己做一次，再揮拍。\n\n你最後一題有猜到嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -353,5 +368,10 @@
    "他前女友是橡皮擦",
    "劇情"
   ]
- ]
+ ],
+ "zh": "1f65acd3d79bfad012381e6064ca6e1971c6710f",
+ "en": {
+  "title": "Guess who. The last one's in your home",
+  "ig": "Can you picture someone from words alone? 🖍️ Coaching works like this too: close your eyes for two seconds, see yourself do it, then swing."
+ }
 }

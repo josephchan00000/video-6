@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "New overgrip, still hard? Here's why"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Brand-new overgrip."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1370,
     1480
-   ]
+   ],
+   "en": "So why is it still hard?"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "You only changed the sheet."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "The mattress went flat long ago."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "A handle has two layers."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     15,
     1478
-   ]
+   ],
+   "en": "The inner one is the base grip."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "An old base grip is flat. No bounce."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1370,
     1477
-   ]
+   ],
+   "en": "A new one is soft."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Outer layer: change it every 10 hours."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Inner layer: check it once a year."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     22,
     1478
-   ]
+   ],
+   "en": "To replace it, peel it all off first."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Wrap from the bottom, angling up."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1375,
     1476
-   ]
+   ],
+   "en": "Today's check: press with your thumb."
   },
   {
    "t": [
@@ -266,7 +280,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "If it's hard, replace it."
   },
   {
    "t": [
@@ -280,7 +295,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Try it for five minutes."
   },
   {
    "t": [
@@ -294,7 +310,8 @@
    "y": [
     1370,
     1480
-   ]
+   ],
+   "en": "…Zzz."
   }
  ],
  "labels": [
@@ -438,7 +455,7 @@
    48.33
   ]
  ],
- "ig": "握把布剛換新的，握起來還是硬硬的？\n\n因為你只換了床單，床墊沒換。\n\n握把有兩層：\n外面是握把布，打十小時左右就可以換\n裡面是底皮，一年拿出來看一次，扁了就換\n\n外面再新，裡面扁掉，一樣硬。\n\n今天檢查：把握把布拆下來，用大拇指壓底皮。壓下去硬硬的、一直掉屑，就該換了。\n\n你的底皮幾年沒換了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球裝備",
+ "ig": "握把布剛換新的，握起來還是硬硬的？\n\n因為你只換了床單，床墊沒換。\n\n握把有兩層：\n外面是握把布，打十小時左右就可以換\n裡面是底皮，一年拿出來看一次，扁了就換\n\n外面再新，裡面扁掉，一樣硬。\n\n今天檢查：把握把布拆下來，用大拇指壓底皮。壓下去硬硬的、一直掉屑，就該換了。\n\n你的底皮幾年沒換了？\n\nA new overgrip on a dead base grip is a fresh sheet on a flat mattress 🛏️ Change the overgrip about every 10 hours of play, and check the base grip once a year.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球裝備",
  "threads": "握把布是床單，底皮是床墊。\n\n只換床單，床墊扁了還是硬。\n\n外面打十小時左右換，裡面一年看一次。\n\n你知道握把裡面還有一層嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -453,5 +470,10 @@
    "外層握把布約 6～10 小時換一次，底皮一年換一到兩次（看打多少、有沒有包握把布）；底皮壞了，外面再包也救不回來",
    "sports.lazada.sg：Overgrip vs Replacement Grip（題目原寫十到二十小時、一兩年，依查到的改成十小時左右、一年看一次）"
   ]
- ]
+ ],
+ "zh": "1f65acd3d79bfad012381e6064ca6e1971c6710f",
+ "en": {
+  "title": "New overgrip, still hard? Here's why",
+  "ig": "A new overgrip on a dead base grip is a fresh sheet on a flat mattress 🛏️ Change the overgrip about every 10 hours of play, and check the base grip once a year."
+ }
 }

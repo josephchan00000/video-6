@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "90 minutes of tennis. How to split it?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Ninety minutes of only serves?"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "That's malnutrition."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Ten minutes: warm up."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Twenty minutes: easy rallying."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Twenty-five minutes: just one skill."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "That's the main dish."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Fifteen minutes: serves."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Twenty minutes: play for points."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "No points, and the practice won't stick."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "Fill all five boxes for a full meal."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Practice by this box today."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Too full to close."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "My main dish is serves. Yours?"
   }
  ],
  "labels": [
@@ -334,7 +348,7 @@
    43.0
   ]
  ],
- "ig": "打九十分鐘的球，時間怎麼分才划算？像便當一樣，每一格都要有菜🍱\n\n熱身 10 分鐘\n慢慢對打 20 分鐘\n只練一樣東西 25 分鐘（主菜）\n發球 15 分鐘\n打分數 20 分鐘\n\n最多人漏掉的是最後一格。\n練完不比賽，練的東西到了場上就用不出來。\n\n主菜每次換一樣：這次反拍，下次截擊。\n\n你今天的主菜是什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #練球",
+ "ig": "打九十分鐘的球，時間怎麼分才划算？像便當一樣，每一格都要有菜🍱\n\n熱身 10 分鐘\n慢慢對打 20 分鐘\n只練一樣東西 25 分鐘（主菜）\n發球 15 分鐘\n打分數 20 分鐘\n\n最多人漏掉的是最後一格。\n練完不比賽，練的東西到了場上就用不出來。\n\n主菜每次換一樣：這次反拍，下次截擊。\n\n你今天的主菜是什麼？\n\nSplit 90 minutes like a lunch box: 10 warm-up, 20 rallying, 25 on one skill, 15 serves, 20 for points 🍱 Most people skip the last one, and it's the one that makes practice stick.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #練球",
  "threads": "九十分鐘的球，像便當一樣分：\n\n熱身 10、對打 20、練一樣 25、發球 15、打分數 20。\n\n最後那格最多人漏掉。沒比賽，練的都用不出來。\n你今天的主菜是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -345,5 +359,10 @@
    "練完要留時間比賽",
    "一般教練建議：技術練習要接到有比分的情境"
   ]
- ]
+ ],
+ "zh": "054f2d645ff88aa56aece5bc3967a04292bdca0c",
+ "en": {
+  "title": "90 minutes of tennis. How to split it?",
+  "ig": "Split 90 minutes like a lunch box: 10 warm-up, 20 rallying, 25 on one skill, 15 serves, 20 for points 🍱 Most people skip the last one, and it's the one that makes practice stick."
+ }
 }

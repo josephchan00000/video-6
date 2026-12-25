@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Tug of war. Can you stop it at a tie?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "紅布條碰到白線，按！",
-   "y": null
+   "y": null,
+   "en": "Press when the red ribbon hits the line!"
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "按住，看幾分。",
-   "y": null
+   "y": null,
+   "en": "Hold it and see your score."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看到再按，已經晚了。",
-   "y": null
+   "y": null,
+   "en": "If you wait to see it, you're late."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "人會慢 0.2 秒。",
-   "y": null
+   "y": null,
+   "en": "People react 0.2 seconds late."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打球也要先猜，先動。",
-   "y": null
+   "y": null,
+   "en": "On court, guess early and move early."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 2,
    "text": "平手。",
-   "y": null
+   "y": null,
+   "en": "It's a tie."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "兩邊一起倒了。",
-   "y": null
+   "y": null,
+   "en": "Both sides fell over."
   }
  ],
  "labels": [
@@ -371,7 +379,7 @@
    52.96
   ]
  ],
- "ig": "兩個壯漢，對三個小幽靈。\n紅布條剛好碰到白線的那一格，按住螢幕！\n\nIG 按住會停，Threads 點一下會停。\n停在哪一格，上面就是你的分數。\n\n一共五關，會慢慢拉、會突然扯、\n會騙你，還有人會偷偷放手。\n\n為什麼老是晚一點點？\n因為人看到再按，本來就慢 0.2 秒。\n\n打球也是這樣：\n球過來才動，一定來不及。\n對手一出手就先猜、先動，寧可猜錯，不要站著看。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "兩個壯漢，對三個小幽靈。\n紅布條剛好碰到白線的那一格，按住螢幕！\n\nIG 按住會停，Threads 點一下會停。\n停在哪一格，上面就是你的分數。\n\n一共五關，會慢慢拉、會突然扯、\n會騙你，還有人會偷偷放手。\n\n為什麼老是晚一點點？\n因為人看到再按，本來就慢 0.2 秒。\n\n打球也是這樣：\n球過來才動，一定來不及。\n對手一出手就先猜、先動，寧可猜錯，不要站著看。\n\n你最高按到幾分？\n\nPress the moment the ribbon meets the line 🪢 Always a bit late? Everyone reacts about 0.2 seconds late. On court, guess and move before you're sure.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰！\n\n紅布條碰到白線那一格，按下去。\n畫面停在哪，上面就是你的分數。\n\n五關，還會騙你，最後有人偷偷放手。\n\n人看到再按，本來就慢 0.2 秒。\n打球也一樣，先猜、先動。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -390,5 +398,10 @@
    "有人放手、兩邊一起倒",
    "劇情"
   ]
- ]
+ ],
+ "zh": "1f65acd3d79bfad012381e6064ca6e1971c6710f",
+ "en": {
+  "title": "Tug of war. Can you stop it at a tie?",
+  "ig": "Press the moment the ribbon meets the line 🪢 Always a bit late? Everyone reacts about 0.2 seconds late. On court, guess and move before you're sure."
+ }
 }
