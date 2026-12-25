@@ -1,0 +1,244 @@
+{
+ "id": "606",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "影印機知道你在趕時間",
+ "file": "影片/606_影印機知道你在趕時間.mp4",
+ "cover": "首圖/606_影印機知道你在趕時間.jpg",
+ "music": "音軌/606_影印機知道你在趕時間_音樂.m4a",
+ "sfx": "音軌/606_影印機知道你在趕時間_音效.m4a",
+ "key": "趕時間",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 43.04,
+ "opening": [
+  0,
+  3.25
+ ],
+ "shots": [
+  [
+   0.0,
+   3.25
+  ],
+  [
+   3.25,
+   7.25
+  ],
+  [
+   7.25,
+   11.75
+  ],
+  [
+   11.75,
+   16.25
+  ],
+  [
+   16.25,
+   21.25
+  ],
+  [
+   21.25,
+   23.5
+  ],
+  [
+   23.5,
+   26.5
+  ],
+  [
+   26.5,
+   32.0
+  ],
+  [
+   32.0,
+   38.04
+  ],
+  [
+   38.04,
+   43.04
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.25
+   ],
+   "need": 3.0,
+   "words": 10,
+   "text": "影印機知道／你在趕時間",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "The copier knows you're in a hurry"
+  },
+  {
+   "t": [
+    3.58,
+    5.83
+   ],
+   "stays": 5.83,
+   "need": 2.25,
+   "words": 7,
+   "text": "平常，它都好好的。",
+   "y": null,
+   "en": "Most days, it's fine."
+  },
+  {
+   "t": [
+    7.75,
+    10.5
+   ],
+   "stays": 10.5,
+   "need": 2.75,
+   "words": 9,
+   "text": "「九點開會，印五張就好。」",
+   "y": null,
+   "en": "\"Meeting at nine. I just need five copies.\""
+  },
+  {
+   "t": [
+    13.67,
+    15.47
+   ],
+   "stays": 15.47,
+   "need": 1.8,
+   "words": 5,
+   "text": "「沒有卡紙啊？」",
+   "y": null,
+   "en": "\"There's no paper stuck in here?\""
+  },
+  {
+   "t": [
+    17.67,
+    19.67
+   ],
+   "stays": 19.67,
+   "need": 2.0,
+   "words": 6,
+   "text": "「到底哪裡有卡！」",
+   "y": null,
+   "en": "\"Where is it jammed?!\""
+  },
+  {
+   "t": [
+    23.75,
+    25.55
+   ],
+   "stays": 25.55,
+   "need": 1.8,
+   "words": 5,
+   "text": "「我印黑白的！」",
+   "y": null,
+   "en": "\"I'm printing black and white!\""
+  },
+  {
+   "t": [
+    26.92,
+    28.72
+   ],
+   "stays": 28.72,
+   "need": 1.8,
+   "words": 2,
+   "text": "「拜託……」",
+   "y": null,
+   "en": "\"Please...\""
+  },
+  {
+   "t": [
+    29.96,
+    31.76
+   ],
+   "stays": 31.76,
+   "need": 1.8,
+   "words": 4,
+   "text": "「很好用啊。」",
+   "y": null,
+   "en": "\"Works fine for me.\""
+  },
+  {
+   "t": [
+    32.33,
+    34.13
+   ],
+   "stays": 34.13,
+   "need": 1.8,
+   "words": 4,
+   "text": "「她走了嗎？」",
+   "y": null,
+   "en": "\"Is she gone?\""
+  },
+  {
+   "t": [
+    34.29,
+    36.09
+   ],
+   "stays": 36.09,
+   "need": 1.8,
+   "words": 2,
+   "text": "「走了。」",
+   "y": null,
+   "en": "\"Gone.\""
+  },
+  {
+   "t": [
+    40.79,
+    42.59
+   ],
+   "stays": 42.59,
+   "need": 1.8,
+   "words": 4,
+   "text": "「又來一個。」",
+   "y": null,
+   "en": "\"Here comes another one.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   5.83,
+   7.75
+  ],
+  [
+   10.5,
+   13.67
+  ],
+  [
+   15.47,
+   17.67
+  ],
+  [
+   19.67,
+   23.75
+  ],
+  [
+   25.55,
+   26.92
+  ],
+  [
+   28.72,
+   29.96
+  ],
+  [
+   36.09,
+   40.79
+  ]
+ ],
+ "ig": "影印機平常都好好的。🖨️\n\n你一用跑的過去，它就卡紙。\n打開來看，沒有紙。\n然後它說缺青色。\n（你印的是黑白的。）\n\n你跪下來求它。\n同事走過來，按一下：「很好用啊。」\n\n其實裡面有人。\n\n傳給今天早上也在印東西的同事。\n\nThe office copier is fine all day. Then you come running. 🖨️ Paper jam. You open it: no paper. Now it needs cyan. You're printing black and white. A coworker taps it once: \"Works fine for me.\" Turns out somebody lives in there. Send this to the coworker who was printing this morning.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #影印機 #上班族",
+ "threads": "影印機知道你在趕時間。\n\n你走路過去，它好好的。\n你用跑的，它卡紙。\n\n打開：沒有紙。\n再來：缺少青色碳粉。\n可是我印黑白的啊。\n\n同事按一下就好了。\n每一間公司都有這台，對吧？\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "The copier knows you're in a hurry",
+  "ig": "The office copier is fine all day. Then you come running. 🖨️ Paper jam. You open it: no paper. Now it needs cyan. You're printing black and white. A coworker taps it once: \"Works fine for me.\" Turns out somebody lives in there. Send this to the coworker who was printing this morning."
+ }
+}
