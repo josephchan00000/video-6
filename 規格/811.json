@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Can you watch this without yawning?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不准打哈欠，開始！",
-   "y": null
+   "y": null,
+   "en": "No yawning. Go!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哈欠多，可能睡不夠。",
-   "y": null
+   "y": null,
+   "en": "Yawning a lot? You may need sleep."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "y": [
     291,
     369
-   ]
+   ],
+   "en": "Sleep almost two hours more a day,"
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.0,
    "words": 6,
    "text": "發球真的變準。",
-   "y": null
+   "y": null,
+   "en": "and your serve really gets better."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我沒有睡。",
-   "y": null
+   "y": null,
+   "en": "I'm not asleep."
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我閉眼睛而已。",
-   "y": null
+   "y": null,
+   "en": "Just resting my eyes."
   }
  ],
  "labels": [
@@ -337,7 +344,7 @@
    43.54
   ]
  ],
- "ig": "看完這支影片，你能不打哈欠嗎？🥱\n\n規則很簡單：不准打。下面會幫你算撐了幾秒。\n看別人打哈欠，大概有一半的人會跟著打，連看到「哈欠」這兩個字都有人會。\n\n想打哈欠也沒關係，可能就是睡不夠。\n有研究請大學校隊的網球選手，一個星期每天多睡快兩小時，發球進的機會從 35.7% 變成 41.8%，什麼都沒多練。\n\n比賽前一晚，與其多練一小時，不如早一點去睡。\n\n你撐了幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "看完這支影片，你能不打哈欠嗎？🥱\n\n規則很簡單：不准打。下面會幫你算撐了幾秒。\n看別人打哈欠，大概有一半的人會跟著打，連看到「哈欠」這兩個字都有人會。\n\n想打哈欠也沒關係，可能就是睡不夠。\n有研究請大學校隊的網球選手，一個星期每天多睡快兩小時，發球進的機會從 35.7% 變成 41.8%，什麼都沒多練。\n\n比賽前一晚，與其多練一小時，不如早一點去睡。\n\n你撐了幾秒？\n\nOne rule: no yawning. How many seconds did you last? 🥱 In one study, college players who slept almost two hours more a night landed more serves.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🥱 看完這支影片，你能不打哈欠嗎？大概有一半的人撐不過。\n\n順便說：大學網球校隊一個星期每天多睡快兩小時，發球就變準了。比賽前一晚，早點睡。\n\n你撐了幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -356,5 +363,9 @@
    "畫面裡的落點",
    "示意，不是實驗的落點；每邊 50 球，進 18 和 21 球，照研究的百分比"
   ]
- ]
+ ],
+ "en": {
+  "title": "Can you watch this without yawning?",
+  "ig": "One rule: no yawning. How many seconds did you last? 🥱 In one study, college players who slept almost two hours more a night landed more serves."
+ }
 }

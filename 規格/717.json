@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How late dare you press?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "掉下去以前，按！",
-   "y": null
+   "y": null,
+   "en": "Press before it falls!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "牠自己下去了。",
-   "y": null
+   "y": null,
+   "en": "And off he goes himself."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "有些球，也要等一下。",
-   "y": null
+   "y": null,
+   "en": "In tennis, waiting pays off too."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍子先不動，看他先動。",
-   "y": null
+   "y": null,
+   "en": "Hold your swing. Let him move first."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他動了，再打另一邊。",
-   "y": null
+   "y": null,
+   "en": "He moves. Hit the other side."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 1,
    "text": "喵。",
-   "y": null
+   "y": null,
+   "en": "Meow."
   }
  ],
  "labels": [
@@ -565,7 +572,7 @@
    58.58
   ]
  ],
- "ig": "貓要把杯子推下去了，你敢多晚按？🐱\n\n看準就按住螢幕。越晚按，分數越高；掉下去才按，就是 0 分。\n水杯、手機、蛋糕、獎盃，最後一個……你自己看。\n\n秘訣：東西過一半，才會掉下去。看中間那一點，不要看邊邊。\n\n打球也有要「多等一下」的時候：拍子先拉好不動，看對面的人往哪邊跑，他先動了，再打另一邊。這就是假動作。\n\n今天就練：請朋友站在對面，你拉好拍，心裡數一秒再打，看他會不會先跑。\n\n你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "貓要把杯子推下去了，你敢多晚按？🐱\n\n看準就按住螢幕。越晚按，分數越高；掉下去才按，就是 0 分。\n水杯、手機、蛋糕、獎盃，最後一個……你自己看。\n\n秘訣：東西過一半，才會掉下去。看中間那一點，不要看邊邊。\n\n打球也有要「多等一下」的時候：拍子先拉好不動，看對面的人往哪邊跑，他先動了，再打另一邊。這就是假動作。\n\n今天就練：請朋友站在對面，你拉好拍，心裡數一秒再打，看他會不會先跑。\n\n你最高幾分？\n\nThe later you press, the higher the score. Too late is zero 🐱 Same in tennis: hold your swing, let them move first, then hit the other side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🐱 貓要把杯子推下去了，你敢多晚按？\n\n越晚按分數越高，掉下去才按就是 0 分。\n\n打球也一樣：拍子拉好先不動，看他先往哪邊跑，再打另一邊。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -584,5 +591,9 @@
    "貓是自己用方塊做的",
    "不是任何現成的角色"
   ]
- ]
+ ],
+ "en": {
+  "title": "How late dare you press?",
+  "ig": "The later you press, the higher the score. Too late is zero 🐱 Same in tennis: hold your swing, let them move first, then hit the other side."
+ }
 }
