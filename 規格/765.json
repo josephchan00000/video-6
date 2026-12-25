@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A circle here, a square in the mirror?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這面鏡子，會騙人。",
-   "y": null
+   "y": null,
+   "en": "This mirror lies."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先猜，再看。",
-   "y": null
+   "y": null,
+   "en": "Guess first, then look."
   },
   {
    "t": [
@@ -161,7 +164,8 @@
    "y": [
     609,
     705
-   ]
+   ],
+   "en": "You think your shoulders turned."
   },
   {
    "t": [
@@ -172,7 +176,8 @@
    "need": 2.0,
    "words": 6,
    "text": "錄影一看，沒有。",
-   "y": null
+   "y": null,
+   "en": "The video says they didn't."
   },
   {
    "t": [
@@ -183,7 +188,8 @@
    "need": 3.0,
    "words": 10,
    "text": "這禮拜，從正後面錄一次。",
-   "y": null
+   "y": null,
+   "en": "This week, film yourself from behind."
   },
   {
    "t": [
@@ -194,7 +200,8 @@
    "need": 2.75,
    "words": 9,
    "text": "鏡子裡的我，比較認真。",
-   "y": null
+   "y": null,
+   "en": "The me in the mirror tries harder."
   }
  ],
  "labels": [
@@ -394,7 +401,7 @@
    54.71
   ]
  ],
- "ig": "外面是圓的，鏡子裡是方的。同一個東西。🪞\n\n五關，先猜再看：\n1. 三角形\n2. 愛心\n3. 往右的箭頭（轉半圈，它指哪邊？）\n4. 星星\n5. 照鏡子的人，哪裡不對？\n\n這種東西是真的，做得出來。\n上面那一圈不是平的，有高有低，所以從前面看是圓的，從後面看是方的。鏡子看到的，就是它的背面。\n\n打球也一樣：你自己覺得有轉肩膀，錄影一看，根本沒有。\n有人做過實驗，連教練看影片，都不太容易看出身體多轉了還是少轉了。\n所以這禮拜錄一次，手機放在正後面，拍十球就好。\n\n你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "外面是圓的，鏡子裡是方的。同一個東西。🪞\n\n五關，先猜再看：\n1. 三角形\n2. 愛心\n3. 往右的箭頭（轉半圈，它指哪邊？）\n4. 星星\n5. 照鏡子的人，哪裡不對？\n\n這種東西是真的，做得出來。\n上面那一圈不是平的，有高有低，所以從前面看是圓的，從後面看是方的。鏡子看到的，就是它的背面。\n\n打球也一樣：你自己覺得有轉肩膀，錄影一看，根本沒有。\n有人做過實驗，連教練看影片，都不太容易看出身體多轉了還是少轉了。\n所以這禮拜錄一次，手機放在正後面，拍十球就好。\n\n你猜對幾題？\n\nSame object: round out here, square in the mirror. Five rounds, guess before you look. 🪞\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "外面是圓的，鏡子裡是方的。同一個東西。\n\n五關，先猜再看。第三關的箭頭，轉半圈還是指同一邊。\n（這是真的，不是特效。）\n\n你猜對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -417,5 +424,10 @@
    "最後一關",
    "鏡子裡的人動作完全一樣，晚 0.42 秒"
   ]
- ]
+ ],
+ "zh": "024e775cf6bc7b8ec55a0cdeb21a790f0dd1c6a7",
+ "en": {
+  "title": "A circle here, a square in the mirror?",
+  "ig": "Same object: round out here, square in the mirror. Five rounds, guess before you look. 🪞"
+ }
 }

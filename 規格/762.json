@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Back it up. How close dare you get?"
   },
   {
    "t": [
@@ -68,7 +69,8 @@
    "y": [
     1274,
     1361
-   ]
+   ],
+   "en": "Hold at 10 cm from the wall."
   },
   {
    "t": [
@@ -134,7 +136,8 @@
    "need": 2.5,
    "words": 8,
    "text": "離網太近，怕高吊球。",
-   "y": null
+   "y": null,
+   "en": "Too close to the net? Watch the lob."
   },
   {
    "t": [
@@ -145,7 +148,8 @@
    "need": 2.25,
    "words": 7,
    "text": "太遠，球掉在腳邊。",
-   "y": null
+   "y": null,
+   "en": "Too far? Balls land at your feet."
   },
   {
    "t": [
@@ -156,7 +160,8 @@
    "need": 2.25,
    "words": 7,
    "text": "發球區中間，剛好。",
-   "y": null
+   "y": null,
+   "en": "Mid service box is just right."
   },
   {
    "t": [
@@ -167,7 +172,8 @@
    "need": 1.8,
    "words": 1,
    "text": "停！",
-   "y": null
+   "y": null,
+   "en": "Stop!"
   },
   {
    "t": [
@@ -178,7 +184,8 @@
    "need": 2.25,
    "words": 7,
    "text": "……我剛剛就說停了。",
-   "y": null
+   "y": null,
+   "en": "...I already said stop."
   }
  ],
  "labels": [
@@ -363,7 +370,7 @@
    35.62
   ]
  ],
- "ig": "每個家裡都有一個人，負責喊：「來、來、來……」🚗\n\n這次換你喊停。\n\n玩法：\n1. 看準離牆剩 10 公分那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n腳踏車、轎車、菜車、公車，最後一關是一艘船。\n\n打球也有「剛好的距離」。網前截擊站太近，對手一個高吊就過去；站太遠，球都掉在腳邊，很難打。\n先站在發球區的中間，離網大約 3 公尺，前後都來得及。\n\n標記你家那個負責喊「來」的人，你們誰的分數高？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "每個家裡都有一個人，負責喊：「來、來、來……」🚗\n\n這次換你喊停。\n\n玩法：\n1. 看準離牆剩 10 公分那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n腳踏車、轎車、菜車、公車，最後一關是一艘船。\n\n打球也有「剛好的距離」。網前截擊站太近，對手一個高吊就過去；站太遠，球都掉在腳邊，很難打。\n先站在發球區的中間，離網大約 3 公尺，前後都來得及。\n\n標記你家那個負責喊「來」的人，你們誰的分數高？\n\nEvery family has someone who yells \"Keep coming... keep coming...\" Now it's your turn to call the stop. 🚗\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "每個家裡都有一個人，負責喊：「來、來、來……」🚗 這次換你喊停。\n\n離牆剩 10 公分那一格，點一下畫面讓它停，上面就寫你幾分。\n\n最後一關是一艘船。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -378,5 +385,10 @@
    "船在巷子裡倒車、大叔被壓在牆上",
    "劇情"
   ]
- ]
+ ],
+ "zh": "a9adcd5e20c34c17ec440b8a33ccbc941456862d",
+ "en": {
+  "title": "Back it up. How close dare you get?",
+  "ig": "Every family has someone who yells \"Keep coming... keep coming...\" Now it's your turn to call the stop. 🚗"
+ }
 }
