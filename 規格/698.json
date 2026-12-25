@@ -1,0 +1,276 @@
+{
+ "id": "698",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "鬼屋員工這個月沒嚇到人",
+ "file": "影片/698_鬼屋員工這個月沒嚇到人.mp4",
+ "cover": "首圖/698_鬼屋員工這個月沒嚇到人.jpg",
+ "music": "音軌/698_鬼屋員工這個月沒嚇到人_音樂.m4a",
+ "sfx": "音軌/698_鬼屋員工這個月沒嚇到人_音效.m4a",
+ "key": "沒嚇到人",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 46.5,
+ "opening": [
+  0,
+  3.25
+ ],
+ "shots": [
+  [
+   0.0,
+   3.25
+  ],
+  [
+   3.25,
+   9.25
+  ],
+  [
+   9.25,
+   16.25
+  ],
+  [
+   16.25,
+   22.75
+  ],
+  [
+   22.75,
+   28.5
+  ],
+  [
+   28.5,
+   31.75
+  ],
+  [
+   31.75,
+   34.25
+  ],
+  [
+   34.25,
+   36.75
+  ],
+  [
+   36.75,
+   46.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.25
+   ],
+   "need": 3.25,
+   "words": 11,
+   "text": "鬼屋員工這個月／沒嚇到人",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A haunted house ghost who scared no one"
+  },
+  {
+   "t": [
+    3.83,
+    6.08
+   ],
+   "stays": 6.08,
+   "need": 2.25,
+   "words": 7,
+   "text": "「小幽靈，這個月，零。」",
+   "y": null,
+   "en": "\"Little Ghost. This month: zero.\""
+  },
+  {
+   "t": [
+    6.67,
+    8.47
+   ],
+   "stays": 8.47,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……我有說『哇』。」",
+   "y": null,
+   "en": "\"...I did say 'Boo.'\""
+  },
+  {
+   "t": [
+    10.38,
+    12.18
+   ],
+   "stays": 12.18,
+   "need": 1.8,
+   "words": 1,
+   "text": "「哇！」",
+   "y": null,
+   "en": "\"Boo!\""
+  },
+  {
+   "t": [
+    12.42,
+    14.22
+   ],
+   "stays": 14.22,
+   "need": 1.8,
+   "words": 4,
+   "text": "「好可愛喔！」",
+   "y": null,
+   "en": "\"Aww, so cute!\""
+  },
+  {
+   "t": [
+    17.04,
+    18.84
+   ],
+   "stays": 18.84,
+   "need": 1.8,
+   "words": 4,
+   "text": "「我好恨啊……」",
+   "y": null,
+   "en": "\"I am full of hate...\""
+  },
+  {
+   "t": [
+    19.67,
+    21.47
+   ],
+   "stays": 21.47,
+   "need": 1.8,
+   "words": 5,
+   "text": "「辛苦了，喝水。」",
+   "y": null,
+   "en": "\"Long shift? Have some water.\""
+  },
+  {
+   "t": [
+    23.25,
+    25.75
+   ],
+   "stays": 25.75,
+   "need": 2.5,
+   "words": 8,
+   "text": "「媽媽，我可以養他嗎？」",
+   "y": null,
+   "en": "\"Mom, can we keep him?\""
+  },
+  {
+   "t": [
+    26.04,
+    28.04
+   ],
+   "stays": 28.04,
+   "need": 2.0,
+   "words": 6,
+   "text": "「要先問他主管。」",
+   "y": null,
+   "en": "\"We'd have to ask his boss.\""
+  },
+  {
+   "t": [
+    29.5,
+    31.3
+   ],
+   "stays": 31.3,
+   "need": 1.8,
+   "words": 1,
+   "text": "「哇。」",
+   "y": null,
+   "en": "\"Boo.\""
+  },
+  {
+   "t": [
+    34.79,
+    36.59
+   ],
+   "stays": 36.59,
+   "need": 1.8,
+   "words": 1,
+   "text": "「啊————！」",
+   "y": null,
+   "en": "\"AAAAH!\""
+  },
+  {
+   "t": [
+    37.29,
+    39.29
+   ],
+   "stays": 39.29,
+   "need": 2.0,
+   "words": 6,
+   "text": "「嚇到自己，算嗎？」",
+   "y": null,
+   "en": "\"Does it count if I scared myself?\""
+  },
+  {
+   "t": [
+    41.46,
+    43.26
+   ],
+   "stays": 43.26,
+   "need": 1.8,
+   "words": 1,
+   "text": "「……算。」",
+   "y": null,
+   "en": "\"...It counts.\""
+  },
+  {
+   "t": [
+    44.0,
+    46.0
+   ],
+   "stays": 46.0,
+   "need": 2.0,
+   "words": 6,
+   "text": "「明天，我照兩次。」",
+   "y": null,
+   "en": "\"Tomorrow, I'll look twice.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   8.47,
+   10.38
+  ],
+  [
+   14.22,
+   17.04
+  ],
+  [
+   18.84,
+   19.67
+  ],
+  [
+   21.47,
+   23.25
+  ],
+  [
+   28.04,
+   29.5
+  ],
+  [
+   31.3,
+   34.79
+  ],
+  [
+   39.29,
+   41.46
+  ]
+ ],
+ "ig": "鬼屋的月會。👻\n\n木乃伊 42。骷髏 38。吸血鬼 51。\n小幽靈：0。\n\n「……我有說『哇』。」\n\n他從棺材跳出來。\n「好可愛喔！」\n\n他倒掛在天花板。\n「辛苦了，喝水。」\n\n晚上，他對著鏡子練習。\n鏡子裡，沒有人。\n\n傳給這個月也很努力的同事。\n\nMonthly meeting at the haunted house. 👻 Mummy 42, skeleton 38, vampire 51, little ghost: 0. \"...I did say 'Boo.'\" He jumps out of a coffin: \"Aww, so cute!\" He hangs from the ceiling: \"Long shift? Have some water.\" That night he practices in the mirror. There is nobody in it. Send this to a coworker who tried hard this month.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #鬼屋 #上班族",
+ "threads": "鬼屋員工，這個月沒嚇到人。\n\n他從棺材跳出來，客人說好可愛。\n他倒掛在天花板，客人給他喝水。\n\n晚上他對著鏡子練習，鏡子裡沒有人。\n\n他自己嚇到了。\n\n「嚇到自己，算嗎？」\n「……算。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A haunted house ghost who scared no one",
+  "ig": "Monthly meeting at the haunted house. 👻 Mummy 42, skeleton 38, vampire 51, little ghost: 0. \"...I did say 'Boo.'\" He jumps out of a coffin: \"Aww, so cute!\" He hangs from the ceiling: \"Long shift? Have some water.\" That night he practices in the mirror. There is nobody in it. Send this to a coworker who tried hard this month."
+ }
+}
