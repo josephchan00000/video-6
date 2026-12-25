@@ -1,0 +1,264 @@
+{
+ "id": "928",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "蚊子只是想跟你說說話",
+ "file": "影片/928_蚊子只是想跟你說說話.mp4",
+ "cover": "首圖/928_蚊子只是想跟你說說話.jpg",
+ "music": "音軌/928_蚊子只是想跟你說說話_音樂.m4a",
+ "sfx": "音軌/928_蚊子只是想跟你說說話_音效.m4a",
+ "key": "說說話",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 46.5,
+ "opening": [
+  0,
+  3.0
+ ],
+ "shots": [
+  [
+   0.0,
+   3.0
+  ],
+  [
+   3.0,
+   10.0
+  ],
+  [
+   10.0,
+   14.5
+  ],
+  [
+   14.5,
+   18.25
+  ],
+  [
+   18.25,
+   21.5
+  ],
+  [
+   21.5,
+   26.5
+  ],
+  [
+   26.5,
+   30.25
+  ],
+  [
+   30.25,
+   34.0
+  ],
+  [
+   34.0,
+   36.5
+  ],
+  [
+   36.5,
+   46.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.0
+   ],
+   "need": 3.0,
+   "words": 10,
+   "text": "蚊子只是想／跟你說說話",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A mosquito just wants to talk"
+  },
+  {
+   "t": [
+    4.92,
+    6.72
+   ],
+   "stays": 6.72,
+   "need": 1.8,
+   "words": 4,
+   "text": "「你睡了嗎？」",
+   "y": null,
+   "en": "\"Are you asleep?\""
+  },
+  {
+   "t": [
+    7.08,
+    9.33
+   ],
+   "stays": 9.33,
+   "need": 2.25,
+   "words": 7,
+   "text": "「……我有話想跟你說。」",
+   "y": null,
+   "en": "\"...I have something to say.\""
+  },
+  {
+   "t": [
+    11.21,
+    13.71
+   ],
+   "stays": 13.71,
+   "need": 2.5,
+   "words": 8,
+   "text": "「他起來陪我聊天了！」",
+   "y": null,
+   "en": "\"He got up to chat with me!\""
+  },
+  {
+   "t": [
+    15.5,
+    17.5
+   ],
+   "stays": 17.5,
+   "need": 2.0,
+   "words": 6,
+   "text": "「他要跟我擊掌。」",
+   "y": null,
+   "en": "\"He wants a high five.\""
+  },
+  {
+   "t": [
+    19.17,
+    20.97
+   ],
+   "stays": 20.97,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……他好熱情。」",
+   "y": null,
+   "en": "\"...He's so passionate.\""
+  },
+  {
+   "t": [
+    23.29,
+    25.29
+   ],
+   "stays": 25.29,
+   "need": 2.0,
+   "words": 6,
+   "text": "「他幫我噴香水。」",
+   "y": null,
+   "en": "\"He's giving me perfume.\""
+  },
+  {
+   "t": [
+    27.83,
+    29.83
+   ],
+   "stays": 29.83,
+   "need": 2.0,
+   "words": 6,
+   "text": "「他約我打網球！」",
+   "y": null,
+   "en": "\"He asked me to play tennis!\""
+  },
+  {
+   "t": [
+    34.25,
+    36.25
+   ],
+   "stays": 36.25,
+   "need": 2.0,
+   "words": 6,
+   "text": "「明天，換我發球。」",
+   "y": null,
+   "en": "\"Tomorrow, it's my serve.\""
+  },
+  {
+   "t": [
+    38.5,
+    40.3
+   ],
+   "stays": 40.3,
+   "need": 1.8,
+   "words": 2,
+   "text": "「晚安。」",
+   "y": null,
+   "en": "\"Good night.\""
+  },
+  {
+   "t": [
+    44.08,
+    46.08
+   ],
+   "stays": 46.08,
+   "need": 2.0,
+   "words": 6,
+   "text": "「我有親他一下。」",
+   "y": null,
+   "en": "\"I did give him a little kiss.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    30.38,
+    33.99
+   ],
+   "text": "蚊子",
+   "y": [
+    214,
+    287
+   ]
+  }
+ ],
+ "free": [
+  [
+   3.0,
+   4.92
+  ],
+  [
+   9.33,
+   11.21
+  ],
+  [
+   13.71,
+   15.5
+  ],
+  [
+   17.5,
+   19.17
+  ],
+  [
+   20.97,
+   23.29
+  ],
+  [
+   25.29,
+   27.83
+  ],
+  [
+   29.83,
+   34.25
+  ],
+  [
+   36.25,
+   38.5
+  ],
+  [
+   40.3,
+   44.08
+  ]
+ ],
+ "ig": "半夜三點，蚊子飛到你耳朵旁邊：「你睡了嗎？」🦟\n\n你開燈。\n「他起來陪我聊天了！」\n\n你拿拖鞋。\n「他要跟我擊掌。」\n\n你噴殺蟲劑。\n「他幫我噴香水。」\n\n你拿電蚊拍。\n「他約我打網球！」\n\n傳給昨天晚上也陪蚊子聊到天亮的人。\n\n3 a.m. A mosquito at your ear: \"Are you asleep?\" 🦟 You turn on the light: \"He got up to chat!\" You grab a slipper: \"He wants a high five.\" You spray: \"He's giving me perfume.\" You take the electric racket: \"He asked me to play tennis!\" Send this to someone who was up all night with one.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #蚊子 #半夜睡不著",
+ "threads": "蚊子只是想跟你說說話。\n\n你拿拖鞋：「他要跟我擊掌。」\n你噴殺蟲劑：「他幫我噴香水。」\n你拿電蚊拍：「他約我打網球！」\n\n天亮的時候，他幫你蓋好被子。\n\n額頭上那一顆，是他親的。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A mosquito just wants to talk",
+  "ig": "3 a.m. A mosquito at your ear: \"Are you asleep?\" 🦟 You turn on the light: \"He got up to chat!\" You grab a slipper: \"He wants a high five.\" You spray: \"He's giving me perfume.\" You take the electric racket: \"He asked me to play tennis!\" Send this to someone who was up all night with one."
+ }
+}
