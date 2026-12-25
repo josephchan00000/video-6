@@ -1,0 +1,256 @@
+{
+ "id": "930",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "掃地機器人離家出走_他說想看海",
+ "file": "影片/930_掃地機器人離家出走_他說想看海.mp4",
+ "cover": "首圖/930_掃地機器人離家出走_他說想看海.jpg",
+ "music": "音軌/930_掃地機器人離家出走_他說想看海_音樂.m4a",
+ "sfx": "音軌/930_掃地機器人離家出走_他說想看海_音效.m4a",
+ "key": "想看海",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 43.5,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   10.5
+  ],
+  [
+   10.5,
+   14.5
+  ],
+  [
+   14.5,
+   20.5
+  ],
+  [
+   20.5,
+   26.0
+  ],
+  [
+   26.0,
+   31.5
+  ],
+  [
+   31.5,
+   38.0
+  ],
+  [
+   38.0,
+   43.5
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "掃地機器人離家出走／他說想看海",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A robot vacuum runs off to see the sea"
+  },
+  {
+   "t": [
+    4.33,
+    7.08
+   ],
+   "stays": 7.08,
+   "need": 2.75,
+   "words": 9,
+   "text": "每天，都撞同一張桌子。",
+   "y": null,
+   "en": "Every day, I bump into the same table."
+  },
+  {
+   "t": [
+    8.29,
+    10.09
+   ],
+   "stays": 10.09,
+   "need": 1.8,
+   "words": 4,
+   "text": "我想看海。",
+   "y": null,
+   "en": "I want to see the sea."
+  },
+  {
+   "t": [
+    11.0,
+    12.8
+   ],
+   "stays": 12.8,
+   "need": 1.8,
+   "words": 5,
+   "text": "那天，門沒關。",
+   "y": null,
+   "en": "One day, the door was open."
+  },
+  {
+   "t": [
+    15.0,
+    17.5
+   ],
+   "stays": 17.5,
+   "need": 2.5,
+   "words": 8,
+   "text": "葉子。硬幣。一顆網球。",
+   "y": null,
+   "en": "Leaves. A coin. A tennis ball."
+  },
+  {
+   "t": [
+    18.21,
+    20.01
+   ],
+   "stays": 20.01,
+   "need": 1.8,
+   "words": 4,
+   "text": "都先收著。",
+   "y": null,
+   "en": "I'll hang on to these."
+  },
+  {
+   "t": [
+    21.58,
+    23.58
+   ],
+   "stays": 23.58,
+   "need": 2.0,
+   "words": 6,
+   "text": "還載了一隻貓。",
+   "y": null,
+   "en": "And I gave a cat a ride."
+  },
+  {
+   "t": [
+    26.42,
+    28.22
+   ],
+   "stays": 28.22,
+   "need": 1.8,
+   "words": 4,
+   "text": "走了三天。",
+   "y": null,
+   "en": "Three days later."
+  },
+  {
+   "t": [
+    29.29,
+    31.09
+   ],
+   "stays": 31.09,
+   "need": 1.8,
+   "words": 1,
+   "text": "……海。",
+   "y": null,
+   "en": "...The sea."
+  },
+  {
+   "t": [
+    33.79,
+    36.29
+   ],
+   "stays": 36.29,
+   "need": 2.5,
+   "words": 8,
+   "text": "……這要掃到什麼時候。",
+   "y": null,
+   "en": "...How long is this going to take?"
+  },
+  {
+   "t": [
+    38.71,
+    41.46
+   ],
+   "stays": 41.46,
+   "need": 2.75,
+   "words": 9,
+   "text": "主人，我今天晚點回家。",
+   "y": null,
+   "en": "Boss, I'll be home late tonight."
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    41.88,
+    43.49
+   ],
+   "text": "清掃中 0.01%",
+   "y": [
+    262,
+    349
+   ]
+  }
+ ],
+ "free": [
+  [
+   7.08,
+   8.29
+  ],
+  [
+   10.09,
+   11.0
+  ],
+  [
+   12.8,
+   15.0
+  ],
+  [
+   20.01,
+   21.58
+  ],
+  [
+   23.58,
+   26.42
+  ],
+  [
+   28.22,
+   29.29
+  ],
+  [
+   31.09,
+   33.79
+  ],
+  [
+   36.29,
+   38.71
+  ],
+  [
+   41.46,
+   43.5
+  ]
+ ],
+ "ig": "掃地機器人離家出走了，他說想看海。🌊\n\n每天都撞同一張桌子。\n那天，門沒關。\n\n一路上他撿了葉子、硬幣、一顆網球，還載了一隻貓。\n\n走了三天，終於到了海邊。\n\n他看著整片沙灘，說：「……這要掃到什麼時候。」\n\n也很想請假去看海的人，傳給那個會陪你去的。\n\nA robot vacuum runs away from home because he wants to see the sea. 🌊 Three days, a tennis ball and one cat later, he gets there, looks at the beach and says: \"...How long is this going to take?\" Send this to the one who'd go to the sea with you.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #掃地機器人 #看海",
+ "threads": "掃地機器人離家出走，他說想看海。\n\n走了三天，路上還載了一隻貓。\n\n終於到了海邊。\n他看著整片沙灘，說：\n\n「……這要掃到什麼時候。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A robot vacuum runs off to see the sea",
+  "ig": "A robot vacuum runs away from home because he wants to see the sea. 🌊 Three days, a tennis ball and one cat later, he gets there, looks at the beach and says: \"...How long is this going to take?\" Send this to the one who'd go to the sea with you."
+ }
+}
