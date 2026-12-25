@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "If you can throw, you can almost serve"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     213,
     1501
-   ]
+   ],
+   "en": "A pitch on the left, a serve on the right."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Same arm."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Turn sideways. Arm up."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Bend it into an L."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "The elbow goes first."
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "The hand comes last."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "The other half:"
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     213,
     1504
-   ]
+   ],
+   "en": "A pitch goes forward."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     213,
     1504
-   ]
+   ],
+   "en": "A serve goes up."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Throw ten balls first."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Pick up a racket. Same motion."
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Strike!"
   },
   {
    "t": [
@@ -244,7 +257,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "…on which side?"
   }
  ],
  "labels": [],
@@ -286,7 +300,7 @@
    46.42
   ]
  ],
- "ig": "左邊在投球，右邊在發球，你看得出差別嗎？\n\n一樣的那一半：\n側身，手舉起來，手肘彎成一個 L。\n出手的時候手肘先出去，手最後才到。\n\n不一樣的那一半：\n投球往前跨，發球往上打。\n\n今天就能練：\n先丟十顆球，記住手臂的感覺，\n再拿起拍子，動作不要變，只是往上丟。\n\n肩膀會痛就停下來。\n\n傳給你那個以前打棒球的朋友，他其實會一半。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球教學",
+ "ig": "左邊在投球，右邊在發球，你看得出差別嗎？\n\n一樣的那一半：\n側身，手舉起來，手肘彎成一個 L。\n出手的時候手肘先出去，手最後才到。\n\n不一樣的那一半：\n投球往前跨，發球往上打。\n\n今天就能練：\n先丟十顆球，記住手臂的感覺，\n再拿起拍子，動作不要變，只是往上丟。\n\n肩膀會痛就停下來。\n\n傳給你那個以前打棒球的朋友，他其實會一半。\n\nA pitch and a serve share the same arm motion. Throw ten balls, then pick up your racket and do it again, but upward ⚾🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #發球教學",
  "threads": "會丟棒球的人，發球已經會一半。\n\n手肘彎成 L、手肘先出去、手最後到，都一樣。\n\n差在：投球往前，發球往上。\n\n先丟十顆，再拿拍子，不要變。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -301,5 +315,10 @@
    "投手重心往前踩住；發球的人往上伸展去打",
    "John Yandell, The Myth of the Pitch（tennisplayer.net）；Active.com, 5 Myths on Correct Serving Technique（hit up and out）"
   ]
- ]
+ ],
+ "zh": "a9adcd5e20c34c17ec440b8a33ccbc941456862d",
+ "en": {
+  "title": "If you can throw, you can almost serve",
+  "ig": "A pitch and a serve share the same arm motion. Throw ten balls, then pick up your racket and do it again, but upward ⚾🎾"
+ }
 }

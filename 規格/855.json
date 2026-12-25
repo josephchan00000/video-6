@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Heels to the wall. Can you pick it up?"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "腳跟、屁股，貼著牆。",
-   "y": null
+   "y": null,
+   "en": "Heels and hips against the wall."
   },
   {
    "t": [
@@ -84,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球放前面，三十公分。",
-   "y": null
+   "y": null,
+   "en": "Put a ball 30 cm in front of you."
   },
   {
    "t": [
@@ -95,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "膝蓋不能彎，撿撿看。",
-   "y": null
+   "y": null,
+   "en": "Keep your knees straight and pick it up."
   },
   {
    "t": [
@@ -109,7 +113,8 @@
    "y": [
     239,
     336
-   ]
+   ],
+   "en": "First try"
   },
   {
    "t": [
@@ -120,7 +125,8 @@
    "need": 1.8,
    "words": 5,
    "text": "離開牆，一步。",
-   "y": null
+   "y": null,
+   "en": "Now step away from the wall."
   },
   {
    "t": [
@@ -131,7 +137,8 @@
    "need": 2.5,
    "words": 8,
    "text": "手往前，屁股就往後。",
-   "y": null
+   "y": null,
+   "en": "Hands go forward, hips go back."
   },
   {
    "t": [
@@ -142,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "後面是牆，沒地方去。",
-   "y": null
+   "y": null,
+   "en": "At the wall, they have nowhere to go."
   },
   {
    "t": [
@@ -153,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球很低，彎腰撈不到。",
-   "y": null
+   "y": null,
+   "en": "On a low ball, bending over won't work."
   },
   {
    "t": [
@@ -164,7 +173,8 @@
    "need": 2.75,
    "words": 9,
    "text": "屁股往後坐，就打得到。",
-   "y": null
+   "y": null,
+   "en": "Sit your hips back and you'll reach it."
   },
   {
    "t": [
@@ -175,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "換冰箱試試看。",
-   "y": null
+   "y": null,
+   "en": "Let's try it with the fridge."
   },
   {
    "t": [
@@ -186,7 +197,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那顆，就送你了。",
-   "y": null
+   "y": null,
+   "en": "You can keep that ball."
   }
  ],
  "labels": [
@@ -342,7 +354,7 @@
    50.04
   ]
  ],
- "ig": "腳跟貼著牆，你撿得到前面那顆球嗎？現在就試。🎾\n\n1. 腳跟、屁股都貼著牆站好\n2. 球放在腳前面三十公分\n3. 膝蓋不能彎，彎下去撿\n\n前面一定要放枕頭，或找人扶你，因為你會往前倒。\n\n再離開牆一步，做一次一樣的，馬上就撿到了。\n\n為什麼？\n你手往前伸的時候，屁股會自己往後，這樣才站得穩。\n後面是牆，屁股沒地方去，你就倒了。\n\n打網球撿低球也一樣。不要彎腰去撈，屁股往後坐下去，球就在你面前。\n\n你撿得到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "腳跟貼著牆，你撿得到前面那顆球嗎？現在就試。🎾\n\n1. 腳跟、屁股都貼著牆站好\n2. 球放在腳前面三十公分\n3. 膝蓋不能彎，彎下去撿\n\n前面一定要放枕頭，或找人扶你，因為你會往前倒。\n\n再離開牆一步，做一次一樣的，馬上就撿到了。\n\n為什麼？\n你手往前伸的時候，屁股會自己往後，這樣才站得穩。\n後面是牆，屁股沒地方去，你就倒了。\n\n打網球撿低球也一樣。不要彎腰去撈，屁股往後坐下去，球就在你面前。\n\n你撿得到嗎？\n\nHeels against the wall, knees straight, ball in front. Can you pick it up? Put a pillow down first, because you will tip over 🎾\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "腳跟、屁股貼著牆，球放前面三十公分。\n\n膝蓋不能彎，撿撿看。（前面先放枕頭）\n\n離開牆一步再試一次，馬上就撿到了。\n\n差別只有你的屁股有沒有地方去。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -361,5 +373,10 @@
    "安全",
    "畫面和文案都寫了前面放枕頭、找人扶"
   ]
- ]
+ ],
+ "zh": "87bda9697e30cb90b0a5accb24d93a383dcef2fc",
+ "en": {
+  "title": "Heels to the wall. Can you pick it up?",
+  "ig": "Heels against the wall, knees straight, ball in front. Can you pick it up? Put a pillow down first, because you will tip over 🎾"
+ }
 }

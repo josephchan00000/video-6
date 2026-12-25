@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "100x closer. What is it?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "越早猜到，分數越高。",
-   "y": null
+   "y": null,
+   "en": "Guess early for more points."
   },
   {
    "t": [
@@ -99,7 +101,8 @@
    "need": 2.0,
    "words": 6,
    "text": "毛禿了，就換球。",
-   "y": null
+   "y": null,
+   "en": "Fuzz gone? New balls."
   },
   {
    "t": [
@@ -121,7 +124,8 @@
    "need": 2.0,
    "words": 6,
    "text": "起毛了，就換線。",
-   "y": null
+   "y": null,
+   "en": "Fraying? New strings."
   },
   {
    "t": [
@@ -143,7 +147,8 @@
    "need": 2.0,
    "words": 6,
    "text": "變滑了，就換布。",
-   "y": null
+   "y": null,
+   "en": "Slippery? New grip."
   },
   {
    "t": [
@@ -165,7 +170,8 @@
    "need": 2.0,
    "words": 6,
    "text": "磨平了，就換鞋。",
-   "y": null
+   "y": null,
+   "en": "Worn flat? New shoes."
   },
   {
    "t": [
@@ -187,7 +193,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這個簡單吧？",
-   "y": null
+   "y": null,
+   "en": "This one's easy, right?"
   },
   {
    "t": [
@@ -198,7 +205,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……不是。",
-   "y": null
+   "y": null,
+   "en": "…nope."
   },
   {
    "t": [
@@ -209,7 +217,8 @@
    "need": 2.25,
    "words": 7,
    "text": "上場前，看這四樣。",
-   "y": null
+   "y": null,
+   "en": "Check these four before you play."
   },
   {
    "t": [
@@ -223,7 +232,8 @@
    "y": [
     858,
     945
-   ]
+   ],
+   "en": "Ball, strings, grip, soles."
   },
   {
    "t": [
@@ -234,7 +244,8 @@
    "need": 1.8,
    "words": 4,
    "text": "不是月球。",
-   "y": null
+   "y": null,
+   "en": "Not the moon."
   },
   {
    "t": [
@@ -245,7 +256,8 @@
    "need": 1.8,
    "words": 2,
    "text": "謝謝。",
-   "y": null
+   "y": null,
+   "en": "Thank you."
   }
  ],
  "labels": [
@@ -427,7 +439,7 @@
    51.0
   ]
  ],
- "ig": "放大一百倍，你看得出來是什麼嗎？\n\n鏡頭慢慢拉遠，分數一直往下掉。\n越早猜到，分數越高。\n\n前四樣，都在你的球袋裡。\n順便看一下，它們該不該換了：\n\n球　毛禿了，就換球\n線　交叉的地方起毛、磨出溝，就換線\n握把布　變滑了，就換一條\n鞋底　紋路磨平了，就換鞋\n\n最後一題，大家都說是月球。\n\n你第幾題猜錯？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "放大一百倍，你看得出來是什麼嗎？\n\n鏡頭慢慢拉遠，分數一直往下掉。\n越早猜到，分數越高。\n\n前四樣，都在你的球袋裡。\n順便看一下，它們該不該換了：\n\n球　毛禿了，就換球\n線　交叉的地方起毛、磨出溝，就換線\n握把布　變滑了，就換一條\n鞋底　紋路磨平了，就換鞋\n\n最後一題，大家都說是月球。\n\n你第幾題猜錯？\n\nCan you tell what it is at 100 times the size? The first four are in your tennis bag. Everyone gets the last one wrong 🌕\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "放大一百倍，這是什麼？\n\n越早猜到，分數越高。\n前四樣都在你的球袋裡，最後一樣最好不要。\n\n球毛禿了、線起毛了、握把滑了、鞋底平了，就該換了。\n\n你第幾題猜錯？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -454,5 +466,10 @@
    "不是月球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "87bda9697e30cb90b0a5accb24d93a383dcef2fc",
+ "en": {
+  "title": "100x closer. What is it?",
+  "ig": "Can you tell what it is at 100 times the size? The first four are in your tennis bag. Everyone gets the last one wrong 🌕"
+ }
 }
