@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's inside a tennis ball?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先猜，再切。",
-   "y": null
+   "y": null,
+   "en": "Guess first. Then we cut."
   },
   {
    "t": [
@@ -103,7 +105,8 @@
    "need": 2.5,
    "words": 8,
    "text": "裡面是空的，只有氣。",
-   "y": null
+   "y": null,
+   "en": "Hollow. Nothing but air."
   },
   {
    "t": [
@@ -125,7 +128,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一層一層的橡膠。",
-   "y": null
+   "y": null,
+   "en": "Rubber, layer after layer."
   },
   {
    "t": [
@@ -147,7 +151,8 @@
    "need": 2.5,
    "words": 8,
    "text": "三百多公尺的毛線。",
-   "y": null
+   "y": null,
+   "en": "Over 300 meters of yarn."
   },
   {
    "t": [
@@ -169,7 +174,8 @@
    "need": 2.25,
    "words": 7,
    "text": "空的，外面八個面。",
-   "y": null
+   "y": null,
+   "en": "Hollow, with eight sides."
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這顆，是蛋糕。",
-   "y": null
+   "y": null,
+   "en": "This one is cake."
   },
   {
    "t": [
@@ -202,7 +209,8 @@
    "need": 2.0,
    "words": 6,
    "text": "握把有八個面，",
-   "y": null
+   "y": null,
+   "en": "The grip has eight sides,"
   },
   {
    "t": [
@@ -213,7 +221,8 @@
    "need": 2.75,
    "words": 9,
    "text": "手指摸得出，拍面朝哪。",
-   "y": null
+   "y": null,
+   "en": "so you can feel which way the racket faces."
   },
   {
    "t": [
@@ -224,7 +233,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……不要看我。",
-   "y": null
+   "y": null,
+   "en": "…Don't look at me."
   }
  ],
  "labels": [
@@ -381,7 +391,7 @@
    54.21
   ]
  ],
- "ig": "網球切開來，裡面是什麼？🔪\n\n五關，先猜再切：\n1️⃣ 網球\n2️⃣ 高爾夫球\n3️⃣ 棒球\n4️⃣ 球拍的把手\n5️⃣ 還是網球……嗎？\n\n棒球裡面的毛線拉開來，有三百多公尺，比三座足球場還長。\n\n球拍的把手外面有八個面。\n今天去球場，閉著眼睛摸摸看：手指摸得出哪一面朝上，就知道拍面朝哪裡。\n\n（在家不要真的切球，刀子會滑掉。看我們切就好。）\n\n你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #切開來",
+ "ig": "網球切開來，裡面是什麼？🔪\n\n五關，先猜再切：\n1️⃣ 網球\n2️⃣ 高爾夫球\n3️⃣ 棒球\n4️⃣ 球拍的把手\n5️⃣ 還是網球……嗎？\n\n棒球裡面的毛線拉開來，有三百多公尺，比三座足球場還長。\n\n球拍的把手外面有八個面。\n今天去球場，閉著眼睛摸摸看：手指摸得出哪一面朝上，就知道拍面朝哪裡。\n\n（在家不要真的切球，刀子會滑掉。看我們切就好。）\n\n你猜對幾題？\n\nWhat's really inside a tennis ball? Five rounds: you guess first, then we cut 🔪 (Leave the cutting to us. Balls roll, knives slip.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #切開來",
  "threads": "網球切開來，裡面是什麼？\n\n五關：網球、高爾夫球、棒球、球拍的把手，\n最後一關……還是網球。（嗎？）\n\n我棒球那題猜錯了，裡面居然是那個。\n\n你對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -408,5 +418,10 @@
    "最後一顆是蛋糕",
    "劇情"
   ]
- ]
+ ],
+ "zh": "539c073c5d1c2a61ef3aec6093ca845e252bc7b0",
+ "en": {
+  "title": "What's inside a tennis ball?",
+  "ig": "What's really inside a tennis ball? Five rounds: you guess first, then we cut 🔪 (Leave the cutting to us. Balls roll, knives slip.)"
+ }
 }

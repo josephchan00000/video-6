@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A 200 km/h serve. How much reaches you?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "It's payday."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     355,
     1508
-   ]
+   ],
+   "en": "The serve: 200 km/h!"
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "First, air takes 63."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "The court takes 29."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Air again: 16 more."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1411,
     1497
-   ]
+   ],
+   "en": "Less than half makes it to you."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "You can return that."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Big swing?"
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Too late."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Keep your swing short,"
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "and just block it back."
   },
   {
    "t": [
@@ -238,7 +250,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Paychecks too: tax, rent, food."
   },
   {
    "t": [
@@ -252,7 +265,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "What's left: 92."
   }
  ],
  "labels": [
@@ -412,7 +426,7 @@
    50.54
   ]
  ],
- "ig": "今天發薪日：發球兩百公里，入帳。\n\n然後開始扣。\n空氣先扣六十三，地板再扣二十九，最後一段空氣又扣十六。\n\n到你拍子上，剩九十二，不到一半。\n\n（有人用高速攝影機量過職業選手的發球，每一段慢多少是照他的比例算的。）\n\n所以很快的發球，你接得到。前提是拍子不要拉那麼大：\n肩膀轉過去就好，拍子拉短，把球擋回去，借他的力。\n\n薪水，也是這樣。\n\n你月底的餘額，剩幾公里？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
+ "ig": "今天發薪日：發球兩百公里，入帳。\n\n然後開始扣。\n空氣先扣六十三，地板再扣二十九，最後一段空氣又扣十六。\n\n到你拍子上，剩九十二，不到一半。\n\n（有人用高速攝影機量過職業選手的發球，每一段慢多少是照他的比例算的。）\n\n所以很快的發球，你接得到。前提是拍子不要拉那麼大：\n肩膀轉過去就好，拍子拉短，把球擋回去，借他的力。\n\n薪水，也是這樣。\n\n你月底的餘額，剩幾公里？\n\nA 200 km/h serve gets taxed all the way: air, court, air again. Only 92 is left by the time it reaches you, so keep your swing short and just block it back 💸\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #接發球",
  "threads": "發球兩百公里。\n\n空氣扣掉六十三，地板扣掉二十九，空氣再扣十六。\n\n到你面前剩九十二。\n\n跟我的薪水一模一樣。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -423,5 +437,10 @@
    "接快的一發：拉拍縮短、用擋的，借對方的力",
    "LTA, Simple steps to improve your return of serve；Tennis.com, Strong Reply（Shorten up your swing）"
   ]
- ]
+ ],
+ "zh": "4f58ac93d3515ac46fa956638664b097150a585b",
+ "en": {
+  "title": "A 200 km/h serve. How much reaches you?",
+  "ig": "A 200 km/h serve gets taxed all the way: air, court, air again. Only 92 is left by the time it reaches you, so keep your swing short and just block it back 💸"
+ }
 }
