@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Who serves first? Spin the racket"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "Who serves first?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "Don't spin the bottle."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "Spin the racket."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "First, call it: up or down."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "Logo right side up: \"up.\""
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "Upside down: \"down.\""
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "The winner picks one."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "You can also make him choose."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     357,
     1465
-   ]
+   ],
+   "en": "You pick serve, he picks the side."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1358,
     1477
-   ]
+   ],
+   "en": "You can't have both."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1375,
     1460
-   ]
+   ],
+   "en": "Before you play today, spin once."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "Know what you want first."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "Whoever it points to."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1364,
     1471
-   ]
+   ],
+   "en": "…It picked the net post."
   }
  ],
  "labels": [],
@@ -308,7 +323,7 @@
    44.58
   ]
  ],
- "ig": "誰先發球？不是猜拳，是把拍子轉起來🔥\n\n1️⃣ 拍頭朝下，轉\n2️⃣ 對手先猜：正面還是反面\n3️⃣ 拍子倒了，看拍底的標誌：朝上是正面，朝下是反面\n\n猜對的人，選一個：\n🎾 先發球\n🎾 先接球\n🎾 選哪一邊\n🎾 叫對手先選\n\n選了發球或接球，另一個人就選邊；選了邊，另一個人就選發球或接球。不能兩個都要。\n\n今天開打前，轉一次。\n\n你贏了會選哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "誰先發球？不是猜拳，是把拍子轉起來🔥\n\n1️⃣ 拍頭朝下，轉\n2️⃣ 對手先猜：正面還是反面\n3️⃣ 拍子倒了，看拍底的標誌：朝上是正面，朝下是反面\n\n猜對的人，選一個：\n🎾 先發球\n🎾 先接球\n🎾 選哪一邊\n🎾 叫對手先選\n\n選了發球或接球，另一個人就選邊；選了邊，另一個人就選發球或接球。不能兩個都要。\n\n今天開打前，轉一次。\n\n你贏了會選哪一個？\n\nNo coin? Spin a racket and call \"up\" or \"down\" on the logo 🔥 The winner picks one: serve, receive, a side, or make the other player choose. Not two.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "誰先發球？把拍子轉起來。\n\n拍底標誌朝上是正面，朝下是反面。\n猜對的人選一個：發球、接球、選邊，或叫對手先選。\n\n不能兩個都要。\n\n你贏了會選哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -323,5 +338,10 @@
    "轉到柱子",
    "劇情"
   ]
- ]
+ ],
+ "zh": "d06f725aa448f74b871956193182c67856266ffc",
+ "en": {
+  "title": "Who serves first? Spin the racket",
+  "ig": "No coin? Spin a racket and call \"up\" or \"down\" on the logo 🔥 The winner picks one: serve, receive, a side, or make the other player choose. Not two."
+ }
 }
