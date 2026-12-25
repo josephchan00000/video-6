@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The last ball: which box did it land in?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後一球，停在哪一格？",
-   "y": null
+   "y": null,
+   "en": "Which box did the last ball land in?"
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛別追每一拍。",
-   "y": null
+   "y": null,
+   "en": "Don't chase every hit with your eyes."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先跳到落點，等球來。",
-   "y": null
+   "y": null,
+   "en": "Jump ahead to the bounce and wait there."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 1.8,
    "words": 2,
    "text": "球呢？",
-   "y": null
+   "y": null,
+   "en": "Where's the ball?"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "在你的飲料裡。",
-   "y": null
+   "y": null,
+   "en": "In your drink."
   }
  ],
  "labels": [
@@ -161,7 +167,7 @@
    52.96
   ]
  ],
- "ig": "最後一球，停在 A、B、C 還是 D？🎱\n\n撞球桌上的迷你球場，兩個小人打得飛快。\n球一落地，燈就關掉。先選好，再看答案。\n\n第一關 4 拍，最後一關 12 拍，最後一球差一點點就壓線。\n\n會看錯，是因為眼睛一直追在球後面。\n有人量過板球打者的眼睛：球一出手，他們的眼睛就先跳到落點，在那裡等球。\n\n打球也可以試試看：對手一碰到球，先看它會落在哪裡。\n\n你是第幾關看錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "最後一球，停在 A、B、C 還是 D？🎱\n\n撞球桌上的迷你球場，兩個小人打得飛快。\n球一落地，燈就關掉。先選好，再看答案。\n\n第一關 4 拍，最後一關 12 拍，最後一球差一點點就壓線。\n\n會看錯，是因為眼睛一直追在球後面。\n有人量過板球打者的眼睛：球一出手，他們的眼睛就先跳到落點，在那裡等球。\n\n打球也可以試試看：對手一碰到球，先看它會落在哪裡。\n\n你是第幾關看錯的？\n\nA, B, C or D? 🎱 A tiny court on a pool table, two little players going very fast. When the ball lands, the lights go out. Pick first, then look. Don't chase the ball with your eyes: jump ahead to where it will land and wait there. Which round got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "最後一球，停在 A、B、C 還是 D？🎱\n\n球一落地，燈就關掉。五關，4 拍到 12 拍，越來越快。\n\n眼睛別追在球後面，先跳到落點，等它來。\n\n你是第幾關看錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -176,5 +182,10 @@
    "球在飲料裡",
    "劇情"
   ]
- ]
+ ],
+ "zh": "1169c893d458ae0c123f8f0c680b01116422df48",
+ "en": {
+  "title": "The last ball: which box did it land in?",
+  "ig": "A, B, C or D? 🎱 A tiny court on a pool table, two little players going very fast. When the ball lands, the lights go out. Pick first, then look. Don't chase the ball with your eyes: jump ahead to where it will land and wait there. Which round got you?"
+ }
 }
