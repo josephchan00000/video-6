@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold the screen. Who's your next rival?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看準，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Time it, and hold the screen."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.5,
    "words": 8,
    "text": "左右各一顆，就贏了。",
-   "y": null
+   "y": null,
+   "en": "One ball each side, and you win."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球從頭上過去了。",
-   "y": null
+   "y": null,
+   "en": "It went right over his head."
   },
   {
    "t": [
@@ -97,7 +101,8 @@
    "y": [
     1128,
     1251
-   ]
+   ],
+   "en": "The hardest one to beat is you."
   },
   {
    "t": [
@@ -108,7 +113,8 @@
    "need": 2.5,
    "words": 8,
    "text": "每個人都有怕的球。",
-   "y": null
+   "y": null,
+   "en": "Everyone has a ball they fear."
   },
   {
    "t": [
@@ -119,7 +125,8 @@
    "need": 2.5,
    "words": 8,
    "text": "暖身的時候，先偷看。",
-   "y": null
+   "y": null,
+   "en": "Take a peek during the warm-up."
   },
   {
    "t": [
@@ -133,7 +140,8 @@
    "y": [
     1268,
     1331
-   ]
+   ],
+   "en": "Whatever he fears, hit that."
   },
   {
    "t": [
@@ -144,7 +152,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他說，他也抽到你。",
-   "y": null
+   "y": null,
+   "en": "He says he drew you, too."
   }
  ],
  "labels": [
@@ -1179,7 +1188,7 @@
    41.42
   ]
  ],
- "ig": "按住螢幕，你的下一個對手是誰？⚡\n\n三輪，一輪比一輪強。停在誰就是誰，連他怕什麼、怎麼破解都有。\n最後一輪藏了一個最難打的，看你抽不抽得到。\n\n教一件事：先看對手怕什麼，再決定怎麼打。\n怎麼看？暖身那幾分鐘，正拍餵他幾顆、反拍餵他幾顆，再往中間打一顆，看他想用哪一邊接。他躲的那一邊，就是你今天要打的。\n\n你抽到誰？第三輪有抽到六顆星的嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "按住螢幕，你的下一個對手是誰？⚡\n\n三輪，一輪比一輪強。停在誰就是誰，連他怕什麼、怎麼破解都有。\n最後一輪藏了一個最難打的，看你抽不抽得到。\n\n教一件事：先看對手怕什麼，再決定怎麼打。\n怎麼看？暖身那幾分鐘，正拍餵他幾顆、反拍餵他幾顆，再往中間打一顆，看他想用哪一邊接。他躲的那一邊，就是你今天要打的。\n\n你抽到誰？第三輪有抽到六顆星的嗎？\n\nHold the screen to draw your next opponent: what he likes, what he fears, how to beat him ⚡ In a real warm-up, see which side he avoids. That's where you hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰⚡ 按住螢幕，你的下一個對手是誰？\n\n三輪，停在誰就是誰，破解法一起送你。最後一輪藏了一個六顆星的。\n\n真的比賽也一樣：暖身的時候往中間打一顆，看他躲哪一邊，那邊就是他怕的。\n\n你抽到誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -1198,5 +1207,10 @@
    "抽到誰",
    "順序由程式排好，每一格都是一張完整的卡；第三輪「你自己」只出現兩次"
   ]
- ]
+ ],
+ "zh": "7a5bc06095a3a56616b4f5ec5ea826bdbad84d19",
+ "en": {
+  "title": "Hold the screen. Who's your next rival?",
+  "ig": "Hold the screen to draw your next opponent: what he likes, what he fears, how to beat him ⚡ In a real warm-up, see which side he avoids. That's where you hit."
+ }
 }

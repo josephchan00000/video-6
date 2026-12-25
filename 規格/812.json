@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Clap along. Can you hold the last two?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "跟著拍，最後兩下忍住。",
-   "y": null
+   "y": null,
+   "en": "Clap along, but hold the last two."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球前，固定拍三下。",
-   "y": null
+   "y": null,
+   "en": "Before a serve, bounce it three times."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.25,
    "words": 11,
    "text": "吸口氣，身體就知道要發了。",
-   "y": null
+   "y": null,
+   "en": "Take a breath. Your body knows it's time."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 1.8,
    "words": 3,
    "text": "對不起。",
-   "y": null
+   "y": null,
+   "en": "Sorry."
   }
  ],
  "labels": [
@@ -411,7 +416,7 @@
    53.0
   ]
  ],
- "ig": "跟著拍手，最後兩下忍得住嗎？\n\n五種節奏，每一次都停在最後兩下。前面跟著拍，最後兩下手要停住，手機放桌上或是拍大腿也可以。\n\n手會想自己動，是因為聽到節奏的時候，身體已經先把下一拍準備好了。\n\n這件事可以拿來發球用：發球前每次都一樣，拍三下球，吸一口氣，再發。做久了，做完這幾個動作，身體就知道要發球了。\n\n最後那隻熊沒有忍住。\n\n你第幾關手動了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "跟著拍手，最後兩下忍得住嗎？\n\n五種節奏，每一次都停在最後兩下。前面跟著拍，最後兩下手要停住，手機放桌上或是拍大腿也可以。\n\n手會想自己動，是因為聽到節奏的時候，身體已經先把下一拍準備好了。\n\n這件事可以拿來發球用：發球前每次都一樣，拍三下球，吸一口氣，再發。做久了，做完這幾個動作，身體就知道要發球了。\n\n最後那隻熊沒有忍住。\n\n你第幾關手動了？\n\nClap along and stop before the last two 👏 Your body gets the next beat ready by itself. That's why the same routine before every serve works.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "跟著拍手，最後兩下忍得住嗎？\n\n五種節奏，每次都少最後兩下，手會自己想動。\n\n發球前也固定拍三下、吸一口氣，身體就知道要發了。\n\n你第幾關手動了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -430,5 +435,10 @@
    "熊沒有忍住",
    "劇情"
   ]
- ]
+ ],
+ "zh": "8873a0ef62dab453cb5bdba04b93463bcb829f93",
+ "en": {
+  "title": "Clap along. Can you hold the last two?",
+  "ig": "Clap along and stop before the last two 👏 Your body gets the next beat ready by itself. That's why the same routine before every serve works."
+ }
 }
