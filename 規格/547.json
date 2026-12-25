@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A kid's first time on court. Start where?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Explain the grip, and he's off digging dirt."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "One: roll the ball through the gate."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Two: carry the ball on the racket for a lap."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Three: knock down three cans."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Five minutes each, then switch."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Today: three games, fifteen minutes."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Stop while he wants more. He'll be back."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "\"Big brother is tired.\""
   }
  ],
  "labels": [
@@ -323,7 +332,7 @@
    41.25
   ]
  ],
- "ig": "第一次帶小孩打球，先不要講握拍，講到一半他就去挖土了。\n\n玩三個遊戲就夠：\n一、滾球：把球滾過小門。\n二、端球：球放在拍子上，走一圈不要掉。\n三、打罐子：三個罐子疊起來，打倒。\n\n一個玩五分鐘就換，小朋友專心的時間本來就短。\n球用大一點、軟一點的，罐子離近一點，讓他打得到。\n\n他還想玩的時候就停，下次他自己會拉你去。\n\n今天就玩：三個遊戲，十五分鐘。\n\n你家小孩最喜歡哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #親子網球 #小孩網球",
+ "ig": "第一次帶小孩打球，先不要講握拍，講到一半他就去挖土了。\n\n玩三個遊戲就夠：\n一、滾球：把球滾過小門。\n二、端球：球放在拍子上，走一圈不要掉。\n三、打罐子：三個罐子疊起來，打倒。\n\n一個玩五分鐘就換，小朋友專心的時間本來就短。\n球用大一點、軟一點的，罐子離近一點，讓他打得到。\n\n他還想玩的時候就停，下次他自己會拉你去。\n\n今天就玩：三個遊戲，十五分鐘。\n\n你家小孩最喜歡哪一個？\n\nDon't start with the grip. Start with three games: roll it, carry it, knock down the cans 🦖 Five minutes each, with bigger, softer balls. Stop while they still want more.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #親子網球 #小孩網球",
  "threads": "第一次帶小孩打球，先別講握拍。\n\n滾球過小門\n拍子端著球走一圈\n打倒三個罐子\n\n一個五分鐘就換，還想玩就停，下次他會自己來。\n\n你家小孩最喜歡哪一個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -346,5 +355,10 @@
    "一個五分鐘、還想玩就停",
    "建議做法，不是研究結果"
   ]
- ]
+ ],
+ "zh": "ac525602e4d7e2edc242a16082cac2e83d41d505",
+ "en": {
+  "title": "A kid's first time on court. Start where?",
+  "ig": "Don't start with the grip. Start with three games: roll it, carry it, knock down the cans 🦖 Five minutes each, with bigger, softer balls. Stop while they still want more."
+ }
 }

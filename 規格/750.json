@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's the total? Look closely first"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 1.8,
    "words": 5,
    "text": "圖要看仔細。",
-   "y": null
+   "y": null,
+   "en": "Look closely at the pictures."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 3.0,
    "words": 10,
    "text": "一個細節，答案就不一樣。",
-   "y": null
+   "y": null,
+   "en": "One detail changes the answer."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "y": [
     741,
     858
-   ]
+   ],
+   "en": "Look closer in the last half second."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.25,
    "words": 7,
    "text": "老師，我用手指算。",
-   "y": null
+   "y": null,
+   "en": "Teacher, I counted on my fingers."
   }
  ],
  "labels": [
@@ -231,7 +236,7 @@
    54.17
   ]
  ],
- "ig": "一共是多少？黑板上有球拍、網球、鞋子，五題，一題比一題難。\n\n兩支球拍是 10，一支球拍加兩顆球是 9，一雙鞋加一顆球是 8。到這裡都很簡單。\n\n最後一題先看仔細再算：鞋子有幾隻？球拍上面有沒有別的東西？加跟乘，哪一個先算？\n\n打球也一樣。擊球前那半秒，再多看球一眼，結果就不一樣。\n\n把你的算式寫出來，你第一次算是多少？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一共是多少？黑板上有球拍、網球、鞋子，五題，一題比一題難。\n\n兩支球拍是 10，一支球拍加兩顆球是 9，一雙鞋加一顆球是 8。到這裡都很簡單。\n\n最後一題先看仔細再算：鞋子有幾隻？球拍上面有沒有別的東西？加跟乘，哪一個先算？\n\n打球也一樣。擊球前那半秒，再多看球一眼，結果就不一樣。\n\n把你的算式寫出來，你第一次算是多少？\n\nHow many shoes? Is there something on that racket? And which comes first, plus or times? 🧮 Tennis works the same way: look at the ball a little longer, right up to the hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一共是多少？五題，最後一題要看仔細。\n\n鞋子有幾隻、球拍上有沒有球、先加還是先乘。\n\n你第一次算是多少？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -250,5 +255,10 @@
    "用手指算",
    "劇情"
   ]
- ]
+ ],
+ "zh": "ac525602e4d7e2edc242a16082cac2e83d41d505",
+ "en": {
+  "title": "What's the total? Look closely first",
+  "ig": "How many shoes? Is there something on that racket? And which comes first, plus or times? 🧮 Tennis works the same way: look at the ball a little longer, right up to the hit."
+ }
 }
