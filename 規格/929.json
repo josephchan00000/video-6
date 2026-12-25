@@ -1,0 +1,240 @@
+{
+ "id": "929",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "小綠人今天不想走_整個路口都在等",
+ "file": "影片/929_小綠人今天不想走_整個路口都在等.mp4",
+ "cover": "首圖/929_小綠人今天不想走_整個路口都在等.jpg",
+ "music": "音軌/929_小綠人今天不想走_整個路口都在等_音樂.m4a",
+ "sfx": "音軌/929_小綠人今天不想走_整個路口都在等_音效.m4a",
+ "key": "不想走",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 45.75,
+ "opening": [
+  0,
+  4.25
+ ],
+ "shots": [
+  [
+   0.0,
+   4.25
+  ],
+  [
+   4.25,
+   10.75
+  ],
+  [
+   10.75,
+   16.25
+  ],
+  [
+   16.25,
+   21.25
+  ],
+  [
+   21.25,
+   27.25
+  ],
+  [
+   27.25,
+   34.25
+  ],
+  [
+   34.25,
+   40.75
+  ],
+  [
+   40.75,
+   45.75
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.25
+   ],
+   "need": 4.25,
+   "words": 15,
+   "text": "小綠人今天不想走／整個路口都在等",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "The green man won't walk today"
+  },
+  {
+   "t": [
+    4.54,
+    7.29
+   ],
+   "stays": 7.29,
+   "need": 2.75,
+   "words": 9,
+   "text": "「我在這裡走了二十年。」",
+   "y": null,
+   "en": "\"I've been walking here for 20 years.\""
+  },
+  {
+   "t": [
+    7.75,
+    10.25
+   ],
+   "stays": 10.25,
+   "need": 2.5,
+   "words": 8,
+   "text": "「一次也沒走到對面。」",
+   "y": null,
+   "en": "\"Never once made it across.\""
+  },
+  {
+   "t": [
+    13.17,
+    14.97
+   ],
+   "stays": 14.97,
+   "need": 1.8,
+   "words": 5,
+   "text": "「今天……不想走。」",
+   "y": null,
+   "en": "\"Today... I don't feel like it.\""
+  },
+  {
+   "t": [
+    16.83,
+    18.83
+   ],
+   "stays": 18.83,
+   "need": 2.0,
+   "words": 6,
+   "text": "「……現在可以過嗎？」",
+   "y": null,
+   "en": "\"...Can we cross now?\""
+  },
+  {
+   "t": [
+    21.96,
+    24.21
+   ],
+   "stays": 24.21,
+   "need": 2.25,
+   "words": 7,
+   "text": "「你去吧，我幫你站。」",
+   "y": null,
+   "en": "\"Go on. I'll stand in for you.\""
+  },
+  {
+   "t": [
+    30.17,
+    31.97
+   ],
+   "stays": 31.97,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……幹嘛跟著我？」",
+   "y": null,
+   "en": "\"...Why are you following me?\""
+  },
+  {
+   "t": [
+    32.21,
+    34.01
+   ],
+   "stays": 34.01,
+   "need": 1.8,
+   "words": 5,
+   "text": "「你是綠燈啊。」",
+   "y": null,
+   "en": "\"You're the green light.\""
+  },
+  {
+   "t": [
+    35.54,
+    38.04
+   ],
+   "stays": 38.04,
+   "need": 2.5,
+   "words": 8,
+   "text": "「後面的，都一起的嗎？」",
+   "y": null,
+   "en": "\"Are they all with you?\""
+  },
+  {
+   "t": [
+    38.67,
+    40.47
+   ],
+   "stays": 40.47,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……那，十杯。」",
+   "y": null,
+   "en": "\"...OK, ten cups.\""
+  },
+  {
+   "t": [
+    41.04,
+    42.84
+   ],
+   "stays": 42.84,
+   "need": 1.8,
+   "words": 5,
+   "text": "「明天，換你去。」",
+   "y": null,
+   "en": "\"Tomorrow, you go.\""
+  },
+  {
+   "t": [
+    43.33,
+    45.13
+   ],
+   "stays": 45.13,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……我只會站。」",
+   "y": null,
+   "en": "\"...I only know how to stand.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   10.25,
+   13.17
+  ],
+  [
+   14.97,
+   16.83
+  ],
+  [
+   18.83,
+   21.96
+  ],
+  [
+   24.21,
+   30.17
+  ],
+  [
+   34.01,
+   35.54
+  ]
+ ],
+ "ig": "小綠人走了二十年，一次也沒走到對面。🚶\n\n今天，他不想走了。\n\n小紅人說：「你去吧，我幫你站。」\n\n於是他走出那個燈，去買了一杯豆漿。\n後面跟著整個路口的人。\n\n因為，他是綠燈啊。\n\n今天也很不想上班的人，傳給你的小紅人。\n\nThe green man has been walking for 20 years and never once made it across. 🚶 Today he doesn't feel like it. So he walks out of the light to get some soy milk, and the whole crossing follows him. Well, he is the green light. Send this to your red man.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #小綠人 #豆漿",
+ "threads": "小綠人今天不想走，坐在燈裡面。\n\n整個路口的人都不敢過。\n\n小紅人說：「你去吧，我幫你站。」\n\n他就走出去買豆漿了。後面跟著一整排人。\n\n「幹嘛跟著我？」\n「你是綠燈啊。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "會走的小綠人",
+   "故事；台北 1999 年起用會走的小綠人（只當背景，影片裡沒有寫數字）"
+  ]
+ ],
+ "en": {
+  "title": "The green man won't walk today",
+  "ig": "The green man has been walking for 20 years and never once made it across. 🚶 Today he doesn't feel like it. So he walks out of the light to get some soy milk, and the whole crossing follows him. Well, he is the green light. Send this to your red man."
+ }
+}
