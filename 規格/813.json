@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pick one. I'll make it vanish."
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 3.25,
    "words": 11,
    "text": "心裡選一隻，我把牠變不見。",
-   "y": null
+   "y": null,
+   "en": "Pick one. I'll make it disappear."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "選一隻，不要說出來。",
-   "y": null
+   "y": null,
+   "en": "Pick one. Don't say it out loud."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看著牠的眼睛。",
-   "y": null
+   "y": null,
+   "en": "Look it in the eyes."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "need": 2.75,
    "words": 9,
    "text": "你選的那一隻，不見了。",
-   "y": null
+   "y": null,
+   "en": "The one you picked is gone."
   },
   {
    "t": [
@@ -129,7 +134,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不信？再一次。",
-   "y": null
+   "y": null,
+   "en": "Don't believe me? Again."
   },
   {
    "t": [
@@ -140,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "再選一隻，看著牠。",
-   "y": null
+   "y": null,
+   "en": "Pick another. Stare at it."
   },
   {
    "t": [
@@ -151,7 +158,8 @@
    "need": 1.8,
    "words": 4,
    "text": "也不見了。",
-   "y": null
+   "y": null,
+   "en": "Gone too."
   },
   {
    "t": [
@@ -162,7 +170,8 @@
    "need": 1.8,
    "words": 5,
    "text": "告訴你祕密。",
-   "y": null
+   "y": null,
+   "en": "Here's the secret."
   },
   {
    "t": [
@@ -173,7 +182,8 @@
    "need": 2.75,
    "words": 9,
    "text": "布一關，六隻全部換掉。",
-   "y": null
+   "y": null,
+   "en": "Curtain shuts, all six get swapped."
   },
   {
    "t": [
@@ -184,7 +194,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不是一隻，是全部。",
-   "y": null
+   "y": null,
+   "en": "Not just yours. All of them."
   },
   {
    "t": [
@@ -195,7 +206,8 @@
    "need": 2.75,
    "words": 9,
    "text": "雙打也是，你一直看球，",
-   "y": null
+   "y": null,
+   "en": "Same in doubles. You watch the ball,"
   },
   {
    "t": [
@@ -206,7 +218,8 @@
    "need": 3.0,
    "words": 10,
    "text": "他的搭檔，早就跑過來了。",
-   "y": null
+   "y": null,
+   "en": "and their partner has already moved."
   },
   {
    "t": [
@@ -217,7 +230,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球還沒到，先看一眼網前。",
-   "y": null
+   "y": null,
+   "en": "Before the ball comes, check the net."
   },
   {
    "t": [
@@ -228,7 +242,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對了，魔術師也換過。",
-   "y": null
+   "y": null,
+   "en": "Oh, and the magician got swapped too."
   },
   {
    "t": [
@@ -239,7 +254,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你有發現嗎？",
-   "y": null
+   "y": null,
+   "en": "Did you notice?"
   }
  ],
  "labels": [
@@ -361,7 +377,7 @@
    33.25
   ]
  ],
- "ig": "心裡選一隻，不要說出來。我把牠變不見。🎩\n\n布關起來再打開，你選的那一隻真的不見了。\n玩兩次，第三次告訴你祕密。\n\n（先玩再往下看）\n.\n.\n.\n其實不是一隻不見，是六隻全部都換掉了。\n你一直看著自己選的那一隻，另外五隻變成別人，也不會發現。\n\n打雙打也是這樣：眼睛一直跟著球，他的搭檔早就跑到中間了。\n球還沒到你這邊的時候，先看一眼網前，再回來看球。\n\n影片裡還有一個人也換過，你有發現嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #魔術",
+ "ig": "心裡選一隻，不要說出來。我把牠變不見。🎩\n\n布關起來再打開，你選的那一隻真的不見了。\n玩兩次，第三次告訴你祕密。\n\n（先玩再往下看）\n.\n.\n.\n其實不是一隻不見，是六隻全部都換掉了。\n你一直看著自己選的那一隻，另外五隻變成別人，也不會發現。\n\n打雙打也是這樣：眼睛一直跟著球，他的搭檔早就跑到中間了。\n球還沒到你這邊的時候，先看一眼網前，再回來看球。\n\n影片裡還有一個人也換過，你有發現嗎？\n\nPick one in your head and don't say it. I'll make it disappear 🎩 Then see how the trick works, and why it keeps beating you in doubles.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #魔術",
  "threads": "心裡選一隻怪咖，不要說出來。\n\n我把布關起來一秒，再打開，你選的那隻就不見了。\n\n試兩次。第二次換你盯緊一點。\n\n最後還有一件事你可能沒發現。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -380,5 +396,10 @@
    "魔術師也換過",
    "劇情：第一次出場是凱爾，第二次是羅伯特，衣服、褲子、頭髮顏色都不同"
   ]
- ]
+ ],
+ "zh": "d198c7b23335f76ba75cad69214e00b6e96b0261",
+ "en": {
+  "title": "Pick one. I'll make it vanish.",
+  "ig": "Pick one in your head and don't say it. I'll make it disappear 🎩 Then see how the trick works, and why it keeps beating you in doubles."
+ }
 }

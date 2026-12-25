@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Sit down, get up. No hands?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "雙腳交叉，站好。",
-   "y": null
+   "y": null,
+   "en": "Stand with your feet crossed."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 4,
    "text": "慢慢坐下，",
-   "y": null
+   "y": null,
+   "en": "Sit down slowly,"
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 1.8,
    "words": 4,
    "text": "再站起來。",
-   "y": null
+   "y": null,
+   "en": "then stand back up."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "need": 2.75,
    "words": 9,
    "text": "手跟膝蓋，都不能碰地。",
-   "y": null
+   "y": null,
+   "en": "Hands and knees can't touch the floor."
   },
   {
    "t": [
@@ -129,7 +134,8 @@
    "need": 3.5,
    "words": 12,
    "text": "碰一次扣一分，晃一下扣半分。",
-   "y": null
+   "y": null,
+   "en": "Each touch: minus 1. Each wobble: minus 0.5."
   },
   {
    "t": [
@@ -140,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "換你，一起慢慢做。",
-   "y": null
+   "y": null,
+   "en": "Your turn. Nice and slow."
   },
   {
    "t": [
@@ -151,7 +158,8 @@
    "need": 1.8,
    "words": 3,
    "text": "你幾分？",
-   "y": null
+   "y": null,
+   "en": "What's your score?"
   },
   {
    "t": [
@@ -162,7 +170,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他用了兩隻手。",
-   "y": null
+   "y": null,
+   "en": "He used both hands."
   },
   {
    "t": [
@@ -173,7 +182,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他頭太重。",
-   "y": null
+   "y": null,
+   "en": "His head's too heavy."
   },
   {
    "t": [
@@ -184,7 +194,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他很輕，滿分。",
-   "y": null
+   "y": null,
+   "en": "He weighs nothing. Perfect 10."
   },
   {
    "t": [
@@ -195,7 +206,8 @@
    "need": 3.25,
    "words": 11,
    "text": "最後一次，換另一隻腳在前。",
-   "y": null
+   "y": null,
+   "en": "Last one. Other foot in front."
   },
   {
    "t": [
@@ -206,7 +218,8 @@
    "need": 2.0,
    "words": 6,
    "text": "……他又坐回去了。",
-   "y": null
+   "y": null,
+   "en": "…He sat back down."
   },
   {
    "t": [
@@ -217,7 +230,8 @@
    "need": 2.75,
    "words": 9,
    "text": "靠的是腿力，還有平衡。",
-   "y": null
+   "y": null,
+   "en": "It takes leg strength and balance."
   },
   {
    "t": [
@@ -228,7 +242,8 @@
    "need": 2.75,
    "words": 9,
    "text": "低球，也是這樣蹲下去。",
-   "y": null
+   "y": null,
+   "en": "Low balls? Get down the same way."
   },
   {
    "t": [
@@ -239,7 +254,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我決定住在這裡。",
-   "y": null
+   "y": null,
+   "en": "I've decided to live here."
   }
  ],
  "labels": [
@@ -413,7 +429,7 @@
    57.29
   ]
  ],
- "ig": "坐到地上，不用手，你站得起來嗎？🥋\n\n1. 找不會滑的地板，脫鞋，旁邊要有椅子或桌子可以扶\n2. 雙腳交叉站好\n3. 慢慢坐下去，再站起來\n4. 滿分十分：手、手肘或膝蓋碰到地，一次扣一分；晃一下，扣半分\n\n第一次做完，換另一隻腳在前面，再算一次。\n很多人兩邊分數不一樣。\n\n膝蓋、髖部或腰會痛就不要做，扶著做也可以。\n\n為什麼打球的人要會這個？\n低球要蹲得下去，打完還要站得起來，靠的都是腿力跟平衡。\n\n全家排隊考一次，誰最高分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "坐到地上，不用手，你站得起來嗎？🥋\n\n1. 找不會滑的地板，脫鞋，旁邊要有椅子或桌子可以扶\n2. 雙腳交叉站好\n3. 慢慢坐下去，再站起來\n4. 滿分十分：手、手肘或膝蓋碰到地，一次扣一分；晃一下，扣半分\n\n第一次做完，換另一隻腳在前面，再算一次。\n很多人兩邊分數不一樣。\n\n膝蓋、髖部或腰會痛就不要做，扶著做也可以。\n\n為什麼打球的人要會這個？\n低球要蹲得下去，打完還要站得起來，靠的都是腿力跟平衡。\n\n全家排隊考一次，誰最高分？\n\nCan you sit on the floor and get back up without using your hands? 🥋 Start at 10, lose 1 for every hand or knee that touches. Hold on to something if you need to, and skip it if your knees hurt.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "雙腳交叉，慢慢坐到地上，再站起來。\n\n滿分十分。手或膝蓋碰一次地扣一分，晃一下扣半分。\n\n我們家那隻恐龍坐下去就沒再起來，已經開始擺家具了。\n\n你幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -436,5 +452,10 @@
    "低球要蹲得下去",
    "一般網球教學：低球用腿蹲低，不是只彎腰"
   ]
- ]
+ ],
+ "zh": "4f58ac93d3515ac46fa956638664b097150a585b",
+ "en": {
+  "title": "Sit down, get up. No hands?",
+  "ig": "Can you sit on the floor and get back up without using your hands? 🥋 Start at 10, lose 1 for every hand or knee that touches. Hold on to something if you need to, and skip it if your knees hurt."
+ }
 }
