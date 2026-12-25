@@ -1,0 +1,465 @@
+{
+ "id": "962",
+ "series": "霓虹網球教室",
+ "ep": 0,
+ "cap": 2,
+ "color": "#00F0FF",
+ "name": "對不起紀錄片_新手一小時要說幾次",
+ "file": "影片/962_對不起紀錄片_新手一小時要說幾次.mp4",
+ "cover": "首圖/962_對不起紀錄片_新手一小時要說幾次.jpg",
+ "music": "音軌/962_對不起紀錄片_新手一小時要說幾次_音樂.m4a",
+ "sfx": "音軌/962_對不起紀錄片_新手一小時要說幾次_音效.m4a",
+ "key": "對不起",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 50.92,
+ "opening": [
+  0,
+  3.75
+ ],
+ "shots": [
+  [
+   0.0,
+   3.75
+  ],
+  [
+   3.75,
+   8.75
+  ],
+  [
+   8.75,
+   11.67
+  ],
+  [
+   11.67,
+   14.33
+  ],
+  [
+   14.33,
+   17.25
+  ],
+  [
+   17.25,
+   20.17
+  ],
+  [
+   20.17,
+   24.42
+  ],
+  [
+   24.42,
+   28.92
+  ],
+  [
+   28.92,
+   36.17
+  ],
+  [
+   36.17,
+   44.17
+  ],
+  [
+   44.17,
+   50.92
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.75
+   ],
+   "need": 3.75,
+   "words": 13,
+   "text": "新手打一小時／要說幾次對不起？",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "How many sorries in one tennis hour?"
+  },
+  {
+   "t": [
+    4.04,
+    6.79
+   ],
+   "stays": 6.79,
+   "need": 2.75,
+   "words": 9,
+   "text": "今天，他第一次來打球。",
+   "y": null,
+   "en": "It's his first day of tennis."
+  },
+  {
+   "t": [
+    8.96,
+    11.46
+   ],
+   "stays": 11.46,
+   "need": 2.5,
+   "words": 8,
+   "text": "打到隔壁場，對不起。",
+   "y": [
+    28,
+    89
+   ],
+   "en": "Hit the next court: sorry."
+  },
+  {
+   "t": [
+    11.88,
+    14.13
+   ],
+   "stays": 14.13,
+   "need": 2.25,
+   "words": 7,
+   "text": "打到隊友，對不起。",
+   "y": [
+    28,
+    89
+   ],
+   "en": "Hit his partner: sorry."
+  },
+  {
+   "t": [
+    14.54,
+    17.04
+   ],
+   "stays": 17.04,
+   "need": 2.5,
+   "words": 8,
+   "text": "打到球網，也對不起。",
+   "y": [
+    28,
+    89
+   ],
+   "en": "Hit the net: sorry, net."
+  },
+  {
+   "t": [
+    17.46,
+    19.96
+   ],
+   "stays": 19.96,
+   "need": 2.5,
+   "words": 8,
+   "text": "打到自己，也對不起。",
+   "y": [
+    28,
+    89
+   ],
+   "en": "Hit himself: sorry, me."
+  },
+  {
+   "t": [
+    21.5,
+    23.75
+   ],
+   "stays": 23.75,
+   "need": 2.25,
+   "words": 7,
+   "text": "一小時，八十七次。",
+   "y": null,
+   "en": "One hour. 87 sorries."
+  },
+  {
+   "t": [
+    24.71,
+    27.21
+   ],
+   "stays": 27.21,
+   "need": 2.5,
+   "words": 8,
+   "text": "其實，沒有人在生氣。",
+   "y": null,
+   "en": "The thing is, nobody's mad."
+  },
+  {
+   "t": [
+    29.21,
+    31.96
+   ],
+   "stays": 31.96,
+   "need": 2.75,
+   "words": 9,
+   "text": "真的要說的，只有三種。",
+   "y": null,
+   "en": "Only three things need a sorry."
+  },
+  {
+   "t": [
+    33.5,
+    36.0
+   ],
+   "stays": 36.0,
+   "need": 2.5,
+   "words": 8,
+   "text": "其他的，喊「再來！」就好。",
+   "y": null,
+   "en": "For the rest, just yell \"Next one!\""
+  },
+  {
+   "t": [
+    36.5,
+    40.25
+   ],
+   "stays": 40.25,
+   "need": 3.75,
+   "words": 13,
+   "text": "今天就練：失誤一次，喊一聲再來。",
+   "y": [
+    28,
+    89
+   ],
+   "en": "Try this: every miss, yell \"Next one!\""
+  },
+  {
+   "t": [
+    40.67,
+    43.92
+   ],
+   "stays": 43.92,
+   "need": 3.25,
+   "words": 11,
+   "text": "對自己喊話，真的會打更好。",
+   "y": null,
+   "en": "Talking to yourself really does help."
+  },
+  {
+   "t": [
+    46.71,
+    49.96
+   ],
+   "stays": 49.96,
+   "need": 3.25,
+   "words": 11,
+   "text": "「不好意思，擋到你滑手機了。」",
+   "y": null,
+   "en": "\"Sorry, I'm blocking your scrolling.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    6.25,
+    6.87
+   ],
+   "text": "對不起！",
+   "y": [
+    524,
+    595
+   ]
+  },
+  {
+   "t": [
+    7.25,
+    7.87
+   ],
+   "text": "對不起！",
+   "y": [
+    524,
+    595
+   ]
+  },
+  {
+   "t": [
+    10.62,
+    11.74
+   ],
+   "text": "對不起！",
+   "y": [
+    524,
+    595
+   ]
+  },
+  {
+   "t": [
+    13.38,
+    14.37
+   ],
+   "text": "對不起！",
+   "y": [
+    964,
+    1035
+   ]
+  },
+  {
+   "t": [
+    15.62,
+    17.25
+   ],
+   "text": "對不起！",
+   "y": [
+    483,
+    556
+   ]
+  },
+  {
+   "t": [
+    18.75,
+    20.12
+   ],
+   "text": "對不起！",
+   "y": [
+    524,
+    595
+   ]
+  },
+  {
+   "t": [
+    19.75,
+    20.25
+   ],
+   "text": "沒關係。",
+   "y": [
+    977,
+    1042
+   ]
+  },
+  {
+   "t": [
+    25.0,
+    29.0
+   ],
+   "text": "隊友",
+   "y": [
+    1106,
+    1186
+   ]
+  },
+  {
+   "t": [
+    25.0,
+    29.0
+   ],
+   "text": "被球打到 10 次",
+   "y": [
+    1190,
+    1261
+   ]
+  },
+  {
+   "t": [
+    30.5,
+    33.37
+   ],
+   "text": "球滾進別人的場地",
+   "y": [
+    707,
+    764
+   ]
+  },
+  {
+   "t": [
+    31.5,
+    33.37
+   ],
+   "text": "打到人",
+   "y": [
+    991,
+    1049
+   ]
+  },
+  {
+   "t": [
+    32.5,
+    33.37
+   ],
+   "text": "擦網得分",
+   "y": [
+    1274,
+    1332
+   ]
+  },
+  {
+   "t": [
+    38.38,
+    39.24
+   ],
+   "text": "再來！",
+   "y": [
+    612,
+    707
+   ]
+  },
+  {
+   "t": [
+    40.25,
+    41.12
+   ],
+   "text": "再來！",
+   "y": [
+    613,
+    706
+   ]
+  },
+  {
+   "t": [
+    44.25,
+    49.12
+   ],
+   "text": "對不起",
+   "y": [
+    28,
+    89
+   ]
+  }
+ ],
+ "free": [
+  [
+   6.79,
+   8.96
+  ],
+  [
+   19.96,
+   21.5
+  ],
+  [
+   23.75,
+   24.71
+  ],
+  [
+   27.21,
+   29.21
+  ],
+  [
+   31.96,
+   33.5
+  ],
+  [
+   43.92,
+   46.71
+  ],
+  [
+   49.96,
+   50.92
+  ]
+ ],
+ "ig": "今天，他第一次來打球。\n\n打到隔壁場，對不起。\n打到隊友，對不起。\n打到球網，也對不起。\n打到自己……也對不起。🥒\n\n一小時，八十七次。\n\n其實沒有人在生氣，大家都是這樣開始的。真的要說的只有三種：球滾進別人正在打的場地、打到人、擦網得分。\n\n其他的，改喊「再來！」就好。對自己喊話不是裝熱血，32 個研究加起來看，真的會打得更好，學新東西的時候最有用。\n\n標記那個一直說對不起的球友，跟他說：再來！\n\nHis first hour of tennis: 87 sorries, one of them to the net 🥒 Nobody was mad. Only three things need a sorry: your ball rolls into someone's game, you hit someone, or you win a point off the net cord. For everything else, yell \"Next one!\"\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球新手 #球友",
+ "threads": "新手打一小時球，要說幾次對不起？\n\n我朋友：八十七次。\n打到球網也道歉，打到自己也道歉。\n\n其實只有三種要說：滾進別人場地、打到人、擦網得分。其他的，喊「再來！」就好。\n\n你一場大概說幾次？\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "擦網得分、打到對手要道歉，是網球場上的習慣（不是規則）",
+   "Tennis Express《Tennis Etiquette Essentials》、TheTennisBros《Ultimate Guide to Tennis Etiquette》、CNN 2025 美網報導"
+  ],
+  [
+   "球滾到別人場地，要等他們打完那一分",
+   "PlayYourCourt《Tennis Etiquette》"
+  ],
+  [
+   "對自己喊話會打得更好，32 個研究，平均效果 0.48，新學的動作效果更大",
+   "Hatzigeorgiadis 等 2011, Perspectives on Psychological Science 6(4):348–356"
+  ],
+  [
+   "八十七次",
+   "故事裡的數字，不是統計"
+  ]
+ ],
+ "en": {
+  "title": "How many sorries in one tennis hour?",
+  "ig": "His first hour of tennis: 87 sorries, one of them to the net 🥒 Nobody was mad. Only three things need a sorry: your ball rolls into someone's game, you hit someone, or you win a point off the net cord. For everything else, yell \"Next one!\""
+ }
+}
