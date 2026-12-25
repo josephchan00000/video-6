@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't laugh. Can you reach level 5?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "規則只有一條。",
-   "y": null
+   "y": null,
+   "en": "There's only one rule."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 3,
    "text": "不要笑。",
-   "y": null
+   "y": null,
+   "en": "Don't laugh."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.0,
    "words": 6,
    "text": "請拿證據過來。",
-   "y": null
+   "y": null,
+   "en": "Bring the evidence."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "法官，鼻子有點癢。",
-   "y": null
+   "y": null,
+   "en": "Your Honor, my nose itches."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "證人，請唱歌。",
-   "y": null
+   "y": null,
+   "en": "Witnesses, please sing."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 4,
    "text": "全體，請坐。",
-   "y": null
+   "y": null,
+   "en": "Please be seated."
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "y": [
     254,
     345
-   ]
+   ],
+   "en": "Last one: look at me."
   },
   {
    "t": [
@@ -161,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "比賽很緊的時候，",
-   "y": null
+   "y": null,
+   "en": "When a match gets tight,"
   },
   {
    "t": [
@@ -172,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先笑一下，肩膀會鬆。",
-   "y": null
+   "y": null,
+   "en": "laugh first. Your shoulders let go."
   },
   {
    "t": [
@@ -183,7 +193,8 @@
    "need": 1.8,
    "words": 1,
    "text": "……噗。",
-   "y": null
+   "y": null,
+   "en": "...Pfft."
   }
  ],
  "labels": [
@@ -317,7 +328,7 @@
    52.96
   ]
  ],
- "ig": "規則只有一條：不要笑🤐\n\n法庭裡每個人都很認真。\n有人跌倒、有人打噴嚏、\n有人唱歌、有人坐下來。\n\n一共五關，最後一關什麼都沒發生。\n\n比賽很緊的時候，可以先笑一下。\n真的笑出來，肌肉會鬆一下，肩膀就不會一直抬著。\n\n你笑在第幾關？\n拿給旁邊那個笑點最低的人看。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "規則只有一條：不要笑🤐\n\n法庭裡每個人都很認真。\n有人跌倒、有人打噴嚏、\n有人唱歌、有人坐下來。\n\n一共五關，最後一關什麼都沒發生。\n\n比賽很緊的時候，可以先笑一下。\n真的笑出來，肌肉會鬆一下，肩膀就不會一直抬著。\n\n你笑在第幾關？\n拿給旁邊那個笑點最低的人看。\n\nOne rule: don't laugh 🤐 Someone falls, someone sneezes, someone sings, someone sits down. In the last level nothing happens at all. Show it to the friend who laughs at everything.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "規則只有一條：不要笑。\n\n五關，最後一關什麼都沒有，只有一個人看著你。\n\n我撐到第四關。椅子的那一關。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -328,5 +339,10 @@
    "不說每個人都會笑",
    "只問「還在嗎？」"
   ]
- ]
+ ],
+ "zh": "3267495a103b8ca76f9cbee750fcee62f0767859",
+ "en": {
+  "title": "Don't laugh. Can you reach level 5?",
+  "ig": "One rule: don't laugh 🤐 Someone falls, someone sneezes, someone sings, someone sits down. In the last level nothing happens at all. Show it to the friend who laughs at everything."
+ }
 }
