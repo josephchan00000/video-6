@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two balls closing in. Crash or miss?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "塔台，兩顆球接近中。",
-   "y": null
+   "y": null,
+   "en": "Tower, two balls closing in."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 1.8,
    "words": 4,
    "text": "會撞到嗎？",
-   "y": null
+   "y": null,
+   "en": "Will they hit?"
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "只差一點點。",
-   "y": null
+   "y": null,
+   "en": "That was so close."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "等等，還有一顆。",
-   "y": null
+   "y": null,
+   "en": "Wait. There's one more."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……往這裡來。",
-   "y": null
+   "y": null,
+   "en": "…Coming this way."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.75,
    "words": 9,
    "text": "雙打的中間球，也會撞。",
-   "y": null
+   "y": null,
+   "en": "Middle balls in doubles crash, too."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先喊：我的。",
-   "y": null
+   "y": null,
+   "en": "Call it early: \"Mine!\""
   },
   {
    "t": [
@@ -197,7 +205,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先喊先贏，不要等。",
-   "y": null
+   "y": null,
+   "en": "First call wins. Don't wait."
   }
  ],
  "labels": [
@@ -302,7 +311,7 @@
    52.21
   ]
  ],
- "ig": "兩顆球，會不會撞到？📡\n\n畫面停住以後，先選好，再看答案。五關，差距越來越小。\n\n剛剛是不是越到後面，越想等一下再決定？\n雙打的中間球也是這樣：兩個人都在等，不是一起打，就是一起讓。\n\n🎾 球一過來就喊「我的」\n🎾 先喊的人打，另一個人讓開\n🎾 不要等看清楚才喊\n\n今天打雙打，中間的球都喊出來。\n\n你是第幾關猜錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "兩顆球，會不會撞到？📡\n\n畫面停住以後，先選好，再看答案。五關，差距越來越小。\n\n剛剛是不是越到後面，越想等一下再決定？\n雙打的中間球也是這樣：兩個人都在等，不是一起打，就是一起讓。\n\n🎾 球一過來就喊「我的」\n🎾 先喊的人打，另一個人讓開\n🎾 不要等看清楚才喊\n\n今天打雙打，中間的球都喊出來。\n\n你是第幾關猜錯的？\n\nTwo balls closing in. Crash or miss? 📡 Pick when the screen freezes. The gap gets smaller every level, and you want to wait longer and longer. That's what happens to middle balls in doubles, too, so call \"Mine!\" early and let your partner move away. Which level fooled you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "兩顆球，會不會撞到？\n\n停住以後先選好，再看答案。五關，差距越來越小。\n\n雙打的中間球也是這樣撞的。先喊「我的」，不要等。\n\n你是第幾關猜錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -317,5 +326,10 @@
    "球飛進塔台",
    "劇情"
   ]
- ]
+ ],
+ "zh": "8406ba390cd6060cf3bcf4424b6f9a3c8a936433",
+ "en": {
+  "title": "Two balls closing in. Crash or miss?",
+  "ig": "Two balls closing in. Crash or miss? 📡 Pick when the screen freezes. The gap gets smaller every level, and you want to wait longer and longer. That's what happens to middle balls in doubles, too, so call \"Mine!\" early and let your partner move away. Which level fooled you?"
+ }
 }
