@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One second left. Can the turtle make it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "踩上黃色那一格，",
-   "y": null
+   "y": null,
+   "en": "When his foot hits the yellow,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -161,7 +164,8 @@
    "y": [
     207,
     392
-   ]
+   ],
+   "en": "Big strides get you there."
   },
   {
    "t": [
@@ -175,7 +179,8 @@
    "y": [
     207,
     392
-   ]
+   ],
+   "en": "For the last two, small steps."
   },
   {
    "t": [
@@ -186,7 +191,8 @@
    "need": 1.8,
    "words": 4,
    "text": "才停得住。",
-   "y": null
+   "y": null,
+   "en": "That's how you stop."
   },
   {
    "t": [
@@ -197,7 +203,8 @@
    "need": 2.5,
    "words": 8,
    "text": "小綠人，也跑不動了。",
-   "y": null
+   "y": null,
+   "en": "Even the walk signal is worn out."
   }
  ],
  "labels": [
@@ -360,7 +367,7 @@
    56.96
   ]
  ],
- "ig": "綠燈剩一秒，他衝得過去嗎？🚦\n\n玩法：\n1. 看他的腳\n2. 踩上黃色那一格的瞬間，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第四關會有人擋路，第五關斑馬線會自己變長。\n\n跑得快不難，停得住才難。\n烏龜最後兩步變成小步，所以剛好停在格子上。\n\n打球也一樣：大步追過去，快到球的時候變成小步，身體才會穩，才打得準。\n今天練：從底線衝到發球線，最後兩步踩小一點，停住，數一秒。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "綠燈剩一秒，他衝得過去嗎？🚦\n\n玩法：\n1. 看他的腳\n2. 踩上黃色那一格的瞬間，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第四關會有人擋路，第五關斑馬線會自己變長。\n\n跑得快不難，停得住才難。\n烏龜最後兩步變成小步，所以剛好停在格子上。\n\n打球也一樣：大步追過去，快到球的時候變成小步，身體才會穩，才打得準。\n今天練：從底線衝到發球線，最後兩步踩小一點，停住，數一秒。\n\n你最高按到幾分？\n\nHold the screen the moment his foot hits the yellow 🚦 Same on court: big strides to the ball, small steps at the end.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "綠燈剩一秒。\n他踩上黃色那一格的瞬間，點一下畫面。\n\n停在哪一格，上面就寫你幾分，100 分只有一格。\n第五關的斑馬線會自己變長。\n\n（小綠人最後也跑不動了。）\n\n你幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -375,5 +382,10 @@
    "跑步速度",
    "第一關每秒 3.0、3.3 公尺，第二關 5.0、5.4，第三關 8.2、9.2，第四關 6.2、6.6（中間停一下），第五關 7.4、7.8（斑馬線多長 6 條、9 條）"
   ]
- ]
+ ],
+ "zh": "76c7f0d77237e7d6c7e52d5da71a234aa555a8a1",
+ "en": {
+  "title": "One second left. Can the turtle make it?",
+  "ig": "Hold the screen the moment his foot hits the yellow 🚦 Same on court: big strides to the ball, small steps at the end."
+ }
 }

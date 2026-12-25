@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Arrow left. Can you shout \"right\"?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.25,
    "words": 7,
    "text": "箭頭往左，你喊「右」！",
-   "y": null
+   "y": null,
+   "en": "Arrow says left, you shout \"right\"!"
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 1.8,
    "words": 4,
    "text": "還有一題。",
-   "y": null
+   "y": null,
+   "en": "One more."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "接發球被騙，也一樣。",
-   "y": null
+   "y": null,
+   "en": "Getting fooled on returns is the same."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 1.8,
    "words": 5,
    "text": "先小跳，站穩，",
-   "y": null
+   "y": null,
+   "en": "Hop first, land steady,"
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "才改得了方向。",
-   "y": null
+   "y": null,
+   "en": "then you can change direction."
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "只是，出口也走反了。",
-   "y": null
+   "y": null,
+   "en": "He also took the exit backwards."
   }
  ],
  "labels": [
@@ -372,7 +379,7 @@
    49.21
   ]
  ],
- "ig": "箭頭往左，你要大聲喊「右」。👈\n\n一共五關：箭頭、箭頭、手指、眼睛，最後全場一起騙你。\n每一題，滑水道會告訴你對不對。\n\n為什麼嘴巴會背叛你？看到往左，身體就想往左，反過來做要多花一點時間。\n\n接發球被騙也一樣：腳已經往那邊了，拉不回來。\n\n👉 對手要打的那一下，先小跳、站穩，再動\n研究裡，有先小跳的人比沒跳的快了 0.1 秒左右。\n\n今天就練這個：朋友亂比左右，你先小跳，落地再往反方向跨一步，做 10 次。\n\n你是第幾關喊錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "箭頭往左，你要大聲喊「右」。👈\n\n一共五關：箭頭、箭頭、手指、眼睛，最後全場一起騙你。\n每一題，滑水道會告訴你對不對。\n\n為什麼嘴巴會背叛你？看到往左，身體就想往左，反過來做要多花一點時間。\n\n接發球被騙也一樣：腳已經往那邊了，拉不回來。\n\n👉 對手要打的那一下，先小跳、站穩，再動\n研究裡，有先小跳的人比沒跳的快了 0.1 秒左右。\n\n今天就練這個：朋友亂比左右，你先小跳，落地再往反方向跨一步，做 10 次。\n\n你是第幾關喊錯的？\n\nThe arrow says left, you shout \"right\" 👈 On returns, hop just as they hit. You land ready to go either way.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "箭頭往左，你要喊「右」。五關，越來越快。\n\n喊錯很正常：看到往左，身體就想往左。\n\n接發球被騙也一樣。先小跳、站穩，才改得了方向。\n\n你是第幾關喊錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -387,5 +394,10 @@
    "答案",
    "每一題的方向由程式亂數產生（種子 630）：左右左／左右右左／左右左右／右左右右／左左右右左；要喊的是相反"
   ]
- ]
+ ],
+ "zh": "76c7f0d77237e7d6c7e52d5da71a234aa555a8a1",
+ "en": {
+  "title": "Arrow left. Can you shout \"right\"?",
+  "ig": "The arrow says left, you shout \"right\" 👈 On returns, hop just as they hit. You land ready to go either way."
+ }
 }
