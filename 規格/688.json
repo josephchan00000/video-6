@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Each line is faster. Read the last one?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "跑馬燈，越跑越快。",
-   "y": null
+   "y": null,
+   "en": "The sign gets faster and faster."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "讀得到最後一句嗎？",
-   "y": null
+   "y": null,
+   "en": "Can you read the last line?"
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你的車，走了。",
-   "y": null
+   "y": null,
+   "en": "You missed your train."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛追球，有極限。",
-   "y": null
+   "y": null,
+   "en": "Your eyes can only follow so fast."
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先看拋球那隻手。",
-   "y": null
+   "y": null,
+   "en": "So watch the tossing hand first."
   },
   {
    "t": [
@@ -195,7 +201,8 @@
    "need": 1.8,
    "words": 4,
    "text": "本班列車，",
-   "y": null
+   "y": null,
+   "en": "This train"
   },
   {
    "t": [
@@ -206,7 +213,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不停靠你的眼睛。",
-   "y": null
+   "y": null,
+   "en": "does not stop at your eyes."
   }
  ],
  "labels": [
@@ -336,7 +344,7 @@
    50.71
   ]
  ],
- "ig": "月台上的跑馬燈，一句比一句快。\n\n五句都是站長寫的，內容不太正經。\n前四句用眼睛讀。\n最後一句快到只剩一條光，按住螢幕才讀得到，會跑三次。\n\n讀到的人，記得截圖。\n\n為什麼會讀不到？眼睛順順地追一個東西，最快大約每秒 100 度，再快就追丟了。\n接發球也一樣，球飛到你面前那一段，眼睛本來就追不上。所以要提早開始看：先看他拋球的那隻手，球離開手的那一刻就跟住，後面才接得到。\n\n最後那句寫什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "月台上的跑馬燈，一句比一句快。\n\n五句都是站長寫的，內容不太正經。\n前四句用眼睛讀。\n最後一句快到只剩一條光，按住螢幕才讀得到，會跑三次。\n\n讀到的人，記得截圖。\n\n為什麼會讀不到？眼睛順順地追一個東西，最快大約每秒 100 度，再快就追丟了。\n接發球也一樣，球飛到你面前那一段，眼睛本來就追不上。所以要提早開始看：先看他拋球的那隻手，球離開手的那一刻就跟住，後面才接得到。\n\n最後那句寫什麼？\n\nA platform sign gets faster with every line, and the last one can only be read if you hold the screen 🚉 Your eyes can smoothly follow about 100° per second. A serve is faster, so watch the tossing hand first.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "跑馬燈一句比一句快。\n最後一句只剩一條光，按住螢幕才讀得到，會跑三次。\n\n眼睛追東西是有極限的，所以接發球要先看拋球那隻手。\n\n最後那句寫什麼？（讀到的截圖）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -355,5 +363,10 @@
    "五句內容",
    "下一班車，開往發球區。／請站在黃線後面，底線也是。／車上禁止飲食，也禁止雙發失誤。／撿到球請不要還我，反正我打不進。／看得到這句的人，今天發球會進。"
   ]
- ]
+ ],
+ "zh": "273043c77352ebc6c0330aa1297eab9b5a6c9cb3",
+ "en": {
+  "title": "Each line is faster. Read the last one?",
+  "ig": "A platform sign gets faster with every line, and the last one can only be read if you hold the screen 🚉 Your eyes can smoothly follow about 100° per second. A serve is faster, so watch the tossing hand first."
+ }
 }

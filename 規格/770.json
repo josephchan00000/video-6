@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The float is lying to you. Wait for it."
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "整個沉下去，才按！",
-   "y": null
+   "y": null,
+   "en": "Press once it's all the way under!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他舉高拍子，先別動。",
-   "y": null
+   "y": null,
+   "en": "He lifts his racket. Don't move yet."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拍面打開了，才往前跑。",
-   "y": null
+   "y": null,
+   "en": "When the face opens, run forward."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "假動作，騙不到你。",
-   "y": null
+   "y": null,
+   "en": "No more falling for fakes."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 4,
    "text": "放我回去。",
-   "y": null
+   "y": null,
+   "en": "Put me back."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 4,
    "text": "門要關好。",
-   "y": null
+   "y": null,
+   "en": "And shut the door properly."
   }
  ],
  "labels": [
@@ -594,7 +601,7 @@
    43.75
   ]
  ],
- "ig": "浮標會騙你。點一下不算，點三下不算，剩一點點也不算。\n整個沉下去那一格，才拉！🎣\n\n看準就按住螢幕，上面是分數，下面是你慢了幾毫秒。\n五關，最後一關釣上來的東西，我自己也嚇到。\n\n秘訣：不要看它動得多大力，只看那顆橘色的還在不在。\n\n網球也一樣，很多人會舉高拍子騙你。先別動，看他的拍面：真的打開、朝天了，才往前跑。\n\n今天就練：請搭檔十球裡偷放兩球小球，你只看拍面，不看手。\n\n你最少慢了幾毫秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "浮標會騙你。點一下不算，點三下不算，剩一點點也不算。\n整個沉下去那一格，才拉！🎣\n\n看準就按住螢幕，上面是分數，下面是你慢了幾毫秒。\n五關，最後一關釣上來的東西，我自己也嚇到。\n\n秘訣：不要看它動得多大力，只看那顆橘色的還在不在。\n\n網球也一樣，很多人會舉高拍子騙你。先別動，看他的拍面：真的打開、朝天了，才往前跑。\n\n今天就練：請搭檔十球裡偷放兩球小球，你只看拍面，不看手。\n\n你最少慢了幾毫秒？\n\nOne dip doesn't count. Three dips don't count. Pull only when the float is completely gone 🎣 Same in tennis: ignore the big wind-up and watch the racket face. If it opens, a drop shot is coming.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🎣 浮標會騙你，整個沉下去那一格才拉！\n\n秘訣：不要看它動多大力，只看橘色那顆還在不在。\n\n網球也一樣：他舉高拍子先別動，拍面打開了才往前跑。\n\n你最少慢了幾毫秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -613,5 +620,10 @@
    "小球（放小球）的拍面要打開、朝天",
    "一般網球教練的教法"
   ]
- ]
+ ],
+ "zh": "273043c77352ebc6c0330aa1297eab9b5a6c9cb3",
+ "en": {
+  "title": "The float is lying to you. Wait for it.",
+  "ig": "One dip doesn't count. Three dips don't count. Pull only when the float is completely gone 🎣 Same in tennis: ignore the big wind-up and watch the racket face. If it opens, a drop shot is coming."
+ }
 }
