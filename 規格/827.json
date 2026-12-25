@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't look at the hot dog"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.5,
    "words": 8,
    "text": "數旁邊的球，彈幾下。",
-   "y": null
+   "y": null,
+   "en": "Count how often the balls bounce."
   },
   {
    "t": [
@@ -84,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "不要看中間那隻熱狗。",
-   "y": null
+   "y": null,
+   "en": "Don't look at the hot dog in the middle."
   },
   {
    "t": [
@@ -109,7 +112,8 @@
    "y": [
     364,
     575
-   ]
+   ],
+   "en": "How many bounces?"
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "y": [
     365,
     574
-   ]
+   ],
+   "en": "How many bounces?"
   },
   {
    "t": [
@@ -159,7 +164,8 @@
    "y": [
     366,
     573
-   ]
+   ],
+   "en": "How many bounces?"
   },
   {
    "t": [
@@ -184,7 +190,8 @@
    "y": [
     356,
     583
-   ]
+   ],
+   "en": "How many bounces?"
   },
   {
    "t": [
@@ -209,7 +216,8 @@
    "y": [
     365,
     574
-   ]
+   ],
+   "en": "How many bounces?"
   },
   {
    "t": [
@@ -220,7 +228,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你看了他幾次？",
-   "y": null
+   "y": null,
+   "en": "How often did you look at him?"
   },
   {
    "t": [
@@ -231,7 +240,8 @@
    "need": 2.75,
    "words": 9,
    "text": "越叫你不要想，越會想。",
-   "y": null
+   "y": null,
+   "en": "Told not to think of it? You will."
   },
   {
    "t": [
@@ -242,7 +252,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二發，越怕越掛網。",
-   "y": null
+   "y": null,
+   "en": "Fear the net, and you'll hit it."
   },
   {
    "t": [
@@ -253,7 +264,8 @@
    "need": 2.25,
    "words": 7,
    "text": "改成想：打那一塊。",
-   "y": null
+   "y": null,
+   "en": "Think this instead: hit that spot."
   },
   {
    "t": [
@@ -264,7 +276,8 @@
    "need": 1.8,
    "words": 3,
    "text": "你看了。",
-   "y": null
+   "y": null,
+   "en": "You looked."
   }
  ],
  "labels": [
@@ -391,7 +404,7 @@
    53.0
   ]
  ],
- "ig": "規則很簡單：數旁邊的球彈幾下。\n不要看中間那隻熱狗🌭\n\n一共五關。\n他會吃東西、會唱歌、會哭，\n最後他不見了，大家都在找他。\n\n你可以的，不要看他。\n\n……你看了幾次？\n\n這件事有人研究過：越叫你不要想一件事，你就越會想。\n\n打網球也一樣。\n第二發的時候，心裡一直喊「不要雙發失誤」，\n反而更容易失誤。\n改成想「打到那一塊」，腦袋就有事情做了。\n\n五關你數對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "規則很簡單：數旁邊的球彈幾下。\n不要看中間那隻熱狗🌭\n\n一共五關。\n他會吃東西、會唱歌、會哭，\n最後他不見了，大家都在找他。\n\n你可以的，不要看他。\n\n……你看了幾次？\n\n這件事有人研究過：越叫你不要想一件事，你就越會想。\n\n打網球也一樣。\n第二發的時候，心裡一直喊「不要雙發失誤」，\n反而更容易失誤。\n改成想「打到那一塊」，腦袋就有事情做了。\n\n五關你數對幾關？\n\nCount the bounces. Do not look at the hot dog. He eats, he sings, he cries... you looked, didn't you? 🌭\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "數旁邊的球彈幾下，不要看中間那隻熱狗。\n\n他只是站著。\n……後來他開始吃東西、唱歌，還哭了。\n\n越叫你不要看，你越想看。\n\n第二發也一樣：不要想「不要失誤」，想「打到那一塊」。\n\n你看了他幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -406,5 +419,9 @@
    "第二發，越怕越掛網；改成想打那一塊",
    "Gorgulu 2019，Behavioral Sciences 9(2):21〈Ironic or Overcompensation Effects of Motor Behaviour: An Examination of a Tennis Serving Task Under Pressure〉：32 個有經驗的網球選手，緊張的時候，叫他不要發到哪一區，發到那一區的次數明顯變多"
   ]
- ]
+ ],
+ "en": {
+  "title": "Don't look at the hot dog",
+  "ig": "Count the bounces. Do not look at the hot dog. He eats, he sings, he cries... you looked, didn't you? 🌭"
+ }
 }

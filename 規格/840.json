@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One finger can keep you in your chair"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.25,
    "words": 7,
    "text": "坐好，背靠著椅子。",
-   "y": null
+   "y": null,
+   "en": "Sit back against the chair."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.25,
    "words": 7,
    "text": "腳放平，手放腿上。",
-   "y": null
+   "y": null,
+   "en": "Feet flat, hands on your lap."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 3.0,
    "words": 10,
    "text": "請人一根手指，頂住額頭。",
-   "y": null
+   "y": null,
+   "en": "Someone puts one finger on your forehead."
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不用手，站起來！",
-   "y": null
+   "y": null,
+   "en": "No hands. Stand up!"
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 3.0,
    "words": 10,
    "text": "站不起來？很多人都這樣。",
-   "y": null
+   "y": null,
+   "en": "Can't? Most people can't."
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 2.25,
    "words": 7,
    "text": "換最壯的，站起來！",
-   "y": null
+   "y": null,
+   "en": "Now the strongest one. Stand up!"
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 1.8,
    "words": 4,
    "text": "壯也沒用。",
-   "y": null
+   "y": null,
+   "en": "Muscles don't help."
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後一次，換一片葉子。",
-   "y": null
+   "y": null,
+   "en": "Last try: with a leaf."
   },
   {
    "t": [
@@ -165,7 +174,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他只是不想站。",
-   "y": null
+   "y": null,
+   "en": "He just doesn't want to get up."
   },
   {
    "t": [
@@ -179,7 +189,8 @@
    "y": [
     745,
     897
-   ]
+   ],
+   "en": "Your weight is still on the chair."
   },
   {
    "t": [
@@ -190,7 +201,8 @@
    "need": 1.8,
    "words": 5,
    "text": "頭要先往前……",
-   "y": null
+   "y": null,
+   "en": "Your head has to go first..."
   },
   {
    "t": [
@@ -204,7 +216,8 @@
    "y": [
     594,
     897
-   ]
+   ],
+   "en": "Weight over your feet, then you rise."
   },
   {
    "t": [
@@ -215,7 +228,8 @@
    "need": 2.5,
    "words": 8,
    "text": "站太直，球一短就慢。",
-   "y": null
+   "y": null,
+   "en": "Stand too tall and short balls beat you."
   },
   {
    "t": [
@@ -229,7 +243,8 @@
    "y": [
     552,
     1346
-   ]
+   ],
+   "en": "Keep your nose over your toes,"
   },
   {
    "t": [
@@ -240,7 +255,8 @@
    "need": 2.25,
    "words": 7,
    "text": "下一步才出得去。",
-   "y": null
+   "y": null,
+   "en": "and you're ready to go."
   },
   {
    "t": [
@@ -251,7 +267,8 @@
    "need": 1.8,
    "words": 5,
    "text": "那我坐著打。",
-   "y": null
+   "y": null,
+   "en": "Then I'll play sitting down."
   }
  ],
  "labels": [
@@ -311,7 +328,7 @@
    58.42
   ]
  ],
- "ig": "一根手指，就可以讓最壯的朋友站不起來。☝️\n\n1. 坐在椅子上，背靠好，腳放平，手放腿上\n2. 請旁邊的人，用一根手指輕輕頂住你的額頭\n3. 不用手推，站起來！\n\n輕輕的就好，不要用力推頭。椅子要穩，不要用有輪子的。\n\n為什麼？\n坐著的時候，重量在椅子上。要站起來，頭和身體要先往前，重量才會到腳上。額頭被擋住，重量過不去，腳再有力也沒用。\n\n等球也一樣。站得太直、重量在腳跟，對方放一顆短球，你第一步就出不去。\n膝蓋彎一點，鼻子在腳尖前面，下一步才出得去。\n\n現在去找一個最壯的人試試看，他站得起來嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "一根手指，就可以讓最壯的朋友站不起來。☝️\n\n1. 坐在椅子上，背靠好，腳放平，手放腿上\n2. 請旁邊的人，用一根手指輕輕頂住你的額頭\n3. 不用手推，站起來！\n\n輕輕的就好，不要用力推頭。椅子要穩，不要用有輪子的。\n\n為什麼？\n坐著的時候，重量在椅子上。要站起來，頭和身體要先往前，重量才會到腳上。額頭被擋住，重量過不去，腳再有力也沒用。\n\n等球也一樣。站得太直、重量在腳跟，對方放一顆短球，你第一步就出不去。\n膝蓋彎一點，鼻子在腳尖前面，下一步才出得去。\n\n現在去找一個最壯的人試試看，他站得起來嗎？\n\nOne finger on your forehead and you can't stand up. Try it on the strongest person you know (gently!). ☝️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "坐在椅子上，背靠好。\n\n請旁邊的人用一根手指，輕輕頂住你的額頭。\n\n不用手，站起來。\n\n站得起來嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -330,5 +347,9 @@
    "很多人，不是每個人",
    "腳往後收到椅子底下、或手推椅子，還是站得起來，所以片子裡寫「很多人」，步驟寫「背靠著、腳放平、手放腿上」"
   ]
- ]
+ ],
+ "en": {
+  "title": "One finger can keep you in your chair",
+  "ig": "One finger on your forehead and you can't stand up. Try it on the strongest person you know (gently!). ☝️"
+ }
 }
