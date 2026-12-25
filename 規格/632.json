@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Last pinball. Don't let it drop!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "滾到最尖的那一格，",
-   "y": null
+   "y": null,
+   "en": "When it reaches the very tip,"
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "hold the screen."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球拍也有最好的一塊。",
-   "y": null
+   "y": null,
+   "en": "Your racket has a sweet spot too."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "早一點晚一點，都沒力。",
-   "y": null
+   "y": null,
+   "en": "Early or late, there's no power."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "眼睛看著球，打中間。",
-   "y": null
+   "y": null,
+   "en": "Eyes on the ball. Hit the center."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "機器說，你太用力了。",
-   "y": null
+   "y": null,
+   "en": "The machine says you hit too hard."
   }
  ],
  "labels": [
@@ -294,7 +301,7 @@
    47.04
   ]
  ],
- "ig": "球滾到擋板最尖的那一格，按住螢幕🕹\n\n停在哪一格，上面就是你的分數。五關，每關兩次機會：第一次看，第二次按。\n\n彈珠台只有尖端那一點最有力，球拍也有一塊最好的地方。\n\n🎾 打在拍面中間，球最有力、手最不震\n🎾 往旁邊歪 5 公分，彈回去的速度少兩成左右\n🎾 揮太早、揮太晚，球就不在中間了\n\n今天練球，眼睛看著球，一直看到打到的那一下。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "球滾到擋板最尖的那一格，按住螢幕🕹\n\n停在哪一格，上面就是你的分數。五關，每關兩次機會：第一次看，第二次按。\n\n彈珠台只有尖端那一點最有力，球拍也有一塊最好的地方。\n\n🎾 打在拍面中間，球最有力、手最不震\n🎾 往旁邊歪 5 公分，彈回去的速度少兩成左右\n🎾 揮太早、揮太晚，球就不在中間了\n\n今天練球，眼睛看著球，一直看到打到的那一下。\n\n你按到幾分？\n\nOnly the tip of a flipper has real power. Your racket has a sweet spot too: 5 cm off center, and the ball comes back about 20% slower 🕹\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "球滾到擋板最尖的那一格，按住螢幕。\n停在哪一格，上面就是你的分數。\n\n球拍也有最好的一塊：往旁邊歪 5 公分，彈回去少兩成左右。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -313,5 +320,10 @@
    "機器說你太用力了",
    "劇情"
   ]
- ]
+ ],
+ "zh": "9e10a6752bdba5380280001e85ac9f6bef58dbaa",
+ "en": {
+  "title": "Last pinball. Don't let it drop!",
+  "ig": "Only the tip of a flipper has real power. Your racket has a sweet spot too: 5 cm off center, and the ball comes back about 20% slower 🕹"
+ }
 }

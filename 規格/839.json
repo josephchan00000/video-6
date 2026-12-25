@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Earth's a tennis ball. Where's the Moon?"
   },
   {
    "t": [
@@ -89,7 +90,8 @@
    "need": 2.75,
    "words": 9,
    "text": "把地球縮成一顆網球。",
-   "y": null
+   "y": null,
+   "en": "Shrink the Earth to a tennis ball."
   },
   {
    "t": [
@@ -103,7 +105,8 @@
    "y": [
     362,
     493
-   ]
+   ],
+   "en": "Level 1: how big is the Moon?"
   },
   {
    "t": [
@@ -114,7 +117,8 @@
    "need": 2.25,
    "words": 7,
    "text": "月亮像一顆彈珠。",
-   "y": null
+   "y": null,
+   "en": "The Moon is about a marble."
   },
   {
    "t": [
@@ -125,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二關，要放多遠？",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩公尺外！很遠吧？",
-   "y": null
+   "y": null,
+   "en": "Two meters away! Far, right?"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     364,
     491
-   ]
+   ],
+   "en": "Level 3: how big is the Sun?"
   },
   {
    "t": [
@@ -161,7 +168,8 @@
    "need": 2.25,
    "words": 7,
    "text": "七公尺，兩層樓高。",
-   "y": null
+   "y": null,
+   "en": "Seven meters. Two stories tall."
   },
   {
    "t": [
@@ -172,7 +180,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第四關，放在哪裡？",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -183,7 +192,8 @@
    "need": 2.25,
    "words": 7,
    "text": "快要八百公尺外。",
-   "y": null
+   "y": null,
+   "en": "Almost 800 meters away."
   },
   {
    "t": [
@@ -194,7 +204,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後一關，最近的星星？",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -205,7 +216,8 @@
    "need": 2.5,
    "words": 8,
    "text": "去月亮的路，過一半。",
-   "y": null
+   "y": null,
+   "en": "Over halfway to the real Moon."
   },
   {
    "t": [
@@ -216,7 +228,8 @@
    "need": 2.75,
    "words": 9,
    "text": "底線到網子，十二公尺。",
-   "y": null
+   "y": null,
+   "en": "Baseline to net: 12 meters."
   },
   {
    "t": [
@@ -227,7 +240,8 @@
    "need": 2.75,
    "words": 9,
    "text": "比你想的遠，打高一點。",
-   "y": null
+   "y": null,
+   "en": "Further than you think. Aim higher."
   },
   {
    "t": [
@@ -238,7 +252,8 @@
    "need": 2.5,
    "words": 8,
    "text": "太陽放不進停車場。",
-   "y": null
+   "y": null,
+   "en": "The Sun won't fit in the parking lot."
   }
  ],
  "labels": [
@@ -412,7 +427,7 @@
    51.62
   ]
  ],
- "ig": "把地球縮成一顆網球🌍🎾\n月亮有多大？要放在哪裡？\n\n先猜，再看答案。\n\n月亮：一顆彈珠，放在兩公尺外。\n太陽：七公尺多，兩層樓高，放在七百八十六公尺外。\n最近的一顆星星：二十一萬公里外，\n那是真的月亮那條路的一半多。\n\n太空幾乎都是空的。\n\n眼睛看距離，常常猜得太近。\n站在底線看網子也一樣，\n其實有將近十二公尺，中間那麼長，\n所以底線的球要打高一點，才會過、才會深。\n\n五題你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "把地球縮成一顆網球🌍🎾\n月亮有多大？要放在哪裡？\n\n先猜，再看答案。\n\n月亮：一顆彈珠，放在兩公尺外。\n太陽：七公尺多，兩層樓高，放在七百八十六公尺外。\n最近的一顆星星：二十一萬公里外，\n那是真的月亮那條路的一半多。\n\n太空幾乎都是空的。\n\n眼睛看距離，常常猜得太近。\n站在底線看網子也一樣，\n其實有將近十二公尺，中間那麼長，\n所以底線的球要打高一點，才會過、才會深。\n\n五題你猜對幾題？\n\nShrink the Earth to a tennis ball: the Moon is a marble two meters away, and the Sun is two stories tall, almost 800 m away 🌍 Your eyes guess distance too short. On court too, so aim higher.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "地球如果是一顆網球，月亮要放多遠？\n\n先猜一個數字。\n\n答案是兩公尺外，而且月亮只有一顆彈珠大。\n\n太陽呢？兩層樓那麼高，放在快八百公尺外。\n\n你猜對幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -431,5 +446,10 @@
    "底線到網子十二公尺",
    "ITF 網球規則：球場長 23.77 公尺，一半是 11.885 公尺"
   ]
- ]
+ ],
+ "zh": "9e10a6752bdba5380280001e85ac9f6bef58dbaa",
+ "en": {
+  "title": "Earth's a tennis ball. Where's the Moon?",
+  "ig": "Shrink the Earth to a tennis ball: the Moon is a marble two meters away, and the Sun is two stories tall, almost 800 m away 🌍 Your eyes guess distance too short. On court too, so aim higher."
+ }
 }
