@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One truth, two lies. Where's the trophy?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 3.0,
    "words": 10,
    "text": "三句話，只有一句是真的。",
-   "y": null
+   "y": null,
+   "en": "Three statements. Only one is true."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "獎盃在哪一扇門？",
-   "y": null
+   "y": null,
+   "en": "Which door hides the trophy?"
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "1 跟 3 一樣，都是假的。",
-   "y": null
+   "y": null,
+   "en": "1 and 3 say the same thing. Both lie."
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "need": 2.25,
    "words": 7,
    "text": "只有 3 號說真話。",
-   "y": null
+   "y": null,
+   "en": "Only number 3 tells the truth."
   },
   {
    "t": [
@@ -130,7 +135,8 @@
    "y": [
     581,
     698
-   ]
+   ],
+   "en": "2 tells the truth, so it's in 1."
   },
   {
    "t": [
@@ -155,7 +161,8 @@
    "y": [
     464,
     619
-   ]
+   ],
+   "en": "Only number 2 tells the truth."
   },
   {
    "t": [
@@ -177,7 +184,8 @@
    "need": 2.0,
    "words": 6,
    "text": "三間都是廁所。",
-   "y": null
+   "y": null,
+   "en": "All three are bathrooms."
   },
   {
    "t": [
@@ -188,7 +196,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手說他反拍很爛？",
-   "y": null
+   "y": null,
+   "en": "He says his backhand is terrible?"
   },
   {
    "t": [
@@ -199,7 +208,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先打三顆看看。",
-   "y": null
+   "y": null,
+   "en": "Hit three balls there and see."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有人，敲門啦。",
-   "y": null
+   "y": null,
+   "en": "Occupied! Try knocking."
   }
  ],
  "labels": [
@@ -373,7 +384,7 @@
    59.42
   ]
  ],
- "ig": "三扇門，一人說一句話。\n只有一句是真的，獎盃在誰後面？🚪🏆\n\n一共五關，話越來越少，越來越難想。\n來不及就按住螢幕，慢慢想沒關係。\n\n小提示：先假設獎盃在 1 號，數數看有幾句是真的。\n剛好一句，就是它。不是，就換下一扇。\n\n（最後一關對不起，我們也不知道裡面有人。）\n\n打球也一樣。\n對手說「我反拍很爛」，先不要相信。\n熱身的時候，往他反拍打三顆看看，再決定要不要一直打那邊。\n\n你答對幾關？第四關有對的留言，我要認識你。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三扇門，一人說一句話。\n只有一句是真的，獎盃在誰後面？🚪🏆\n\n一共五關，話越來越少，越來越難想。\n來不及就按住螢幕，慢慢想沒關係。\n\n小提示：先假設獎盃在 1 號，數數看有幾句是真的。\n剛好一句，就是它。不是，就換下一扇。\n\n（最後一關對不起，我們也不知道裡面有人。）\n\n打球也一樣。\n對手說「我反拍很爛」，先不要相信。\n熱身的時候，往他反拍打三顆看看，再決定要不要一直打那邊。\n\n你答對幾關？第四關有對的留言，我要認識你。\n\nThree doors, three statements, and only one is true. Where's the trophy? 🚪 Tip: pretend it's behind door 1 and count how many statements are true. Exactly one? That's it. In tennis, don't believe \"my backhand is terrible\" either. Hit three balls there first. How many did you solve?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "三扇門，一人說一句話，只有一句是真的。\n獎盃在哪一扇門？\n\n五關，越來越難。\n第四關答對的人，我想認識你。\n\n打球也是，對手說「我反拍很爛」，先打三顆看看再相信。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -384,5 +395,10 @@
    "先打他的反拍看看",
    "tennis.com〈Tip: Use your warm-up wisely〉：熱身時往中間打，看他用正拍還是反拍；TennisOne〈Identifying Your Opponent's Weaknesses〉：覺得他反拍弱，就往反拍打一顆，看他是不是繞過去用正拍；「三顆」是方便記的數字"
   ]
- ]
+ ],
+ "zh": "19f3add83d940f3e5638041ae8d2233d4e400437",
+ "en": {
+  "title": "One truth, two lies. Where's the trophy?",
+  "ig": "Three doors, three statements, and only one is true. Where's the trophy? 🚪 Tip: pretend it's behind door 1 and count how many statements are true. Exactly one? That's it. In tennis, don't believe \"my backhand is terrible\" either. Hit three balls there first. How many did you solve?"
+ }
 }
