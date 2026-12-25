@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Just watch the fans. Where's the ball?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他們看哪，球就在哪。",
-   "y": null
+   "y": null,
+   "en": "Where they look, that's where the ball is."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "咦，在看什麼？",
-   "y": null
+   "y": null,
+   "en": "Huh? What are they looking at?"
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 2,
    "text": "……看你。",
-   "y": null
+   "y": null,
+   "en": "…You."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "雙打網前，別回頭。",
-   "y": null
+   "y": null,
+   "en": "At the net in doubles, don't look back."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.75,
    "words": 9,
    "text": "對面往哪跑，球就去哪。",
-   "y": null
+   "y": null,
+   "en": "The ball goes where your opponents run."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不要回頭，看對面。",
-   "y": null
+   "y": null,
+   "en": "Don't turn around. Watch the other side."
   }
  ],
  "labels": [
@@ -221,7 +228,7 @@
    42.5
   ]
  ],
- "ig": "球場打了馬賽克，你只看得到觀眾的後腦勺。\n他們看哪邊，球就在哪邊。\n\n你選左邊、中間、右邊還是上面？先選好，再看答案。\n小心，後面幾關有人在分心。\n\n打雙打也一樣：你站在網前，搭檔在你後面打球，你看不到。\n這時候不要回頭，看對面兩個人往哪邊動，就知道球要去哪。\n回頭看的那一秒，球就打到你了。\n\n你是第幾關看錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球場打了馬賽克，你只看得到觀眾的後腦勺。\n他們看哪邊，球就在哪邊。\n\n你選左邊、中間、右邊還是上面？先選好，再看答案。\n小心，後面幾關有人在分心。\n\n打雙打也一樣：你站在網前，搭檔在你後面打球，你看不到。\n這時候不要回頭，看對面兩個人往哪邊動，就知道球要去哪。\n回頭看的那一秒，球就打到你了。\n\n你是第幾關看錯的？\n\nThe court is blurred out, and all you can see is the back of their heads 👀 Where they look, that's where the ball is. Careful, some of them get distracted. When you're at the net in doubles, do the same: don't turn around, just watch where your opponents move. Which level fooled you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "球場打了馬賽克，只看得到觀眾的後腦勺。\n他們看哪邊，球就在哪邊。\n\n雙打站網前也一樣：不要回頭，看對面。\n\n你是第幾關看錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -236,5 +243,10 @@
    "對面往哪跑，球就去哪",
    "同上，看對面的動作和眼神來判斷；是教學講法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "517764d8c41a9c37d0d71c4878322ca909ddb927",
+ "en": {
+  "title": "Just watch the fans. Where's the ball?",
+  "ig": "The court is blurred out, and all you can see is the back of their heads 👀 Where they look, that's where the ball is. Careful, some of them get distracted. When you're at the net in doubles, do the same: don't turn around, just watch where your opponents move. Which level fooled you?"
+ }
 }
