@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Who broke the window? You have 10 seconds"
   },
   {
    "t": [
@@ -89,7 +90,8 @@
    "need": 2.5,
    "words": 8,
    "text": "里長家的玻璃，破了。",
-   "y": null
+   "y": null,
+   "en": "Someone broke the chief's window."
   },
   {
    "t": [
@@ -100,7 +102,8 @@
    "need": 2.25,
    "words": 7,
    "text": "玻璃，碎在屋子裡。",
-   "y": null
+   "y": null,
+   "en": "The glass fell inside."
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球，停在桌子左邊。",
-   "y": null
+   "y": null,
+   "en": "The ball stopped on the left."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「我在熱身。」",
-   "y": null
+   "y": null,
+   "en": "\"I was warming up.\""
   },
   {
    "t": [
@@ -133,7 +138,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「我在站崗。」",
-   "y": null
+   "y": null,
+   "en": "\"I was on guard.\""
   },
   {
    "t": [
@@ -144,7 +150,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「我在調音。」",
-   "y": null
+   "y": null,
+   "en": "\"I was tuning up.\""
   },
   {
    "t": [
@@ -155,7 +162,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「我在開會。」",
-   "y": null
+   "y": null,
+   "en": "\"I was in a meeting.\""
   },
   {
    "t": [
@@ -166,7 +174,8 @@
    "need": 1.8,
    "words": 5,
    "text": "十秒，誰打的？",
-   "y": null
+   "y": null,
+   "en": "Ten seconds. Who did it?"
   },
   {
    "t": [
@@ -177,7 +186,8 @@
    "need": 2.0,
    "words": 6,
    "text": "從球，穿過破洞，",
-   "y": null
+   "y": null,
+   "en": "From the ball, through the hole,"
   },
   {
    "t": [
@@ -188,7 +198,8 @@
    "need": 2.0,
    "words": 6,
    "text": "往回，畫一條線。",
-   "y": null
+   "y": null,
+   "en": "draw a line back."
   },
   {
    "t": [
@@ -199,7 +210,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球從哪來，看角度。",
-   "y": null
+   "y": null,
+   "en": "The angle shows where it came from."
   },
   {
    "t": [
@@ -210,7 +222,8 @@
    "need": 2.5,
    "words": 8,
    "text": "拍面朝哪，球就去哪。",
-   "y": null
+   "y": null,
+   "en": "The ball goes where the strings face."
   },
   {
    "t": [
@@ -221,7 +234,8 @@
    "need": 1.8,
    "words": 3,
    "text": "「不是我。」",
-   "y": null
+   "y": null,
+   "en": "\"It wasn't me.\""
   },
   {
    "t": [
@@ -232,7 +246,8 @@
    "need": 1.8,
    "words": 3,
    "text": "「是梯子。」",
-   "y": null
+   "y": null,
+   "en": "\"It was the ladder.\""
   }
  ],
  "labels": [
@@ -378,7 +393,7 @@
    58.42
   ]
  ],
- "ig": "里長家的玻璃破了，四個人都說不是我。\n給你十秒，A、B、C、D，是誰？\n\n線索都在畫面裡：\n玻璃碎在屋子裡，所以球是從外面飛進去的。\n球停在桌子左邊，所以是從右邊打過來的。\n兩個人的球少一顆，可是有一顆在垃圾桶的頭上。\n\n從球穿過破洞，往回畫一條線，就會指到人。\n\n打球也一樣，球從哪裡來，看角度就知道。\n對面打到球的時候，拍面朝哪，球就去哪。\n\n至於那條線的後面還有誰……你有看到嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "里長家的玻璃破了，四個人都說不是我。\n給你十秒，A、B、C、D，是誰？\n\n線索都在畫面裡：\n玻璃碎在屋子裡，所以球是從外面飛進去的。\n球停在桌子左邊，所以是從右邊打過來的。\n兩個人的球少一顆，可是有一顆在垃圾桶的頭上。\n\n從球穿過破洞，往回畫一條線，就會指到人。\n\n打球也一樣，球從哪裡來，看角度就知道。\n對面打到球的時候，拍面朝哪，球就去哪。\n\n至於那條線的後面還有誰……你有看到嗎？\n\nFour suspects and one broken window. Follow the line from the ball back through the hole. Then look at who's standing behind it 🔍\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "里長家的玻璃破了，四個人都說不是我。\n\n給你十秒，線索都在畫面裡。\n玻璃碎在哪？球停在哪？誰的球少一顆？\n\n你猜 A、B、C 還是 D？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -393,5 +408,9 @@
    "拍面朝哪，球就去哪",
    "Human Kinetics《Coaching Basic Tennis Skills》：擊球時拍面朝左球往左、朝右球往右；Knudson 等（PMC2577482）：揮得越快，球離開拍面的方向越接近垂直拍面。來球角度也會影響，影片只講重點"
   ]
- ]
+ ],
+ "en": {
+  "title": "Who broke the window? You have 10 seconds",
+  "ig": "Four suspects and one broken window. Follow the line from the ball back through the hole. Then look at who's standing behind it 🔍"
+ }
 }
