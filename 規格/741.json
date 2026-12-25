@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You cut, your brother picks. Is it even?"
   },
   {
    "t": [
@@ -89,7 +90,8 @@
    "need": 2.5,
    "words": 8,
    "text": "刀子在正中間，按住。",
-   "y": null
+   "y": null,
+   "en": "Press when the knife's in the middle."
   },
   {
    "t": [
@@ -114,7 +116,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "Mine's smaller."
   },
   {
    "t": [
@@ -139,7 +142,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "Now mine's smaller."
   },
   {
    "t": [
@@ -186,7 +190,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "What about mine?"
   },
   {
    "t": [
@@ -200,7 +205,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "Not sweet."
   },
   {
    "t": [
@@ -225,7 +231,8 @@
    "y": [
     36,
     136
-   ]
+   ],
+   "en": "…You cut my bangs."
   },
   {
    "t": [
@@ -236,7 +243,8 @@
    "need": 3.5,
    "words": 12,
    "text": "職業選手發球，左右差十公分。",
-   "y": null
+   "y": null,
+   "en": "Pro serves drift 10 cm side to side,"
   },
   {
    "t": [
@@ -247,7 +255,8 @@
    "need": 2.75,
    "words": 9,
    "text": "但高度只差三公分半。",
-   "y": null
+   "y": null,
+   "en": "but only 3.5 cm in height."
   },
   {
    "t": [
@@ -258,7 +267,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先把高度拋準。",
-   "y": null
+   "y": null,
+   "en": "So get your toss height right first."
   },
   {
    "t": [
@@ -269,7 +279,8 @@
    "need": 2.0,
    "words": 6,
    "text": "老闆把字改了。",
-   "y": null
+   "y": null,
+   "en": "New sign: \"Not sweet? Money back.\""
   },
   {
    "t": [
@@ -280,7 +291,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你切成幾比幾？",
-   "y": null
+   "y": null,
+   "en": "How did you cut it?"
   }
  ],
  "labels": [
@@ -382,7 +394,7 @@
    55.25
   ]
  ],
- "ig": "西瓜切到正中間，你按得到嗎？🍉\n\n玩法：刀子剛好在正中間那一格，按住螢幕。\n畫面停在哪一格，下面就是你切成幾比幾。\n\n第一關 西瓜\n第二關 鳳梨\n第三關 火龍果\n第四關 會滾的柳丁\n最後一關 老闆\n\n每次刀子晃過去，剛好一半的只有一格。第一關早一格、晚一格，就差 9%。\n\n那發球要不要這麼準？有人量過 8 位職業女選手：打到球的那一下，球的位置左右會差大約 10 公分，高度只差 3.5 公分。\n所以練拋球先練高度：每次都在同一個高度打到，左右差一點沒關係。\n\n（招牌本來寫「不甜砍我頭」。）\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #西瓜",
+ "ig": "西瓜切到正中間，你按得到嗎？🍉\n\n玩法：刀子剛好在正中間那一格，按住螢幕。\n畫面停在哪一格，下面就是你切成幾比幾。\n\n第一關 西瓜\n第二關 鳳梨\n第三關 火龍果\n第四關 會滾的柳丁\n最後一關 老闆\n\n每次刀子晃過去，剛好一半的只有一格。第一關早一格、晚一格，就差 9%。\n\n那發球要不要這麼準？有人量過 8 位職業女選手：打到球的那一下，球的位置左右會差大約 10 公分，高度只差 3.5 公分。\n所以練拋球先練高度：每次都在同一個高度打到，左右差一點沒關係。\n\n（招牌本來寫「不甜砍我頭」。）\n\nYou cut, your brother picks. Can you split it right down the middle? 🍉 Press when the knife is dead center. (The old sign said \"Not sweet? Chop my head off.\" It has been updated.)\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #西瓜",
  "threads": "西瓜切到正中間，按！\n\n刀子剛好在中間那一格，點一下畫面讓它停。\n下面的數字就是你切成幾比幾。\n\n最後一關不是水果。\n\n你切成幾比幾？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -401,5 +413,10 @@
    "不甜砍我頭",
    "劇情"
   ]
- ]
+ ],
+ "zh": "a2f2865b836eb3a80e6496855f934aa8dae50030",
+ "en": {
+  "title": "You cut, your brother picks. Is it even?",
+  "ig": "You cut, your brother picks. Can you split it right down the middle? 🍉 Press when the knife is dead center. (The old sign said \"Not sweet? Chop my head off.\" It has been updated.)"
+ }
 }
