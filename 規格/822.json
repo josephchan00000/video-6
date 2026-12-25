@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "12 balls are hidden in this room"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.75,
    "words": 9,
    "text": "房間裡，藏了十二顆球。",
-   "y": null
+   "y": null,
+   "en": "There are 12 balls hidden in this room."
   },
   {
    "t": [
@@ -80,7 +82,8 @@
    "need": 1.8,
    "words": 5,
    "text": "三十秒，開始。",
-   "y": null
+   "y": null,
+   "en": "Thirty seconds. Go."
   },
   {
    "t": [
@@ -94,7 +97,8 @@
    "y": [
     369,
     454
-   ]
+   ],
+   "en": "Fifteen seconds left."
   },
   {
    "t": [
@@ -105,7 +109,8 @@
    "need": 1.8,
    "words": 3,
    "text": "時間到。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -119,7 +124,8 @@
    "y": [
     275,
     388
-   ]
+   ],
+   "en": "Pick up balls with a lunge."
   },
   {
    "t": [
@@ -130,7 +136,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一次一顆，腿就練到了。",
-   "y": null
+   "y": null,
+   "en": "One ball at a time trains your legs."
   },
   {
    "t": [
@@ -141,7 +148,8 @@
    "need": 2.5,
    "words": 8,
    "text": "「第十三顆，我吃掉了。」",
-   "y": null
+   "y": null,
+   "en": "\"There was a 13th. I ate it.\""
   }
  ],
  "labels": [
@@ -472,7 +480,7 @@
    59.79
   ]
  ],
- "ig": "這個房間裡，藏了十二顆球 🎾\n\n三十秒，全部找出來。\n（放大不算作弊，暫停算。）\n\n3 顆：業餘\n6 顆：校隊\n9 顆：職業\n11 顆：冠軍\n12 顆：外星人\n\n大部分的人都少一顆，那一顆離你最近。\n還有，看完最後一句，請從頭再看一次。\n\n打完球要撿球，也可以順便練：\n往前跨一大步、蹲低、撿一顆，起來換腳。\n一次一顆，一籃撿完，腿就練到了。膝蓋會痛就不要蹲那麼低。\n\n你找到幾顆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這個房間裡，藏了十二顆球 🎾\n\n三十秒，全部找出來。\n（放大不算作弊，暫停算。）\n\n3 顆：業餘\n6 顆：校隊\n9 顆：職業\n11 顆：冠軍\n12 顆：外星人\n\n大部分的人都少一顆，那一顆離你最近。\n還有，看完最後一句，請從頭再看一次。\n\n打完球要撿球，也可以順便練：\n往前跨一大步、蹲低、撿一顆，起來換腳。\n一次一顆，一籃撿完，腿就練到了。膝蓋會痛就不要蹲那麼低。\n\n你找到幾顆？\n\n12 balls, 30 seconds 🎾 Most people miss one, and it's the closest one to you. When you've seen the last line, watch the start again.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這個房間裡，藏了十二顆球。三十秒，全部找出來。\n\n大部分的人都少一顆，那一顆離你最近。\n\n你找到幾顆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -491,5 +499,10 @@
    "膝蓋會痛",
    "小建議，不是治療：蹲淺一點或用撿球籃"
   ]
- ]
+ ],
+ "zh": "c18796c6884972f0d1101e51a907cbad2289065f",
+ "en": {
+  "title": "12 balls are hidden in this room",
+  "ig": "12 balls, 30 seconds 🎾 Most people miss one, and it's the closest one to you. When you've seen the last line, watch the start again."
+ }
 }

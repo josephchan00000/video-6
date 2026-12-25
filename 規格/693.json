@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Crooked stamp, start over. Can you do it?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "蓋在正中間，就按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when the stamp is dead center."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，慢的。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，快的。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，會動。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -129,7 +134,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，兩個。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -140,7 +146,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一關，額頭。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -151,7 +158,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這些，都是按歪的。",
-   "y": null
+   "y": null,
+   "en": "These were all crooked."
   },
   {
    "t": [
@@ -162,7 +170,8 @@
    "need": 1.8,
    "words": 4,
    "text": "越急，越歪。",
-   "y": null
+   "y": null,
+   "en": "Rushing makes it crooked."
   },
   {
    "t": [
@@ -176,7 +185,8 @@
    "y": [
     271,
     384
-   ]
+   ],
+   "en": "Before you serve, pause for a second."
   },
   {
    "t": [
@@ -187,7 +197,8 @@
    "need": 1.8,
    "words": 5,
    "text": "這張蓋歪了。",
-   "y": null
+   "y": null,
+   "en": "This one is crooked."
   },
   {
    "t": [
@@ -198,7 +209,8 @@
    "need": 1.8,
    "words": 5,
    "text": "請重新排隊。",
-   "y": null
+   "y": null,
+   "en": "Back of the line, please."
   }
  ],
  "labels": [
@@ -446,7 +458,7 @@
    49.96
   ]
  ],
- "ig": "印章蓋在格子正中間那一格，按住螢幕。📮\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：慢慢晃、越來越快、格子也在動、兩個章一起。\n最後一關，蓋在他的額頭上。\n\n越急，越容易歪。\n發球也一樣：站好，先停一秒，再拋球。每一次都用一樣的順序開始，緊張的時候比較不會亂。\n\n你按到幾分？傳給看到歪的會受不了的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "印章蓋在格子正中間那一格，按住螢幕。📮\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：慢慢晃、越來越快、格子也在動、兩個章一起。\n最後一關，蓋在他的額頭上。\n\n越急，越容易歪。\n發球也一樣：站好，先停一秒，再拋球。每一次都用一樣的順序開始，緊張的時候比較不會亂。\n\n你按到幾分？傳給看到歪的會受不了的朋友。\n\nHold the screen when the stamp is dead center 📮 The more you rush, the more crooked it gets. Same with your serve: stand still, pause a second, then toss.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "印章蓋在正中間那一格，按住螢幕📮\n\n五關，最後一關蓋在他的額頭上。\n越急越歪。發球前也一樣，先停一秒再拋球。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -465,5 +477,10 @@
    "櫃檯、蓋在額頭上",
    "劇情"
   ]
- ]
+ ],
+ "zh": "8c35e4115f3e0ac14bca67515a7c604c3a62ec2b",
+ "en": {
+  "title": "Crooked stamp, start over. Can you do it?",
+  "ig": "Hold the screen when the stamp is dead center 📮 The more you rush, the more crooked it gets. Same with your serve: stand still, pause a second, then toss."
+ }
 }
