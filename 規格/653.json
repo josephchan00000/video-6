@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Other escalator. Who has a racket?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他們只經過一次。",
-   "y": null
+   "y": null,
+   "en": "They only go by once."
   },
   {
    "t": [
@@ -107,7 +109,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰拿著球拍？",
-   "y": null
+   "y": null,
+   "en": "Who's holding a racket?"
   },
   {
    "t": [
@@ -129,7 +132,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰拿著球拍？",
-   "y": null
+   "y": null,
+   "en": "Who's holding a racket?"
   },
   {
    "t": [
@@ -151,7 +155,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰拿著球拍？",
-   "y": null
+   "y": null,
+   "en": "Who's holding a racket?"
   },
   {
    "t": [
@@ -173,7 +178,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰拿著球拍？",
-   "y": null
+   "y": null,
+   "en": "Who's holding a racket?"
   },
   {
    "t": [
@@ -195,7 +201,8 @@
    "need": 1.8,
    "words": 5,
    "text": "誰拿著球拍？",
-   "y": null
+   "y": null,
+   "en": "Who's holding a racket?"
   },
   {
    "t": [
@@ -206,7 +213,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一個一個追，會跟丟。",
-   "y": null
+   "y": null,
+   "en": "Chase them one by one, and you lose track."
   },
   {
    "t": [
@@ -217,7 +225,8 @@
    "need": 2.5,
    "words": 8,
    "text": "停在一點，等他們來。",
-   "y": null
+   "y": null,
+   "en": "Pick one spot and let them come to you."
   },
   {
    "t": [
@@ -228,7 +237,8 @@
    "need": 2.0,
    "words": 6,
    "text": "接發球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same when you return a serve."
   },
   {
    "t": [
@@ -239,7 +249,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先看球離手的地方。",
-   "y": null
+   "y": null,
+   "en": "Watch where the ball leaves the hand."
   },
   {
    "t": [
@@ -250,7 +261,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他想去頂樓打球。",
-   "y": null
+   "y": null,
+   "en": "He wanted to play on the rooftop."
   },
   {
    "t": [
@@ -261,7 +273,8 @@
    "need": 3.0,
    "words": 10,
    "text": "他一直往下，因為走錯邊。",
-   "y": null
+   "y": null,
+   "en": "But he took the wrong escalator."
   }
  ],
  "labels": [
@@ -473,7 +486,7 @@
    40.42
   ]
  ],
- "ig": "你往上，他們往下。每個人只經過一次。🛍️\n\n誰拿著球拍？先選好，再看答案。\n\n一共五關：三個人、五個人、七個人、八個人，最後一關十個人。\n第四關有人拿平底鍋，第五關有人把球拍藏在背後。\n\n會跟丟，多半是因為眼睛一個一個追。\n換一個方法：眼睛停在他們都會經過的那一點，等他們自己走進來。\n\n接發球也一樣。球還在對手手上的時候，眼睛先到球要離手的地方等，球一出來你就看得到。\n\n今天就能練：坐車的時候，盯住窗外一根柱子，數經過幾台紅色的車。\n\n你是第幾關看錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "你往上，他們往下。每個人只經過一次。🛍️\n\n誰拿著球拍？先選好，再看答案。\n\n一共五關：三個人、五個人、七個人、八個人，最後一關十個人。\n第四關有人拿平底鍋，第五關有人把球拍藏在背後。\n\n會跟丟，多半是因為眼睛一個一個追。\n換一個方法：眼睛停在他們都會經過的那一點，等他們自己走進來。\n\n接發球也一樣。球還在對手手上的時候，眼睛先到球要離手的地方等，球一出來你就看得到。\n\n今天就能練：坐車的時候，盯住窗外一根柱子，數經過幾台紅色的車。\n\n你是第幾關看錯的？\n\nYou go up, they go down. Who's holding a racket? 🛍️ One of them has a frying pan, and one hides it behind his back. Don't chase them one by one. Keep your eyes on one spot and let them come to you. It works for returning serves, too. Which level fooled you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🛍️\n\n你往上，他們往下，每個人只經過一次。\n誰拿著球拍？最後一關有十個人。\n\n不要一個一個追，眼睛停在一點，等他們來。\n接發球也一樣：先看球離手的地方。\n\n你是第幾關看錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -492,5 +505,10 @@
    "衛生紙走錯邊的電扶梯",
    "劇情"
   ]
- ]
+ ],
+ "zh": "04bf2e119c2553ee7503e783f7c50af9261ee988",
+ "en": {
+  "title": "Other escalator. Who has a racket?",
+  "ig": "You go up, they go down. Who's holding a racket? 🛍️ One of them has a frying pan, and one hides it behind his back. Don't chase them one by one. Keep your eyes on one spot and let them come to you. It works for returning serves, too. Which level fooled you?"
+ }
 }

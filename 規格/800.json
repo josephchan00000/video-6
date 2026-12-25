@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The boat holds one. How do they cross?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "船一次只能載一個。",
-   "y": null
+   "y": null,
+   "en": "The boat takes only one at a time."
   },
   {
    "t": [
@@ -75,7 +77,8 @@
    "y": [
     392,
     483
-   ]
+   ],
+   "en": "Wolf eats goose. Goose eats cucumber."
   },
   {
    "t": [
@@ -86,7 +89,8 @@
    "need": 2.0,
    "words": 6,
    "text": "再把鵝，載回來！",
-   "y": null
+   "y": null,
+   "en": "Bring the goose back!"
   },
   {
    "t": [
@@ -108,7 +112,8 @@
    "need": 2.75,
    "words": 9,
    "text": "船只載得動 100 公斤。",
-   "y": null
+   "y": null,
+   "en": "The boat only holds 100 kilos."
   },
   {
    "t": [
@@ -119,7 +124,8 @@
    "need": 2.5,
    "words": 8,
    "text": "小孩先去，一個回來。",
-   "y": null
+   "y": null,
+   "en": "Kids go first. One comes back."
   },
   {
    "t": [
@@ -141,7 +147,8 @@
    "need": 2.75,
    "words": 9,
    "text": "船破了，再開三趟就沉。",
-   "y": null
+   "y": null,
+   "en": "It's leaking. Three trips, and it sinks."
   },
   {
    "t": [
@@ -152,7 +159,8 @@
    "need": 2.0,
    "words": 6,
    "text": "狼跟黃瓜，先走。",
-   "y": null
+   "y": null,
+   "en": "Wolf and cucumber go first."
   },
   {
    "t": [
@@ -163,7 +171,8 @@
    "need": 2.5,
    "words": 8,
    "text": "被拉到場外怎麼辦？",
-   "y": null
+   "y": null,
+   "en": "Pulled off the court?"
   },
   {
    "t": [
@@ -174,7 +183,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先打高、打深，退回來。",
-   "y": null
+   "y": null,
+   "en": "Hit it high and deep, then get back."
   },
   {
    "t": [
@@ -185,7 +195,8 @@
    "need": 2.0,
    "words": 6,
    "text": "站好了，再進攻。",
-   "y": null
+   "y": null,
+   "en": "Get set first. Then attack."
   },
   {
    "t": [
@@ -196,7 +207,8 @@
    "need": 2.75,
    "words": 9,
    "text": "小黃瓜自己游過去了。",
-   "y": null
+   "y": null,
+   "en": "The cucumber swam across by himself."
   }
  ],
  "labels": [
@@ -374,7 +386,7 @@
    53.38
   ]
  ],
- "ig": "一艘船，一次只能載一個🚣\n狼人會吃鵝，鵝會吃小黃瓜，沒人看著就會出事。\n怎麼把大家都載過河？\n\n很多人卡在同一步：\n要把已經載過去的，再載回來。\n\n一共三題，第三題的船會沉。\n來不及就按住螢幕慢慢想。\n\n打球也是。\n被拉到場外的時候，不要急著打致勝球。\n先打高、打深，換到時間，退回中間，站好了再進攻。\n退一步不是輸，是等一下比較好打。\n\n你卡在哪一題？第幾步？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一艘船，一次只能載一個🚣\n狼人會吃鵝，鵝會吃小黃瓜，沒人看著就會出事。\n怎麼把大家都載過河？\n\n很多人卡在同一步：\n要把已經載過去的，再載回來。\n\n一共三題，第三題的船會沉。\n來不及就按住螢幕慢慢想。\n\n打球也是。\n被拉到場外的時候，不要急著打致勝球。\n先打高、打深，換到時間，退回中間，站好了再進攻。\n退一步不是輸，是等一下比較好打。\n\n你卡在哪一題？第幾步？\n\nOne boat, one passenger at a time 🚣 The wolf eats the goose, and the goose eats the cucumber. The trick is to bring someone back. Tennis works like that, too: when you're pulled off the court, go high and deep, get back, and then attack. Which puzzle got you stuck?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "船一次只能載一個。\n狼人會吃鵝，鵝會吃小黃瓜。\n怎麼全部過河？\n\n關鍵是中間有一步要「載回來」。\n\n打球被拉到場外也是，先打高打深，退回來站好，再進攻。\n\n（最後小黃瓜自己游過去了。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -385,5 +397,10 @@
    "被拉到場外，先打高打深",
    "tennis.com〈Starting the point on defense〉：被拉開時往中間打高（過網約 3 公尺）又打深，才有時間跑回來，直接打致勝球風險高；active.com〈4 Game-Changing Defensive Tips〉也是同樣的建議"
   ]
- ]
+ ],
+ "zh": "735ebfa48554ed57b9d42a9419f22a656c75672e",
+ "en": {
+  "title": "The boat holds one. How do they cross?",
+  "ig": "One boat, one passenger at a time 🚣 The wolf eats the goose, and the goose eats the cucumber. The trick is to bring someone back. Tennis works like that, too: when you're pulled off the court, go high and deep, get back, and then attack. Which puzzle got you stuck?"
+ }
 }
