@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This drumstick has no brakes. Stop him!"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 3.5,
    "words": 12,
    "text": "看準鞋尖碰到白線，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold when his toes touch the white line."
   },
   {
    "t": [
@@ -84,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "你不按，他就撞過來。",
-   "y": null
+   "y": null,
+   "en": "If you don't, he runs into you."
   },
   {
    "t": [
@@ -150,7 +153,8 @@
    "need": 1.8,
    "words": 4,
    "text": "人停住了。",
-   "y": null
+   "y": null,
+   "en": "He stopped."
   },
   {
    "t": [
@@ -161,7 +165,8 @@
    "need": 1.8,
    "words": 4,
    "text": "鞋子沒有。",
-   "y": null
+   "y": null,
+   "en": "His shoes didn't."
   },
   {
    "t": [
@@ -172,7 +177,8 @@
    "need": 3.5,
    "words": 12,
    "text": "看到才按，已經晚了 0.2 秒。",
-   "y": null
+   "y": null,
+   "en": "Wait till you see it and you're 0.2 s late."
   },
   {
    "t": [
@@ -183,7 +189,8 @@
    "need": 3.25,
    "words": 11,
    "text": "打球也是，球還沒到就要動。",
-   "y": null
+   "y": null,
+   "en": "In tennis too, move before it gets there."
   }
  ],
  "labels": [
@@ -342,7 +349,7 @@
    41.75
   ]
  ],
- "ig": "這隻雞腿沒有煞車🍗💨\n你的手指，就是他的煞車。\n\n玩法：\n1. 看準鞋尖碰到白線那一格\n2. 按住螢幕\n3. 畫面停在哪一格，上面就寫你幾分\n\n100 分只有一格，早一格、晚一格都扣 8 分。\n一共五關，每關兩次。最後一關他會假裝停下來。\n\n小祕訣：看到才按，一定來不及。人從看到到按下去，大約要 0.2 秒，在這裡就是 58 分。\n要提早。打球也一樣，球還沒到，腳就要先動。\n\n截圖給朋友看，你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "這隻雞腿沒有煞車🍗💨\n你的手指，就是他的煞車。\n\n玩法：\n1. 看準鞋尖碰到白線那一格\n2. 按住螢幕\n3. 畫面停在哪一格，上面就寫你幾分\n\n100 分只有一格，早一格、晚一格都扣 8 分。\n一共五關，每關兩次。最後一關他會假裝停下來。\n\n小祕訣：看到才按，一定來不及。人從看到到按下去，大約要 0.2 秒，在這裡就是 58 分。\n要提早。打球也一樣，球還沒到，腳就要先動。\n\n截圖給朋友看，你最高幾分？\n\nThis drumstick has no brakes, so your finger is the brake 🍗 Hold the screen when his toes touch the white line. Wait till you see it and you're already 0.2 seconds late.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "玩一下：這隻雞腿沒有煞車，你來幫他按。\n\n鞋尖碰到白線的那一格，點一下畫面讓他停。\n停在哪一格，上面就寫你幾分。\n100 分只有一格。\n\n五關，最後一關他會假裝停下來。\n\n（他最後自己停住了。他的鞋子沒有，鞋子拿了金牌。）\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -361,5 +368,10 @@
    "球還沒到就要動",
    "同上，反應時間；和分腿墊步的道理一樣：對手打到球的時候就要準備好（ITF、USTA 的教法）"
   ]
- ]
+ ],
+ "zh": "e47b8cc9bb8b56e9c14286580c5834497edf02de",
+ "en": {
+  "title": "This drumstick has no brakes. Stop him!",
+  "ig": "This drumstick has no brakes, so your finger is the brake 🍗 Hold the screen when his toes touch the white line. Wait till you see it and you're already 0.2 seconds late."
+ }
 }

@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Drop it in water. Float or sink?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "丟進水裡，浮還是沉？",
-   "y": null
+   "y": null,
+   "en": "In the water: float or sink?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "先猜，再看。",
-   "y": null
+   "y": null,
+   "en": "Guess first, then watch."
   },
   {
    "t": [
@@ -106,7 +109,8 @@
    "y": [
     905,
     1018
-   ]
+   ],
+   "en": "A tennis ball"
   },
   {
    "t": [
@@ -161,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "網球裡面，是空的。",
-   "y": null
+   "y": null,
+   "en": "A tennis ball is hollow."
   },
   {
    "t": [
@@ -175,7 +180,8 @@
    "y": [
     590,
     677
-   ]
+   ],
+   "en": "Air pressure makes it bounce."
   },
   {
    "t": [
@@ -186,7 +192,8 @@
    "need": 2.5,
    "words": 8,
    "text": "開罐放久，氣會跑掉。",
-   "y": null
+   "y": null,
+   "en": "Once the can's open, the air leaks out."
   },
   {
    "t": [
@@ -197,7 +204,8 @@
    "need": 2.25,
    "words": 7,
    "text": "不彈了，就換一顆。",
-   "y": null
+   "y": null,
+   "en": "No bounce left? Get a new one."
   },
   {
    "t": [
@@ -208,7 +216,8 @@
    "need": 2.75,
    "words": 9,
    "text": "評審自己，也浮起來了。",
-   "y": null
+   "y": null,
+   "en": "Turns out the judge floats too."
   }
  ],
  "labels": [
@@ -448,7 +457,7 @@
    49.58
   ]
  ],
- "ig": "丟進水裡，會浮還是會沉？先猜再看。\n\n1. 網球\n2. 有皮的橘子\n3. 剝了皮的橘子\n4. 一顆蛋，清水還是鹽水會浮？\n5. 4.5 公斤的保齡球\n\n最後一題，很多人不相信。\n保齡球不管多重，大小都一樣，輕的那幾顆比水還輕，所以會浮。\n\n網球會浮，是因為裡面是空的，而且裝了比外面大的氣壓，才彈得起來。\n罐子一打開，氣就慢慢跑掉。放久了不彈，不是你變弱，是球老了，換一顆。\n（舉到頭頂放手，新的球大約彈到腰。差很多，就可以換了。）\n\n你對了幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "丟進水裡，會浮還是會沉？先猜再看。\n\n1. 網球\n2. 有皮的橘子\n3. 剝了皮的橘子\n4. 一顆蛋，清水還是鹽水會浮？\n5. 4.5 公斤的保齡球\n\n最後一題，很多人不相信。\n保齡球不管多重，大小都一樣，輕的那幾顆比水還輕，所以會浮。\n\n網球會浮，是因為裡面是空的，而且裝了比外面大的氣壓，才彈得起來。\n罐子一打開，氣就慢慢跑掉。放久了不彈，不是你變弱，是球老了，換一顆。\n（舉到頭頂放手，新的球大約彈到腰。差很多，就可以換了。）\n\n你對了幾題？\n\nFloat or sink? A tennis ball, an orange with and without its peel, an egg in fresh or salt water, and a 4.5 kg bowling ball 🎳 The last one surprises almost everyone.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "丟進水裡，會浮還是會沉？\n\n網球、有皮的橘子、剝皮的橘子、一顆蛋、4.5 公斤的保齡球。\n先猜再看。\n\n（最後評審自己掉進去了。他會浮。）\n\n你錯哪一題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -479,5 +488,10 @@
    "浮多高",
    "程式用真的密度算（球泡在水裡的比例 ＝ 密度比），誤差 3% 以內"
   ]
- ]
+ ],
+ "zh": "e47b8cc9bb8b56e9c14286580c5834497edf02de",
+ "en": {
+  "title": "Drop it in water. Float or sink?",
+  "ig": "Float or sink? A tennis ball, an orange with and without its peel, an egg in fresh or salt water, and a 4.5 kg bowling ball 🎳 The last one surprises almost everyone."
+ }
 }

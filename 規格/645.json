@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three cups. Where's the ball?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 1.8,
    "words": 5,
    "text": "盯住那顆球。",
-   "y": null
+   "y": null,
+   "en": "Watch the ball."
   },
   {
    "t": [
@@ -151,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "……在他鼻子上。",
-   "y": null
+   "y": null,
+   "en": "…It's on his nose."
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盯住杯子，別看手。",
-   "y": null
+   "y": null,
+   "en": "Watch the cup, not the hands."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 2.0,
    "words": 6,
    "text": "接發球也一樣，",
-   "y": null
+   "y": null,
+   "en": "Same when you return a serve:"
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盯住拋起來的球。",
-   "y": null
+   "y": null,
+   "en": "keep your eyes on the toss."
   }
  ],
  "labels": [
@@ -270,7 +276,7 @@
    48.0
   ]
  ],
- "ig": "三個杯子換來換去，球在哪一杯？\n\n三次、五次、八次、十二次。\n最後一關，球根本不在杯子裡。\n它一直都在畫面上，你有看到嗎？\n\n盯住裝球的那個杯子就好，不要看手。\n接發球也一樣，盯住拋起來的那顆球。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三個杯子換來換去，球在哪一杯？\n\n三次、五次、八次、十二次。\n最後一關，球根本不在杯子裡。\n它一直都在畫面上，你有看到嗎？\n\n盯住裝球的那個杯子就好，不要看手。\n接發球也一樣，盯住拋起來的那顆球。\n\n你是第幾關跟丟的？\n\nThree cups, one ball. 3 swaps, then 5, 8 and 12. In the last round the ball isn't under any cup, and it's been on screen the whole time 👀 Watch the cup, not the hands.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "三個杯子換來換去，球在哪一杯？最後一關，球一直都在畫面上，只是沒人看到。\n\n你是第幾關跟丟的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -281,5 +287,10 @@
    "接發球時，拋球那一段是猜發球的重要線索",
    "Rosker & Majcen Rosker 2021，Frontiers in Psychology 12:689378（引 Jackson & Mogan 2007、Mecheri 等 2019）"
   ]
- ]
+ ],
+ "zh": "e47b8cc9bb8b56e9c14286580c5834497edf02de",
+ "en": {
+  "title": "Three cups. Where's the ball?",
+  "ig": "Three cups, one ball. 3 swaps, then 5, 8 and 12. In the last round the ball isn't under any cup, and it's been on screen the whole time 👀 Watch the cup, not the hands."
+ }
 }
