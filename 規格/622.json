@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Press when your kid hits the tape!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "胸口碰線，就按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when his chest hits the tape."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "每關，兩次機會。",
-   "y": null
+   "y": null,
+   "en": "Two tries per level."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 5,
    "text": "爸爸，拍到了！",
-   "y": null
+   "y": null,
+   "en": "Dad got the shot!"
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "……是別人的小孩。",
-   "y": null
+   "y": null,
+   "en": "…of somebody else's kid."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "眼睛，先去那裡等。",
-   "y": null
+   "y": null,
+   "en": "Send your eyes there first."
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 2.25,
    "words": 7,
    "text": "接球，也先看落點。",
-   "y": null
+   "y": null,
+   "en": "Same on returns: eyes to the bounce."
   }
  ],
  "labels": [
@@ -303,7 +310,7 @@
    58.33
   ]
  ],
- "ig": "小孩衝過終點那一格，你按得到嗎？📱\n\n你就是拿手機的爸爸。\n胸口碰到黃色彩帶的那一格，按住螢幕，停在哪一格，上面就是你的分數。\n\n第一關，前面有人擋\n第二關，手抖\n第三關，太陽直直照過來\n第四關，兩個小孩穿一樣\n最後一關，手機剩 1% 的電\n\n偷偷講一個訣竅：眼睛先看彩帶，等他進來，不要追著人跑。\n打球接球也一樣，先看球會落在哪裡，再去打它。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "小孩衝過終點那一格，你按得到嗎？📱\n\n你就是拿手機的爸爸。\n胸口碰到黃色彩帶的那一格，按住螢幕，停在哪一格，上面就是你的分數。\n\n第一關，前面有人擋\n第二關，手抖\n第三關，太陽直直照過來\n第四關，兩個小孩穿一樣\n最後一關，手機剩 1% 的電\n\n偷偷講一個訣竅：眼睛先看彩帶，等他進來，不要追著人跑。\n打球接球也一樣，先看球會落在哪裡，再去打它。\n\n你最高按到幾分？\n\nYou're the dad with the phone 📱 The trick: look at the tape and wait for him, don't chase him with your eyes. Returning serve works the same way.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "小孩衝過終點那一格，你按得到嗎？📱\n\n胸口碰到彩帶就按住螢幕，上面那個數字就是你的分數。\n\n前面有人擋、手抖、太陽、兩個小孩穿一樣、手機剩 1%。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -322,5 +329,10 @@
    "別人的小孩",
    "劇情"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "Press when your kid hits the tape!",
+  "ig": "You're the dad with the phone 📱 The trick: look at the tape and wait for him, don't chase him with your eyes. Returning serve works the same way."
+ }
 }
