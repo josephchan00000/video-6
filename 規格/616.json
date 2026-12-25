@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Clock covered. Can you stop at 10?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "心裡數到，就按住。",
-   "y": null
+   "y": null,
+   "en": "Count in your head, then press."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 5,
    "text": "看黃色數字。",
-   "y": null
+   "y": null,
+   "en": "Check the yellow number."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 4,
    "text": "十秒到了。",
-   "y": null
+   "y": null,
+   "en": "That was ten seconds."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……麵糊了。",
-   "y": null
+   "y": null,
+   "en": "...The noodles are ruined."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "心裡的時間，會亂。",
-   "y": null
+   "y": null,
+   "en": "The clock in your head drifts."
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球前，拍一樣多下。",
-   "y": null
+   "y": null,
+   "en": "Same number of bounces, every serve."
   }
  ],
  "labels": [
@@ -482,7 +489,7 @@
    51.83
   ]
  ],
- "ig": "碼錶遮起來，你按得到十秒整嗎？🍜\n\n看到鍋蓋蓋下來，就在心裡數。\n覺得時間到了，按住螢幕，黃色那個數字就是你的秒數。\n\n第一關 4 秒\n第二關 6 秒\n第三關 7 秒\n第四關，旁邊有人一直亂喊數字\n最後一關 10 秒，廚師一直跟你講話\n\n心裡的時間很容易亂。打球也一樣，越緊張，節奏越會跑掉。\n所以發球前每次都拍一樣多下，順序都一樣，手就知道什麼時候要動。\n\n你最後一關按到幾秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "碼錶遮起來，你按得到十秒整嗎？🍜\n\n看到鍋蓋蓋下來，就在心裡數。\n覺得時間到了，按住螢幕，黃色那個數字就是你的秒數。\n\n第一關 4 秒\n第二關 6 秒\n第三關 7 秒\n第四關，旁邊有人一直亂喊數字\n最後一關 10 秒，廚師一直跟你講話\n\n心裡的時間很容易亂。打球也一樣，越緊張，節奏越會跑掉。\n所以發球前每次都拍一樣多下，順序都一樣，手就知道什麼時候要動。\n\n你最後一關按到幾秒？\n\nThe stopwatch is covered. Can you stop it at exactly 10 seconds while the chef keeps talking to you? 🍜\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "碼錶遮起來，你按得到十秒整嗎？🍜\n\n鍋蓋蓋下來就在心裡數，覺得到了就點一下暫停，黃色那個數字就是你的秒數。\n\n最後一關廚師會一直跟你講話。\n\n你最後一關按到幾秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -501,5 +508,9 @@
    "發球前每次拍一樣多下",
    "維也納大學的發球前例行動作研究：高手的順序和節奏特別固定；The Sport Journal〈An Examination of Preservice Routines of Elite Tennis Players〉"
   ]
- ]
+ ],
+ "en": {
+  "title": "Clock covered. Can you stop at 10?",
+  "ig": "The stopwatch is covered. Can you stop it at exactly 10 seconds while the chef keeps talking to you? 🍜"
+ }
 }

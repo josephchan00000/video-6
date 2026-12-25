@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Is this face popping out or hollow?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "它是凸的，還是凹的？",
-   "y": null
+   "y": null,
+   "en": "Is it popping out, or hollow?"
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.75,
    "words": 9,
    "text": "眼睛會用習慣補畫面。",
-   "y": null
+   "y": null,
+   "en": "Your brain fills in what it expects."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手，每一局重新看。",
-   "y": null
+   "y": null,
+   "en": "Take a fresh look at them every game."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 4,
    "text": "謝謝光臨。",
-   "y": null
+   "y": null,
+   "en": "Thanks for coming."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不好意思，我是凹的。",
-   "y": null
+   "y": null,
+   "en": "Sorry. I'm hollow."
   }
  ],
  "labels": [
@@ -255,7 +261,7 @@
    50.29
   ]
  ],
- "ig": "這張臉是凸的，還是凹的？\n\n五關，每關給你三秒。先選好，它會自己轉過去給你看。\n.\n.\n凹、凹、凸、凹、凸。\n\n最氣的是，看過答案，它轉回來，你還是覺得它是凸的。\n不是你眼睛不好。我們這輩子看過的臉都是凸的，所以大腦直接幫你補好了。\n\n打球也會這樣。第一局他反拍很爛，你就一直打他反拍，打到第三局才發現，他早就熱好身了。\n\n今天就練：每次換邊的時候，問自己一句：「他現在哪一邊比較弱？」不要用上一局的答案。\n\n再看一次，那個老闆從一開始就在騙你。你是第幾秒發現的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這張臉是凸的，還是凹的？\n\n五關，每關給你三秒。先選好，它會自己轉過去給你看。\n.\n.\n凹、凹、凸、凹、凸。\n\n最氣的是，看過答案，它轉回來，你還是覺得它是凸的。\n不是你眼睛不好。我們這輩子看過的臉都是凸的，所以大腦直接幫你補好了。\n\n打球也會這樣。第一局他反拍很爛，你就一直打他反拍，打到第三局才發現，他早就熱好身了。\n\n今天就練：每次換邊的時候，問自己一句：「他現在哪一邊比較弱？」不要用上一局的答案。\n\n再看一次，那個老闆從一開始就在騙你。你是第幾秒發現的？\n\nPopping out or hollow? Even after you see the answer, your brain keeps getting it wrong. And watch the shopkeeper closely 🎭\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這張臉是凸的，還是凹的？\n\n看過答案，它轉回來，你還是會覺得是凸的。\n\n打球也一樣，不要用上一局的印象打。換邊的時候重新看一次：他現在哪一邊比較弱？\n\n還有，那個老闆從頭到尾都在騙你，你有發現嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -274,5 +280,9 @@
    "對手每一局重新看",
    "練習建議"
   ]
- ]
+ ],
+ "en": {
+  "title": "Is this face popping out or hollow?",
+  "ig": "Popping out or hollow? Even after you see the answer, your brain keeps getting it wrong. And watch the shopkeeper closely 🎭"
+ }
 }

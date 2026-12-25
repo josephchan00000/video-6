@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It's going out. Why did you catch it?"
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "This one's definitely out."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Catch it and you lose."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1377,
     1470
-   ]
+   ],
+   "en": "If it touches you before it lands..."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Even your shirt counts."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Ten meters off the court?"
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     1368,
     1481
-   ]
+   ],
+   "en": "Same rule."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Just let it land."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1368,
     1480
-   ]
+   ],
+   "en": "Drill: a friend throws balls,"
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "you only dodge."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1368,
     1484
-   ]
+   ],
+   "en": "Dodged them all."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1368,
     1482
-   ]
+   ],
+   "en": "Drip."
   }
  ],
  "labels": [
@@ -316,7 +328,7 @@
    40.25
   ]
  ],
- "ig": "球明明會飛出去，你順手接住……\n對不起，這分你輸了👻\n\n規則是這樣：\n球還沒落地，碰到你的身體，或你身上任何東西\n（帽子、衣角、口袋裡的球），就算你輸。\n\n站在場外十公尺也一樣，跟你站哪裡沒有關係。\n只有手上的球拍可以碰球。\n\n所以看到會出界，就閃開，讓它自己落地。\n\n今天就練：叫朋友丟球給你，你只准閃。\n練到身體不會忍不住去接。\n\n你有沒有因為手賤輸過一分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
+ "ig": "球明明會飛出去，你順手接住……\n對不起，這分你輸了👻\n\n規則是這樣：\n球還沒落地，碰到你的身體，或你身上任何東西\n（帽子、衣角、口袋裡的球），就算你輸。\n\n站在場外十公尺也一樣，跟你站哪裡沒有關係。\n只有手上的球拍可以碰球。\n\n所以看到會出界，就閃開，讓它自己落地。\n\n今天就練：叫朋友丟球給你，你只准閃。\n練到身體不會忍不住去接。\n\n你有沒有因為手賤輸過一分？\n\nThe ball is flying out, you catch it... and you lose the point. If it touches you before it lands, it's theirs, even ten meters off the court 👻\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
  "threads": "球明明要出界，你順手接住，這分算你輸。\n\n站在場外十公尺也一樣，衣角碰到也算。\n看到會出界，閃開就對了。\n\n有沒有人因為手賤輸過？我先舉手。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -331,5 +343,9 @@
    "十公尺是舉例",
    "規則沒有距離限制，十公尺只是比喻「很遠」"
   ]
- ]
+ ],
+ "en": {
+  "title": "It's going out. Why did you catch it?",
+  "ig": "The ball is flying out, you catch it... and you lose the point. If it touches you before it lands, it's theirs, even ten meters off the court 👻"
+ }
 }
