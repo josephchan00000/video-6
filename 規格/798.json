@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Human cannonball. Aim at the bullseye!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen right on target."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球一直出界？",
-   "y": null
+   "y": null,
+   "en": "Keep hitting long?"
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先把拍面，關一點點。",
-   "y": null
+   "y": null,
+   "en": "First, close the racket face a little."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不要先改力氣。",
-   "y": null
+   "y": null,
+   "en": "Don't change your power first."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "「剛剛叫你等一下……」",
-   "y": null
+   "y": null,
+   "en": "\"I told you to wait…\""
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "「我還沒戴安全帽。」",
-   "y": null
+   "y": null,
+   "en": "\"I didn't have my helmet on.\""
   }
  ],
  "labels": [
@@ -360,7 +367,7 @@
    57.29
   ]
  ],
- "ig": "馬戲團缺一個會喊「發射」的人，就是你。\n\n砲管上下晃，圈圈剛好套住紅心那一格，按住螢幕。\n沒對準，他就掉進水池。\n\n五關越來越遠，第三關虛線只剩一半，第四關會停一下，\n最後一關他一直說「等一下」。\n\n每一次都是照真的拋物線飛的，角度差一點點，落點就差很多。\n打球也一樣：球一直出界，先把拍面關一點點，不要先改力氣。\n\n你按到幾分？有把他送進網子嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "馬戲團缺一個會喊「發射」的人，就是你。\n\n砲管上下晃，圈圈剛好套住紅心那一格，按住螢幕。\n沒對準，他就掉進水池。\n\n五關越來越遠，第三關虛線只剩一半，第四關會停一下，\n最後一關他一直說「等一下」。\n\n每一次都是照真的拋物線飛的，角度差一點點，落點就差很多。\n打球也一樣：球一直出界，先把拍面關一點點，不要先改力氣。\n\n你按到幾分？有把他送進網子嗎？\n\nThe circus needs someone to shout \"fire,\" and that's you 🎪 Hold the screen when the ring sits on the bullseye. Hitting long in tennis? Close the racket face a little before you take power off.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "馬戲團缺一個會喊「發射」的人，就是你。\n\n圈圈剛好套住紅心那一格，按住螢幕。沒對準，他就掉進水池。\n最後一關他一直說「等一下」。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -379,5 +386,10 @@
    "先改拍面不要先改力氣",
    "教學講法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "7df65a63c66fcc58b5556111c62bc8764913da6b",
+ "en": {
+  "title": "Human cannonball. Aim at the bullseye!",
+  "ig": "The circus needs someone to shout \"fire,\" and that's you 🎪 Hold the screen when the ring sits on the bullseye. Hitting long in tennis? Close the racket face a little before you take power off."
+ }
 }

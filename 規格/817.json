@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Five statues. Which one is breathing?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.5,
    "words": 8,
    "text": "哪一座石像，在呼吸？",
-   "y": null
+   "y": null,
+   "en": "Which statue is breathing?"
   },
   {
    "t": [
@@ -143,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "小動作，會洩漏祕密。",
-   "y": null
+   "y": null,
+   "en": "Small moves give it away."
   },
   {
    "t": [
@@ -154,7 +157,8 @@
    "need": 3.0,
    "words": 10,
    "text": "拍子舉高往下切，是小球。",
-   "y": null
+   "y": null,
+   "en": "Racket up, chopping down? Drop shot."
   },
   {
    "t": [
@@ -165,7 +169,8 @@
    "need": 1.8,
    "words": 3,
    "text": "閉館了。",
-   "y": null
+   "y": null,
+   "en": "We're closed."
   },
   {
    "t": [
@@ -176,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你怎麼還在。",
-   "y": null
+   "y": null,
+   "en": "Why are you still here?"
   }
  ],
  "labels": [
@@ -317,7 +323,7 @@
    48.88
   ]
  ],
- "ig": "晚上的美術館，五座石像。有一座在呼吸。🏛️\n\n盯著看，不要眨眼。\n第二關開始，警衛的手電筒會照過來，影子會動，石像不會。\n\n第五關請看完。看完你可能會想先離開。\n\n小動作會洩漏祕密，打球也是。對面平常拍子拉得低低的，突然把拍子舉高、準備從上往下切，很可能就是要放小球。有的人連握拍都會換。\n下次跟同一個人打，先偷看他放小球前做了什麼，看到就往前跑。\n\n五關你抓到幾座？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "晚上的美術館，五座石像。有一座在呼吸。🏛️\n\n盯著看，不要眨眼。\n第二關開始，警衛的手電筒會照過來，影子會動，石像不會。\n\n第五關請看完。看完你可能會想先離開。\n\n小動作會洩漏祕密，打球也是。對面平常拍子拉得低低的，突然把拍子舉高、準備從上往下切，很可能就是要放小球。有的人連握拍都會換。\n下次跟同一個人打，先偷看他放小球前做了什麼，看到就往前跑。\n\n五關你抓到幾座？\n\nFive statues at night, and one of them is breathing 🏛️ Don't blink, and watch round five to the end. Tennis has tells too: a racket held high and chopping down usually means a drop shot.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "晚上的美術館，五座石像，有一座在呼吸。🏛️\n\n盯著看，不要眨眼。第二關開始，手電筒會照過來，影子會動，石像不會。\n\n第五關請看完。看完你可能會想先離開。\n\n你抓到幾座？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -332,5 +338,10 @@
    "石像會呼吸、轉頭",
    "劇情"
   ]
- ]
+ ],
+ "zh": "8873a0ef62dab453cb5bdba04b93463bcb829f93",
+ "en": {
+  "title": "Five statues. Which one is breathing?",
+  "ig": "Five statues at night, and one of them is breathing 🏛️ Don't blink, and watch round five to the end. Tennis has tells too: a racket held high and chopping down usually means a drop shot."
+ }
 }
