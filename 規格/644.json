@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No belly flops. Press when he hits water!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 3.0,
    "words": 10,
    "text": "指尖碰到水面，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold when his fingertips touch the water."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他一邊轉，一邊找水面。",
-   "y": null
+   "y": null,
+   "en": "He looks for the water as he spins."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 3.25,
    "words": 11,
    "text": "追高球也是，倒著跑會跌倒。",
-   "y": null
+   "y": null,
+   "en": "Same with lobs. Run backward and you trip."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 3.0,
    "words": 10,
    "text": "先看會掉在哪，再轉身跑。",
-   "y": null
+   "y": null,
+   "en": "See where it'll land, then turn and run."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 2,
    "text": "十分。",
-   "y": null
+   "y": null,
+   "en": "A perfect ten."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "咖啡，變成拿鐵了。",
-   "y": null
+   "y": null,
+   "en": "And the coffee is now a latte."
   }
  ],
  "labels": [],
@@ -201,7 +208,7 @@
    39.08
   ]
  ],
- "ig": "指尖碰到水面的那一格，按住螢幕，上面就是你的分數。\n\n牛奶盒跳進一杯黑咖啡，五關，每關兩次。最後一位會在空中停下來喝水。\n\n跳水選手轉那麼快，還知道自己在哪，是因為他一邊轉，一邊找水面。\n\n打球追過頭的高球也一樣。臉朝前面、倒著跑，很容易絆倒，也跑不快。先看一眼球會掉在哪，轉身跑過去，到了再抬頭找球。\n\n今天練這個：朋友把球拋過你的頭，你看一眼，轉身跑，讓它彈一下再打。十顆就好。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "指尖碰到水面的那一格，按住螢幕，上面就是你的分數。\n\n牛奶盒跳進一杯黑咖啡，五關，每關兩次。最後一位會在空中停下來喝水。\n\n跳水選手轉那麼快，還知道自己在哪，是因為他一邊轉，一邊找水面。\n\n打球追過頭的高球也一樣。臉朝前面、倒著跑，很容易絆倒，也跑不快。先看一眼球會掉在哪，轉身跑過去，到了再抬頭找球。\n\n今天練這個：朋友把球拋過你的頭，你看一眼，轉身跑，讓它彈一下再打。十顆就好。\n\n你最高按到幾分？\n\nHold the screen the moment his fingertips touch the coffee ☕ Divers keep finding the water as they spin. Chasing a lob works the same way: look where it'll land, turn, and run. Don't backpedal.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "牛奶盒跳水。指尖碰到水面那一格，按住螢幕，上面就是你的分數。\n\n最後一位會在空中喝水。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -220,5 +227,10 @@
    "十次剛剛好的時間（故事時間）：5.5、8、12.25、14.5、18.5、20.5、24.5、26.5、30.75、33.25 秒；指尖的高度是程式算到剛好等於水面",
    "自己算的（ep/src/644.js 的 flight）"
   ]
- ]
+ ],
+ "zh": "8c35e4115f3e0ac14bca67515a7c604c3a62ec2b",
+ "en": {
+  "title": "No belly flops. Press when he hits water!",
+  "ig": "Hold the screen the moment his fingertips touch the coffee ☕ Divers keep finding the water as they spin. Chasing a lob works the same way: look where it'll land, turn, and run. Don't backpedal."
+ }
 }

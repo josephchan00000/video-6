@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It hits the net cord. Which side?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看它怎麼彈，選一邊。",
-   "y": null
+   "y": null,
+   "en": "Watch the bounce and pick a side."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 1.8,
    "words": 4,
    "text": "再來一顆。",
-   "y": null
+   "y": null,
+   "en": "One more."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 5,
    "text": "……它走回家了。",
-   "y": null
+   "y": null,
+   "en": "…It walked home."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "掛到網帶，別站著看。",
-   "y": null
+   "y": null,
+   "en": "Net cord? Don't stand and watch."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先往前踩一步，",
-   "y": null
+   "y": null,
+   "en": "Take a step in first,"
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 2.0,
    "words": 6,
    "text": "再看它掉哪邊。",
-   "y": null
+   "y": null,
+   "en": "then see where it drops."
   }
  ],
  "labels": [
@@ -277,7 +284,7 @@
    49.63
   ]
  ],
- "ig": "球打到網帶，會掉在哪一邊？\n\n看它怎麼彈，先選好，再看答案。\n最後一關它不彈了，直接在網帶上滾。\n\n其實球停在上面那一秒，誰都猜不準。\n所以掛到網帶的球，不要站著看。\n先往前踩一步，掉在你這邊也來得及。\n\n你對了幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球打到網帶，會掉在哪一邊？\n\n看它怎麼彈，先選好，再看答案。\n最後一關它不彈了，直接在網帶上滾。\n\n其實球停在上面那一秒，誰都猜不準。\n所以掛到網帶的球，不要站著看。\n先往前踩一步，掉在你這邊也來得及。\n\n你對了幾關？\n\nThe ball clips the top of the net. Which side will it fall on? In that split second nobody knows, so don't stand and watch 🎾 Step in first and you'll reach it if it drops on your side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "球打到網帶，會掉在哪一邊？五關，最後一關用滾的。\n\n你對了幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -292,5 +299,10 @@
    "球從網帶上方掉到地上、再彈起來落第二次，大約 1.4 秒",
    "本片自己算：最高點 1.16 公尺，落地反彈 0.74 倍速度"
   ]
- ]
+ ],
+ "zh": "8c35e4115f3e0ac14bca67515a7c604c3a62ec2b",
+ "en": {
+  "title": "It hits the net cord. Which side?",
+  "ig": "The ball clips the top of the net. Which side will it fall on? In that split second nobody knows, so don't stand and watch 🎾 Step in first and you'll reach it if it drops on your side."
+ }
 }
