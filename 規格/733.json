@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Penalty kick. Can you save it?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手套碰到球，按！",
-   "y": null
+   "y": null,
+   "en": "Glove meets ball: press!"
   },
   {
    "t": [
@@ -76,7 +78,8 @@
    "need": 1.8,
    "words": 5,
    "text": "按住，看幾分。",
-   "y": null
+   "y": null,
+   "en": "Hold it to see your score."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "手先放在前面等。",
-   "y": null
+   "y": null,
+   "en": "Wait with your hands in front."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不用往後拉。",
-   "y": null
+   "y": null,
+   "en": "No need to pull back."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "網前截擊也一樣。",
-   "y": null
+   "y": null,
+   "en": "Volleys at the net work the same."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他撲到了。",
-   "y": null
+   "y": null,
+   "en": "He got it."
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 1.8,
    "words": 4,
    "text": "撲到我了。",
-   "y": null
+   "y": null,
+   "en": "He got me."
   }
  ],
  "labels": [
@@ -364,7 +372,7 @@
    53.04
   ]
  ],
- "ig": "十二碼罰球，你是守門員🧤\n手套碰到球的那一格，按住螢幕！\n\nIG 按住會停，Threads 點一下會停。\n停在哪一格，上面就是你的分數。\n\n一共五關：慢的、快的、會轉彎的、\n踢之前先騙你的，最後踢過來的是一顆網球。\n\n沒按到，他就會撲到別的東西。\n（裁判對不起。）\n\n打網球站到網前，也是同一件事：\n拍子先放在身體前面，像用手去接球。\n不用往後拉，擋一下就過去了。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "十二碼罰球，你是守門員🧤\n手套碰到球的那一格，按住螢幕！\n\nIG 按住會停，Threads 點一下會停。\n停在哪一格，上面就是你的分數。\n\n一共五關：慢的、快的、會轉彎的、\n踢之前先騙你的，最後踢過來的是一顆網球。\n\n沒按到，他就會撲到別的東西。\n（裁判對不起。）\n\n打網球站到網前，也是同一件事：\n拍子先放在身體前面，像用手去接球。\n不用往後拉，擋一下就過去了。\n\n你最高按到幾分？\n\nYou're the goalkeeper 🧤 Press on the exact frame when glove meets ball. Five shots: slow, fast, curving, a fake… and one tennis ball. At the net it's the same: racket in front, no backswing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰！\n\n球飛過來，手套碰到球那一格，按下去。\n畫面停在哪，上面就是你的分數。\n\n五關，最後一關踢過來的是網球。\n\n網前截擊跟守門一樣：手先放在前面等，不用往後拉。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -375,5 +383,10 @@
    "手套碰到球那一格",
    "每一次球飛的時間由程式算，球跟兩隻手套的中心在 TP 那一格剛好重合"
   ]
- ]
+ ],
+ "zh": "fa0b098f3fd44971467635effd1791924d4fe875",
+ "en": {
+  "title": "Penalty kick. Can you save it?",
+  "ig": "You're the goalkeeper 🧤 Press on the exact frame when glove meets ball. Five shots: slow, fast, curving, a fake… and one tennis ball. At the net it's the same: racket in front, no backswing."
+ }
 }
