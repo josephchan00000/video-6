@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 switches, 1 lamp, one trip upstairs"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "三個開關，一顆燈。",
-   "y": null
+   "y": null,
+   "en": "Three switches, one lamp."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "燈在樓上，看不到。",
-   "y": null
+   "y": null,
+   "en": "It's upstairs. You can't see it."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "只能上樓看一次。",
-   "y": null
+   "y": null,
+   "en": "You only get one trip upstairs."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.0,
    "words": 6,
    "text": "是哪一個開關？",
-   "y": null
+   "y": null,
+   "en": "Which switch is it?"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一個，先開很久。",
-   "y": null
+   "y": null,
+   "en": "Leave the first one on for a while."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 2.25,
    "words": 7,
    "text": "關掉，換開第二個。",
-   "y": null
+   "y": null,
+   "en": "Turn it off. Turn on the second."
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 2.25,
    "words": 7,
    "text": "現在，上樓看一次。",
-   "y": null
+   "y": null,
+   "en": "Now go up and look."
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "亮著，就是第二個。",
-   "y": null
+   "y": null,
+   "en": "It's lit? Then it's number two."
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 2.0,
    "words": 6,
    "text": "暗的，可是很燙？",
-   "y": null
+   "y": null,
+   "en": "Dark, but hot?"
   },
   {
    "t": [
@@ -160,7 +170,8 @@
    "need": 2.25,
    "words": 7,
    "text": "又暗又冷，第三個。",
-   "y": null
+   "y": null,
+   "en": "Dark and cold? Number three."
   },
   {
    "t": [
@@ -171,7 +182,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打球，也不能只用眼睛。",
-   "y": null
+   "y": null,
+   "en": "In tennis, don't just use your eyes, either."
   },
   {
    "t": [
@@ -182,7 +194,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打中間，聲音很乾淨。",
-   "y": null
+   "y": null,
+   "en": "Hit the middle, and it sounds clean."
   },
   {
    "t": [
@@ -193,7 +206,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打歪了，手會震一下。",
-   "y": null
+   "y": null,
+   "en": "Miss it, and your hand shakes."
   },
   {
    "t": [
@@ -204,7 +218,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我再摸一次。",
-   "y": null
+   "y": null,
+   "en": "Let me touch it again."
   },
   {
    "t": [
@@ -215,7 +230,8 @@
    "need": 1.8,
    "words": 2,
    "text": "好燙！",
-   "y": null
+   "y": null,
+   "en": "Ouch, hot!"
   }
  ],
  "labels": [
@@ -293,7 +309,7 @@
    34.67
   ]
  ],
- "ig": "樓下三個開關，樓上一顆燈。\n只能上樓看一次，怎麼知道是哪一個？💡\n\n先把第一個打開，等久一點。\n關掉，換開第二個，馬上上樓。\n\n亮著，是第二個。\n暗的可是還熱熱的，是第一個。\n又暗又冷，是第三個。\n\n（說的是以前那種燈泡，熱的時候手靠近就知道了，不要真的去摸。）\n\n打球也一樣，不要只用眼睛。\n打在拍子中間，聲音乾淨；打歪了，手會震一下。\n\n傳給一個你覺得想不出來的人😏\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "樓下三個開關，樓上一顆燈。\n只能上樓看一次，怎麼知道是哪一個？💡\n\n先把第一個打開，等久一點。\n關掉，換開第二個，馬上上樓。\n\n亮著，是第二個。\n暗的可是還熱熱的，是第一個。\n又暗又冷，是第三個。\n\n（說的是以前那種燈泡，熱的時候手靠近就知道了，不要真的去摸。）\n\n打球也一樣，不要只用眼睛。\n打在拍子中間，聲音乾淨；打歪了，手會震一下。\n\n傳給一個你覺得想不出來的人😏\n\nThree switches downstairs, one lamp upstairs, and only one trip. Which switch is it? 💡 Leave the first on for a while, turn it off, turn on the second, then go up. Lit, hot or cold tells you. (Old-style bulbs only, and don't really touch one.) In tennis, use your ears and hands, too. Who should you send this to?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "樓下三個開關，樓上一顆燈，只能上樓看一次。\n\n眼睛只看得到亮跟暗，三個開關不夠分。\n所以要多用一隻手。\n\n想出來的人先不要講，去考別人。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -308,5 +324,10 @@
    "打中間聲音乾淨、打歪手會震",
    "打在甜區震動小、偏離甜區手感覺到的震動比較大，是常見的球拍物理；不寫數字"
   ]
- ]
+ ],
+ "zh": "20548160df7de64768eaafb896bdca0cab967bcb",
+ "en": {
+  "title": "3 switches, 1 lamp, one trip upstairs",
+  "ig": "Three switches downstairs, one lamp upstairs, and only one trip. Which switch is it? 💡 Leave the first on for a while, turn it off, turn on the second, then go up. Lit, hot or cold tells you. (Old-style bulbs only, and don't really touch one.) In tennis, use your ears and hands, too. Who should you send this to?"
+ }
 }

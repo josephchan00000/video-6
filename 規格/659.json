@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Count his claps. Then get a surprise."
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "有碰到，才算一下。",
-   "y": null
+   "y": null,
+   "en": "It only counts if the hands touch."
   },
   {
    "t": [
@@ -151,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那，後面是什麼？",
-   "y": null
+   "y": null,
+   "en": "So, what's behind him?"
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 2.0,
    "words": 6,
    "text": "教室，去哪裡了？",
-   "y": null
+   "y": null,
+   "en": "Where did the school go?"
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天發球前，先抬頭。",
-   "y": null
+   "y": null,
+   "en": "Today, look up before you serve."
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看風、看他站哪裡。",
-   "y": null
+   "y": null,
+   "en": "Check the wind. Check where they stand."
   },
   {
    "t": [
@@ -195,7 +201,8 @@
    "need": 2.75,
    "words": 9,
    "text": "我們學校，本來沒有海。",
-   "y": null
+   "y": null,
+   "en": "Our school never had a beach."
   }
  ],
  "labels": [
@@ -344,7 +351,7 @@
    57.92
   ]
  ],
- "ig": "他一共拍了幾下手？\n\n五關，一關比一關快。兩隻手有碰到才算，差一點點的不算。\n\n先數完，再往下看答案。\n.\n.\n5、6、7、9、12。\n\n那，後面是什麼？\n你是從哪一關開始發現的？\n\n人一專心數東西，旁邊的事就會看不到，不是你眼睛不好。\n\n打球也一樣。低頭拍球拍太久，風往哪吹、對手偷偷站到哪邊，全部不知道。\n\n今天發球前，拍完球先抬頭。看一下風，看一下他站哪裡，再拋球。\n\n你最後一關數到幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他一共拍了幾下手？\n\n五關，一關比一關快。兩隻手有碰到才算，差一點點的不算。\n\n先數完，再往下看答案。\n.\n.\n5、6、7、9、12。\n\n那，後面是什麼？\n你是從哪一關開始發現的？\n\n人一專心數東西，旁邊的事就會看不到，不是你眼睛不好。\n\n打球也一樣。低頭拍球拍太久，風往哪吹、對手偷偷站到哪邊，全部不知道。\n\n今天發球前，拍完球先抬頭。看一下風，看一下他站哪裡，再拋球。\n\n你最後一關數到幾下？\n\nHow many times did he clap? 👏 Five levels, each one faster, and only real touches count. Then look behind him. When you're busy counting, you miss everything around you. So before you serve, stop bouncing the ball and look up. At which level did you notice?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "他一共拍了幾下手？有碰到才算。\n\n數完再回答我：後面是什麼？\n\n發球也一樣，拍完球先抬頭，看風、看他站哪裡，再拋球。\n\n你是第幾關發現的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -367,5 +374,10 @@
    "發球前先抬頭看風、看對手站哪裡",
    "練習建議"
   ]
- ]
+ ],
+ "zh": "20548160df7de64768eaafb896bdca0cab967bcb",
+ "en": {
+  "title": "Count his claps. Then get a surprise.",
+  "ig": "How many times did he clap? 👏 Five levels, each one faster, and only real touches count. Then look behind him. When you're busy counting, you miss everything around you. So before you serve, stop bouncing the ball and look up. At which level did you notice?"
+ }
 }
