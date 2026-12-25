@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "This sentence is off. Did you ntoice?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 1.8,
    "words": 5,
    "text": "只能看一次。",
-   "y": null
+   "y": null,
+   "en": "You only get one look."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.5,
    "words": 8,
    "text": "有幾個地方，是反的？",
-   "y": null
+   "y": null,
+   "en": "How many words are mixed up?"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "腦袋，會自己補起來。",
-   "y": null
+   "y": null,
+   "en": "Your brain fixes it for you."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天只練：盯到碰弦。",
-   "y": null
+   "y": null,
+   "en": "Today: watch the ball onto the strings."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "「我次下會小心。」",
-   "y": null
+   "y": null,
+   "en": "\"I'll be mroe creaful nxet time.\""
   }
  ],
  "labels": [
@@ -413,7 +419,7 @@
    58.83
   ]
  ],
- "ig": "這句話怪怪的，你有發現嗎？📰\n\n每一句只能看一次。\n字的順序是反的，但是你還是看得懂。\n第一關反一個地方，最後一關……你自己看。\n\n腦袋很好心，會把奇怪的地方自己補起來。\n打球也一樣：你以為有看到球碰到拍子，其實最後那一小段，很多人的眼睛早就跑掉了，是腦袋補的。\n\n今天只練一件事：眼睛盯到球碰到弦，頭先不要抬起來。\n\n你是第幾關才發現的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這句話怪怪的，你有發現嗎？📰\n\n每一句只能看一次。\n字的順序是反的，但是你還是看得懂。\n第一關反一個地方，最後一關……你自己看。\n\n腦袋很好心，會把奇怪的地方自己補起來。\n打球也一樣：你以為有看到球碰到拍子，其實最後那一小段，很多人的眼睛早就跑掉了，是腦袋補的。\n\n今天只練一件事：眼睛盯到球碰到弦，頭先不要抬起來。\n\n你是第幾關才發現的？\n\nSmoehting's off, but you can still read it 📰 Your brain quietly fixes the mixed-up words. It does the same with the last moment before the ball meets your strings, so keep watching. Which level gave it away?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這句話怪怪的，你有發現嗎？\n\n每一句只能看一次，看完覺得很正常。\n再看一次，才發現字是反的。\n\n你是第幾關才發現的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -432,5 +438,10 @@
    "碰球前那一小段最重要",
    "Jalali 等 2019, Frontiers in Psychology 10:1969：網球落地球，資訊主要在碰球前的最後一小段"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "This sentence is off. Did you ntoice?",
+  "ig": "Smoehting's off, but you can still read it 📰 Your brain quietly fixes the mixed-up words. It does the same with the last moment before the ball meets your strings, so keep watching. Which level gave it away?"
+ }
 }

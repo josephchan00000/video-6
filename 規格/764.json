@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Thread Grandma's needle. Steady hands?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 3.0,
    "words": 10,
    "text": "線頭在針孔正中間，按住。",
-   "y": null
+   "y": null,
+   "en": "Press when the thread is right in the eye."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.0,
    "words": 6,
    "text": "賽末點，手會抖。",
-   "y": null
+   "y": null,
+   "en": "On match point, your hands shake."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先慢慢吐一口長氣。",
-   "y": null
+   "y": null,
+   "en": "So breathe out, long and slow."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "心跳慢了，再拍球。",
-   "y": null
+   "y": null,
+   "en": "Let your heart slow down, then bounce."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "阿嬤，我穿好了！",
-   "y": null
+   "y": null,
+   "en": "Grandma, I did it!"
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.25,
    "words": 7,
    "text": "……你打球比較厲害。",
-   "y": null
+   "y": null,
+   "en": "…You're better at tennis."
   }
  ],
  "labels": [
@@ -382,7 +389,7 @@
    35.88
   ]
  ],
- "ig": "「來，幫阿嬤穿一下針，阿嬤看不到。」🧵\n\n玩法：\n1. 線頭跑到針孔正中間那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n棉線、毛線、麵條、鞋帶，最後一關換孫子拿針，他一直動。\n\n小時候你也幫阿嬤穿過針嗎？那時候手一抖，大人都會說：先吐一口氣。\n打球也是。賽末點手會抖，發球前先慢慢吐一口長氣。人吐氣的時候心跳會變慢，慢下來了，再拍球、再發球。\n\n標記一個手很穩的人，你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "「來，幫阿嬤穿一下針，阿嬤看不到。」🧵\n\n玩法：\n1. 線頭跑到針孔正中間那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n棉線、毛線、麵條、鞋帶，最後一關換孫子拿針，他一直動。\n\n小時候你也幫阿嬤穿過針嗎？那時候手一抖，大人都會說：先吐一口氣。\n打球也是。賽末點手會抖，發球前先慢慢吐一口長氣。人吐氣的時候心跳會變慢，慢下來了，再拍球、再發球。\n\n標記一個手很穩的人，你按到幾分？\n\n\"Come thread this for Grandma, I can't see it.\" 🧵 Cotton, wool, a noodle, a shoelace, and then the grandson holds the needle. On match point, breathe out slowly before you bounce the ball. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "「來，幫阿嬤穿一下針，阿嬤看不到。」🧵\n\n線頭跑到針孔正中間那一格，點一下畫面讓它停，上面就寫你幾分。\n\n最後一關換孫子拿針，他一直動。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -405,5 +412,10 @@
    "線、麵條、軟糖、孫子被線纏住",
    "劇情"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "Thread Grandma's needle. Steady hands?",
+  "ig": "\"Come thread this for Grandma, I can't see it.\" 🧵 Cotton, wool, a noodle, a shoelace, and then the grandson holds the needle. On match point, breathe out slowly before you bounce the ball. How high did you score?"
+ }
 }
