@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Are these three balls the same color?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看顏色，一樣嗎？",
-   "y": null
+   "y": null,
+   "en": "Look at the colors. Same?"
   },
   {
    "t": [
@@ -103,7 +105,8 @@
    "need": 2.0,
    "words": 6,
    "text": "一樣！一模一樣。",
-   "y": null
+   "y": null,
+   "en": "Same! Exactly the same."
   },
   {
    "t": [
@@ -125,7 +128,8 @@
    "need": 2.0,
    "words": 6,
    "text": "不一樣！差很多。",
-   "y": null
+   "y": null,
+   "en": "Different! Very different."
   },
   {
    "t": [
@@ -147,7 +151,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一樣！同一個顏色。",
-   "y": null
+   "y": null,
+   "en": "Same! One color."
   },
   {
    "t": [
@@ -161,7 +166,8 @@
    "y": [
     383,
     463
-   ]
+   ],
+   "en": "Which one is gray?"
   },
   {
    "t": [
@@ -172,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "柳橙，是灰色的！",
-   "y": null
+   "y": null,
+   "en": "The orange is gray!"
   },
   {
    "t": [
@@ -194,7 +201,8 @@
    "need": 1.8,
    "words": 5,
    "text": "三顆，都一樣！",
-   "y": null
+   "y": null,
+   "en": "All three are the same!"
   },
   {
    "t": [
@@ -205,7 +213,8 @@
    "need": 2.25,
    "words": 7,
    "text": "天快黑，球會變色。",
-   "y": null
+   "y": null,
+   "en": "At dusk, the ball seems to change color."
   },
   {
    "t": [
@@ -216,7 +225,8 @@
    "need": 2.5,
    "words": 8,
    "text": "早點站好，看他拍面。",
-   "y": null
+   "y": null,
+   "en": "Set up early. Watch their racket face."
   },
   {
    "t": [
@@ -227,7 +237,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我本來就這個顏色。",
-   "y": null
+   "y": null,
+   "en": "I've always been this color."
   }
  ],
  "labels": [],
@@ -261,7 +272,7 @@
    52.54
   ]
  ],
- "ig": "橘的、綠的、紫的，這三顆球顏色一樣嗎？👀\n\n五關，每一關先自己猜，再看遮起來的樣子。\n一顆在太陽下、一顆在影子裡，還有兩個人站一起，其中一個是灰色的。\n\n不信的話，按住螢幕，用手把旁邊遮起來。\n\n眼睛看顏色，會一直跟旁邊比。所以太陽快下山、一半有影子的球場，球飛過去會像變了一個顏色，比較難看清楚。\n早點站好，早點看對手的拍面，就不用等球飛到面前才認。\n\n你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #視覺錯覺",
+ "ig": "橘的、綠的、紫的，這三顆球顏色一樣嗎？👀\n\n五關，每一關先自己猜，再看遮起來的樣子。\n一顆在太陽下、一顆在影子裡，還有兩個人站一起，其中一個是灰色的。\n\n不信的話，按住螢幕，用手把旁邊遮起來。\n\n眼睛看顏色，會一直跟旁邊比。所以太陽快下山、一半有影子的球場，球飛過去會像變了一個顏色，比較難看清楚。\n早點站好，早點看對手的拍面，就不用等球飛到面前才認。\n\n你猜對幾關？\n\nOrange, green and purple. Or are they? Cover everything around the balls with your hand and look again 👀\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #視覺錯覺",
  "threads": "橘的、綠的、紫的，這三顆球顏色一樣嗎？👀\n\n五關，猜完再看遮起來的樣子。不信就暫停，用手把旁邊遮住。\n\n眼睛看顏色，會一直跟旁邊比。傍晚打球，球飛過影子像會變色，早點站好、早點看對手的拍面。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +291,10 @@
    "眼睛看顏色會跟旁邊比",
    "棋盤影子錯覺：Adelson 1995（MIT）；直條紋讓同色看起來不同：Munker 錯覺"
   ]
- ]
+ ],
+ "zh": "d198c7b23335f76ba75cad69214e00b6e96b0261",
+ "en": {
+  "title": "Are these three balls the same color?",
+  "ig": "Orange, green and purple. Or are they? Cover everything around the balls with your hand and look again 👀"
+ }
 }

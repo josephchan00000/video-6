@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How do cameras know the ball is out?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "On the line, or out?"
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "With one person, you get arguments."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "One eye can't judge distance."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "It could be anywhere along that line."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "With two eyes, the lines cross."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "The ball is where they cross."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "About ten cameras watch the court."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Frame by frame, they draw the path."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "When it lands, the ball flattens and skids."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "So the mark is an oval, not a dot."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     211,
     1488
-   ]
+   ],
+   "en": "If it touches the line at all, it's in."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1400,
     1492
-   ]
+   ],
+   "en": "The average error is under 3 mm."
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "It takes everyone to get it right."
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "…you blinked."
   },
   {
    "t": [
@@ -276,7 +291,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "How good are your line calls?"
   }
  ],
  "labels": [
@@ -302,7 +318,7 @@
    48.29
   ]
  ],
- "ig": "電子線審到底怎麼看出界？其實是一群眼睛一起看👁️\n\n① 一台攝影機，看不出球離多遠\n② 兩台一起看，兩條線交叉的地方就是球\n③ 球場上大約裝十台，一格一格把球的路線連起來\n\n球落地會壓扁，還會往前滑，所以留下的是橢圓，不是一個點。\n這個橢圓碰到線一點點，就算界內。\n\n國際網總測試的時候，平均誤差 2.6 公釐。\n\n你看球，準不準？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球知識 #電子線審",
+ "ig": "電子線審到底怎麼看出界？其實是一群眼睛一起看👁️\n\n① 一台攝影機，看不出球離多遠\n② 兩台一起看，兩條線交叉的地方就是球\n③ 球場上大約裝十台，一格一格把球的路線連起來\n\n球落地會壓扁，還會往前滑，所以留下的是橢圓，不是一個點。\n這個橢圓碰到線一點點，就算界內。\n\n國際網總測試的時候，平均誤差 2.6 公釐。\n\n你看球，準不準？\n\nOne camera can't tell how far away the ball is. Two can, and about ten get it right within 3 mm on average 👁️\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球知識 #電子線審",
  "threads": "電子線審不是一隻眼睛，是大約十台攝影機一起看。\n\n一台看不出遠近，兩台的線交叉，就知道球在哪。\n平均誤差不到三公釐。\n\n你看球，準不準？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -321,5 +337,10 @@
    "球碰到線就算界內",
    "ITF 網球規則第 12 條"
   ]
- ]
+ ],
+ "zh": "2e6f320215a6e1ceaaf2579be98325193e043f39",
+ "en": {
+  "title": "How do cameras know the ball is out?",
+  "ig": "One camera can't tell how far away the ball is. Two can, and about ten get it right within 3 mm on average 👁️"
+ }
 }

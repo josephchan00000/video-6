@@ -82,7 +82,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Your arms can float up on their own"
   },
   {
    "t": [
@@ -93,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "站在門框中間。",
-   "y": null
+   "y": null,
+   "en": "Stand in a doorway."
   },
   {
    "t": [
@@ -104,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "用手背，往外用力推。",
-   "y": null
+   "y": null,
+   "en": "Push out hard with the backs of your hands."
   },
   {
    "t": [
@@ -115,7 +118,8 @@
    "need": 2.25,
    "words": 7,
    "text": "推三十秒，不要停。",
-   "y": null
+   "y": null,
+   "en": "Push for 30 seconds. Don't stop."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "快好了，再推。",
-   "y": null
+   "y": null,
+   "en": "Almost there. Keep pushing."
   },
   {
    "t": [
@@ -137,7 +142,8 @@
    "need": 1.8,
    "words": 4,
    "text": "好，走出來。",
-   "y": null
+   "y": null,
+   "en": "OK, step out."
   },
   {
    "t": [
@@ -148,7 +154,8 @@
    "need": 1.8,
    "words": 4,
    "text": "全部放鬆。",
-   "y": null
+   "y": null,
+   "en": "Relax completely."
   },
   {
    "t": [
@@ -159,7 +166,8 @@
    "need": 3.5,
    "words": 12,
    "text": "沒飛起來？四個人有一個不會。",
-   "y": null
+   "y": null,
+   "en": "No lift? It fails for one in four people."
   },
   {
    "t": [
@@ -173,7 +181,8 @@
    "y": [
     664,
     764
-   ]
+   ],
+   "en": "You let go. Your muscles haven't."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "y": [
     248,
     351
-   ]
+   ],
+   "en": "Before you serve, squeeze, then let go."
   },
   {
    "t": [
@@ -198,7 +208,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我也是這樣開始的。",
-   "y": null
+   "y": null,
+   "en": "That's how I got started, too."
   }
  ],
  "labels": [
@@ -239,7 +250,7 @@
    46.04
   ]
  ],
- "ig": "你的手會自己飛起來，真的。現在就試。🧟\n\n1. 站在門框中間\n2. 兩隻手的手背，往外用力推門框\n3. 影片幫你數三十秒，不要停（會痛就停）\n4. 走出來，兩隻手全部放鬆\n5. 不要動，看你的手\n\n四個人裡面大概三個會飛起來。\n沒飛起來的話，再推一次，用力一點，放開的時候真的要放鬆。\n\n為什麼？\n肌肉用力太久，你放開了，它自己還在出力。一百多年前就有人發現這件事。\n\n打球也用得到：發球以前常常越緊張、手越硬。\n先用力握緊球拍，再放開，手反而會鬆掉。\n\n你的手有飛起來嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "你的手會自己飛起來，真的。現在就試。🧟\n\n1. 站在門框中間\n2. 兩隻手的手背，往外用力推門框\n3. 影片幫你數三十秒，不要停（會痛就停）\n4. 走出來，兩隻手全部放鬆\n5. 不要動，看你的手\n\n四個人裡面大概三個會飛起來。\n沒飛起來的話，再推一次，用力一點，放開的時候真的要放鬆。\n\n為什麼？\n肌肉用力太久，你放開了，它自己還在出力。一百多年前就有人發現這件事。\n\n打球也用得到：發球以前常常越緊張、手越硬。\n先用力握緊球拍，再放開，手反而會鬆掉。\n\n你的手有飛起來嗎？\n\nPush your hands against a door frame for 30 seconds, step out and relax. Your arms float up by themselves. Stop if it hurts 🧟\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "站在門框中間，手背用力往外推三十秒。\n\n走出來，放鬆。\n\n你的手會自己慢慢飛起來，不是你在舉。\n\n四個人裡面，大概三個會這樣。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -258,5 +269,10 @@
    "發球前，先握緊再放開",
    "一般放鬆練習（先用力、再放鬆）的做法，用在發球前的準備"
   ]
- ]
+ ],
+ "zh": "539c073c5d1c2a61ef3aec6093ca845e252bc7b0",
+ "en": {
+  "title": "Your arms can float up on their own",
+  "ig": "Push your hands against a door frame for 30 seconds, step out and relax. Your arms float up by themselves. Stop if it hurts 🧟"
+ }
 }
