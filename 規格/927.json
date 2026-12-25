@@ -1,0 +1,204 @@
+{
+ "id": "927",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "電梯裡有味道_到底是誰放的",
+ "file": "影片/927_電梯裡有味道_到底是誰放的.mp4",
+ "cover": "首圖/927_電梯裡有味道_到底是誰放的.jpg",
+ "music": "音軌/927_電梯裡有味道_到底是誰放的_音樂.m4a",
+ "sfx": "音軌/927_電梯裡有味道_到底是誰放的_音效.m4a",
+ "key": "誰放的",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 43.12,
+ "opening": [
+  0,
+  3.5
+ ],
+ "shots": [
+  [
+   0.0,
+   3.5
+  ],
+  [
+   3.5,
+   9.5
+  ],
+  [
+   9.5,
+   15.0
+  ],
+  [
+   15.0,
+   20.5
+  ],
+  [
+   20.5,
+   26.5
+  ],
+  [
+   26.5,
+   32.5
+  ],
+  [
+   32.5,
+   37.62
+  ],
+  [
+   37.62,
+   43.12
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.5
+   ],
+   "need": 3.5,
+   "words": 12,
+   "text": "電梯裡有味道／到底是誰放的？",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Who did it in the elevator?"
+  },
+  {
+   "t": [
+    5.5,
+    7.3
+   ],
+   "stays": 7.3,
+   "need": 1.8,
+   "words": 1,
+   "text": "（噗。）",
+   "y": null,
+   "en": "(pfft)"
+  },
+  {
+   "t": [
+    9.92,
+    12.67
+   ],
+   "stays": 12.67,
+   "need": 2.75,
+   "words": 9,
+   "text": "「三樓，有沒有人要承認？」",
+   "y": null,
+   "en": "\"Third floor. Would anyone like to confess?\""
+  },
+  {
+   "t": [
+    17.71,
+    19.51
+   ],
+   "stays": 19.51,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……我有洗澡。」",
+   "y": null,
+   "en": "\"...I did shower.\""
+  },
+  {
+   "t": [
+    23.71,
+    25.51
+   ],
+   "stays": 25.51,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……我走樓梯。」",
+   "y": null,
+   "en": "\"...I'll take the stairs.\""
+  },
+  {
+   "t": [
+    26.92,
+    29.67
+   ],
+   "stays": 29.67,
+   "need": 2.75,
+   "words": 9,
+   "text": "「那我們去頂樓，慢慢想。」",
+   "y": null,
+   "en": "\"Then we'll ride to the top and think it over.\""
+  },
+  {
+   "t": [
+    32.71,
+    34.51
+   ],
+   "stays": 34.51,
+   "need": 1.8,
+   "words": 4,
+   "text": "「頂樓到了。」",
+   "y": null,
+   "en": "\"Top floor.\""
+  },
+  {
+   "t": [
+    39.71,
+    41.51
+   ],
+   "stays": 41.51,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……是我。」",
+   "y": null,
+   "en": "\"...It was me.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   3.5,
+   5.5
+  ],
+  [
+   7.3,
+   9.92
+  ],
+  [
+   12.67,
+   17.71
+  ],
+  [
+   19.51,
+   23.71
+  ],
+  [
+   25.51,
+   26.92
+  ],
+  [
+   29.67,
+   32.71
+  ],
+  [
+   34.51,
+   39.71
+  ],
+  [
+   41.51,
+   43.12
+  ]
+ ],
+ "ig": "電梯裡，忽然有一個味道。🛗\n\n大家都很有默契，一起抬頭看樓層。\n\n「三樓，有沒有人要承認？」\n\n所有人轉頭看他。\n他說：「……我有洗澡。」\n\n最後一秒才知道是誰。\n\n搭電梯會一直看樓層數字的人，傳給跟你一起上班的那幾個。\n\nSomething smells in the elevator. 🛗 Everybody looks up at the floor number, of course. \"Third floor. Would anyone like to confess?\" All heads turn to him. \"...I did shower.\" It really wasn't him. Watch to the last second.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #電梯 #社死",
+ "threads": "電梯裡有一個味道。\n\n大家一起抬頭看樓層。\n\n「三樓，有沒有人要承認？」\n\n全部的人都看他。\n他說：「……我有洗澡。」\n\n真的不是他。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "Who did it in the elevator?",
+  "ig": "Something smells in the elevator. 🛗 Everybody looks up at the floor number, of course. \"Third floor. Would anyone like to confess?\" All heads turn to him. \"...I did shower.\" It really wasn't him. Watch to the last second."
+ }
+}
