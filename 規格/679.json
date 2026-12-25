@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Bigger balloon, bigger score. Don't pop!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "氣球越大，越高分。",
-   "y": null
+   "y": null,
+   "en": "Bigger balloon, bigger score."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "破掉之前，按住！",
-   "y": null
+   "y": null,
+   "en": "Press before it pops!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "會贏的人，懂得停。",
-   "y": null
+   "y": null,
+   "en": "Winners know when to stop."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.25,
    "words": 7,
    "text": "領先了，就別硬拚。",
-   "y": null
+   "y": null,
+   "en": "When you're ahead, don't force it."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 1.8,
    "words": 5,
    "text": "最後那一顆，",
-   "y": null
+   "y": null,
+   "en": "That last balloon…"
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 1.8,
    "words": 4,
    "text": "是我的頭。",
-   "y": null
+   "y": null,
+   "en": "was my head."
   }
  ],
  "labels": [
@@ -398,7 +405,7 @@
    48.54
   ]
  ],
- "ig": "氣球越大，分數越高。破掉就是 0 分。🎈\n\n五顆氣球，每一顆會破的時間都不一樣。\n按住螢幕就會停，停下來的那一格就是你的分數。\n五顆加起來，最高 301 分。\n\n每個人都覺得自己可以再撐一下，打球也是。\n領先的時候不用打最兇的那一球，把球打深、打進去，讓對手自己去冒險。\n\n（最後那一顆，對不起。）\n\n你五顆加起來幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "氣球越大，分數越高。破掉就是 0 分。🎈\n\n五顆氣球，每一顆會破的時間都不一樣。\n按住螢幕就會停，停下來的那一格就是你的分數。\n五顆加起來，最高 301 分。\n\n每個人都覺得自己可以再撐一下，打球也是。\n領先的時候不用打最兇的那一球，把球打深、打進去，讓對手自己去冒險。\n\n（最後那一顆，對不起。）\n\n你五顆加起來幾分？\n\nBigger balloon, bigger score. Pop it and you get zero 🎈 Same in tennis: when you're ahead, hit deep and let them take the risks.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "氣球越大，分數越高，破掉就是 0 分。🎈\n\n點一下暫停，停在哪一格就是幾分。五顆加起來最高 301 分。\n\n打球領先的時候也一樣，知道什麼時候該停，不用每一球都打最兇。\n\n你五顆加起來幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -413,5 +420,9 @@
    "打氣球比膽量",
    "心理學真的有這個實驗：Lejuez 等 2002，Journal of Experimental Psychology: Applied 8:75–84；影片裡沒有講"
   ]
- ]
+ ],
+ "en": {
+  "title": "Bigger balloon, bigger score. Don't pop!",
+  "ig": "Bigger balloon, bigger score. Pop it and you get zero 🎈 Same in tennis: when you're ahead, hit deep and let them take the risks."
+ }
 }

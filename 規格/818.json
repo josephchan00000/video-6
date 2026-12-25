@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four upside-down faces. Which one's off?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "有一張怪怪的。",
-   "y": null
+   "y": null,
+   "en": "One of these looks off."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.75,
    "words": 9,
    "text": "自己的揮拍，看習慣了。",
-   "y": null
+   "y": null,
+   "en": "You're too used to your own swing."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.75,
    "words": 9,
    "text": "左右翻過來，再看一次。",
-   "y": null
+   "y": null,
+   "en": "Flip the video and look again."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 1.8,
    "words": 5,
    "text": "身體，歪了吧？",
-   "y": null
+   "y": null,
+   "en": "See? You're leaning."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "我覺得這張最好看。",
-   "y": null
+   "y": null,
+   "en": "I like this one best."
   }
  ],
  "labels": [
@@ -393,7 +399,7 @@
    54.58
   ]
  ],
- "ig": "四張倒過來的臉，看起來都很正常。\n轉正的時候，有一張會嚇到你。📸\n\n先選一張，再看答案。最後一關我們不轉照片，轉鏡頭。\n\n為什麼看不出來？因為我們的眼睛很會看「正的」臉，倒過來就沒那麼會看了，眼睛嘴巴裝反也不會發現。\n\n打球也一樣，自己揮拍的影片看久了就習慣，看不出哪裡怪。\n把影片左右翻過來再看一次，歪掉的地方會自己跑出來。\n\n今天就練：拍一段自己的正拍，用手機的相片編輯按「水平翻轉」，再看一次。\n\n你選對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "四張倒過來的臉，看起來都很正常。\n轉正的時候，有一張會嚇到你。📸\n\n先選一張，再看答案。最後一關我們不轉照片，轉鏡頭。\n\n為什麼看不出來？因為我們的眼睛很會看「正的」臉，倒過來就沒那麼會看了，眼睛嘴巴裝反也不會發現。\n\n打球也一樣，自己揮拍的影片看久了就習慣，看不出哪裡怪。\n把影片左右翻過來再看一次，歪掉的地方會自己跑出來。\n\n今天就練：拍一段自己的正拍，用手機的相片編輯按「水平翻轉」，再看一次。\n\n你選對幾關？\n\nUpside down, they all look fine. Turn them up and one will scare you 📸 Your own swing works the same way: mirror the video, and what's crooked shows up by itself.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰📸 四張倒過來的臉，哪一張怪怪的？轉正會嚇一跳。\n\n順便教一招：自己揮拍的影片，左右翻過來再看一次，歪掉的地方會自己跑出來。\n\n你選對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -412,5 +418,9 @@
    "答案 C、B、D、A、四張都是",
    "程式裡指定的那一張把眼睛（和嘴巴）上下翻過來，其他部分一樣"
   ]
- ]
+ ],
+ "en": {
+  "title": "Four upside-down faces. Which one's off?",
+  "ig": "Upside down, they all look fine. Turn them up and one will scare you 📸 Your own swing works the same way: mirror the video, and what's crooked shows up by itself."
+ }
 }
