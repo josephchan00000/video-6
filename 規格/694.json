@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two courts. Can you find 6 differences?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "上下有六個不一樣。",
-   "y": null
+   "y": null,
+   "en": "There are six differences."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看字，也看天上。",
-   "y": null
+   "y": null,
+   "en": "Check the signs, and check the sky."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "每一個都在動喔。",
-   "y": null
+   "y": null,
+   "en": "Every one of them is moving."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "時間到。你找到幾個？",
-   "y": null
+   "y": null,
+   "en": "Time's up. How many did you find?"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.75,
    "words": 9,
    "text": "自己的揮拍，也這樣比。",
-   "y": null
+   "y": null,
+   "en": "You can compare your swing this way, too."
   },
   {
    "t": [
@@ -119,7 +125,8 @@
    "y": [
     433,
     506
-   ]
+   ],
+   "en": "Put it next to your coach's."
   },
   {
    "t": [
@@ -130,7 +137,8 @@
    "need": 2.25,
    "words": 7,
    "text": "差在哪，馬上知道。",
-   "y": null
+   "y": null,
+   "en": "You'll see the difference right away."
   },
   {
    "t": [
@@ -141,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第七個，是你的耐心。",
-   "y": null
+   "y": null,
+   "en": "Number seven: your patience."
   }
  ],
  "labels": [
@@ -278,7 +287,7 @@
    50.62
   ]
  ],
- "ig": "上下兩個球場，有六個地方不一樣。你找得到幾個？👀\n\n給你二十秒。小心，每一個都在動。\n先數好再看答案，第六個最容易漏掉。\n\n練球也可以這樣玩：把自己揮拍的影片，跟教練的上下放在一起，同一個時間按播放。平常看不出來的，放在一起馬上就看到差在哪。\n\n今天就練：請朋友從旁邊拍你一顆正拍就好，先只比一件事：碰到球的時候，拍子是不是在身體前面。\n\n你找到幾個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "上下兩個球場，有六個地方不一樣。你找得到幾個？👀\n\n給你二十秒。小心，每一個都在動。\n先數好再看答案，第六個最容易漏掉。\n\n練球也可以這樣玩：把自己揮拍的影片，跟教練的上下放在一起，同一個時間按播放。平常看不出來的，放在一起馬上就看到差在哪。\n\n今天就練：請朋友從旁邊拍你一顆正拍就好，先只比一件事：碰到球的時候，拍子是不是在身體前面。\n\n你找到幾個？\n\nTwo courts, six differences, twenty seconds 👀 Careful, they're all moving. Your swing works the same way: put your video next to your coach's, press play together, and you'll see the difference right away. How many did you find?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰👀 上下兩個球場，六個地方不一樣，給你二十秒。\n\n小心，每一個都在動。\n\n練球也可以這樣比：自己的揮拍跟教練的放在一起播，差在哪馬上知道。\n\n你找到幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -297,5 +306,10 @@
    "正拍打到球的時候，拍子在身體前面",
    "Human Kinetics 書摘「Points of contact and strike zones」"
   ]
- ]
+ ],
+ "zh": "61e3b4dd86fcac1afa428b9ed819ffcf24e0c717",
+ "en": {
+  "title": "Two courts. Can you find 6 differences?",
+  "ig": "Two courts, six differences, twenty seconds 👀 Careful, they're all moving. Your swing works the same way: put your video next to your coach's, press play together, and you'll see the difference right away. How many did you find?"
+ }
 }

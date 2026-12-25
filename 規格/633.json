@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A ball flies by. What number was on it?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球上面，寫幾號？",
-   "y": null
+   "y": null,
+   "en": "What's the number on the ball?"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "從頭追到尾，追不到。",
-   "y": null
+   "y": null,
+   "en": "You can't follow it all the way."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先看落點，在那裡等。",
-   "y": null
+   "y": null,
+   "en": "Look at the landing spot and wait there."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "這顆寫的是，別看了。",
-   "y": null
+   "y": null,
+   "en": "This one says \"Stop looking.\""
   }
  ],
  "labels": [
@@ -408,7 +413,7 @@
    49.42
   ]
  ],
- "ig": "球飛過去，上面寫幾號？先選好，再看答案。\n\n五關：時速 40、60、90、120，最後一關寫的是國字。\n\n看不到很正常，球太快的時候，眼睛沒辦法從頭跟到尾。\n\n厲害的打者會這樣看：球出手先看一下，眼睛馬上跳到它會落地的地方，在那裡等它。\n\n打網球也可以試：對手打出來看一眼，就先看它會彈在哪裡。\n\n你是第幾關開始用猜的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球飛過去，上面寫幾號？先選好，再看答案。\n\n五關：時速 40、60、90、120，最後一關寫的是國字。\n\n看不到很正常，球太快的時候，眼睛沒辦法從頭跟到尾。\n\n厲害的打者會這樣看：球出手先看一下，眼睛馬上跳到它會落地的地方，在那裡等它。\n\n打網球也可以試：對手打出來看一眼，就先看它會彈在哪裡。\n\n你是第幾關開始用猜的？\n\nA ball flies by. What number was on it? ⚾ Five levels: 40, 60, 90, 120 km/h, and the last one is written in Chinese. Nobody can follow a fast ball all the way. Good hitters look early, then jump ahead to where it lands. At which level did you start guessing?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "球飛過去，上面寫幾號？\n\n第三關還看得到的人不多，最後一關寫的是國字。\n\n你是第幾關開始用猜的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -423,5 +428,10 @@
    "畫面上的時速照通過的時間比例算，不是真的測速",
    "本片設定"
   ]
- ]
+ ],
+ "zh": "61e3b4dd86fcac1afa428b9ed819ffcf24e0c717",
+ "en": {
+  "title": "A ball flies by. What number was on it?",
+  "ig": "A ball flies by. What number was on it? ⚾ Five levels: 40, 60, 90, 120 km/h, and the last one is written in Chinese. Nobody can follow a fast ball all the way. Good hitters look early, then jump ahead to where it lands. At which level did you start guessing?"
+ }
 }
