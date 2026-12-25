@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Miss the six, and you do the dishes!"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.75,
    "words": 9,
    "text": "六點朝上那一格，按住。",
-   "y": null
+   "y": null,
+   "en": "Press when the six is facing up."
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 2.5,
    "words": 8,
    "text": "六個面，只有一個對。",
-   "y": null
+   "y": null,
+   "en": "Six faces. Only one is right."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "三顆都六，更難。",
-   "y": null
+   "y": null,
+   "en": "Three sixes is much harder."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "機會很少，要早準備。",
-   "y": null
+   "y": null,
+   "en": "Chances are rare. Get ready early."
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球彈起來前，先拉拍。",
-   "y": null
+   "y": null,
+   "en": "Racket back before the ball bounces."
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 1.8,
    "words": 1,
    "text": "七。",
-   "y": null
+   "y": null,
+   "en": "Seven."
   },
   {
    "t": [
@@ -190,7 +197,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……誰畫的？",
-   "y": null
+   "y": null,
+   "en": "…Who drew that?"
   }
  ],
  "labels": [
@@ -361,7 +369,7 @@
    51.25
   ]
  ],
- "ig": "大家都覺得自己擲得到六🎲\n來，這次讓你自己按。\n\n玩法：\n1. 看準六點朝上、整顆放平的那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n一顆、兩顆、三顆、一顆跟大樓一樣大的，最後一關的六會笑，但是五也想騙你。\n\n小祕訣：六還在前面的時候，就要準備了。\n打球也一樣，機會只有一下下。球落地彈起來以前，拍子要先拉到後面，才來得及好好打。\n\n截圖給朋友看，你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "大家都覺得自己擲得到六🎲\n來，這次讓你自己按。\n\n玩法：\n1. 看準六點朝上、整顆放平的那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n一顆、兩顆、三顆、一顆跟大樓一樣大的，最後一關的六會笑，但是五也想騙你。\n\n小祕訣：六還在前面的時候，就要準備了。\n打球也一樣，機會只有一下下。球落地彈起來以前，拍子要先拉到後面，才來得及好好打。\n\n截圖給朋友看，你最高幾分？\n\nEveryone thinks they can roll a six 🎲 Now you stop it yourself. One die, two, three, one as big as a building, and a last one that tries to fool you. On court, too: get your racket back before the bounce. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "大家都覺得自己擲得到六🎲 這次讓你自己按。\n\n六點朝上、整顆放平的那一格，點一下畫面讓它停，上面就寫你幾分。\n\n最後一關的六會笑，五也想騙你。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -380,5 +388,10 @@
    "五也想騙你、七點",
    "劇情"
   ]
- ]
+ ],
+ "zh": "00750ee231bb1dbd7ca0a98f941c8d194ad48f91",
+ "en": {
+  "title": "Miss the six, and you do the dishes!",
+  "ig": "Everyone thinks they can roll a six 🎲 Now you stop it yourself. One die, two, three, one as big as a building, and a last one that tries to fool you. On court, too: get your racket back before the bounce. How high did you score?"
+ }
 }

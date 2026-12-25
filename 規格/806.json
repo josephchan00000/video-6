@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Pull both ends. Will it knot?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩頭一拉，會打結嗎？",
-   "y": null
+   "y": null,
+   "en": "Pull both ends. Will it knot?"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "這條，變直。",
-   "y": null
+   "y": null,
+   "en": "This one goes straight."
   },
   {
    "t": [
@@ -114,7 +117,8 @@
    "need": 1.8,
    "words": 3,
    "text": "打結了！",
-   "y": null
+   "y": null,
+   "en": "It's a knot!"
   },
   {
    "t": [
@@ -136,7 +140,8 @@
    "need": 2.25,
    "words": 7,
    "text": "直的！只差一個叉。",
-   "y": null
+   "y": null,
+   "en": "Straight! Just one crossing is different."
   },
   {
    "t": [
@@ -158,7 +163,8 @@
    "need": 2.0,
    "words": 6,
    "text": "直的！只是很亂。",
-   "y": null
+   "y": null,
+   "en": "Straight! It was just messy."
   },
   {
    "t": [
@@ -180,7 +186,8 @@
    "need": 1.8,
    "words": 3,
    "text": "打結了！",
-   "y": null
+   "y": null,
+   "en": "It's a knot!"
   },
   {
    "t": [
@@ -202,7 +209,8 @@
    "need": 1.8,
    "words": 2,
    "text": "死結！",
-   "y": null
+   "y": null,
+   "en": "A tight knot!"
   },
   {
    "t": [
@@ -213,7 +221,8 @@
    "need": 2.75,
    "words": 9,
    "text": "上場前，鞋帶打兩個結。",
-   "y": null
+   "y": null,
+   "en": "Double-knot your laces before you play."
   },
   {
    "t": [
@@ -224,7 +233,8 @@
    "need": 3.0,
    "words": 10,
    "text": "多的塞進去，才不會絆倒。",
-   "y": null
+   "y": null,
+   "en": "Tuck in the ends so you don't trip."
   },
   {
    "t": [
@@ -235,7 +245,8 @@
    "need": 1.8,
    "words": 3,
    "text": "解不開。",
-   "y": null
+   "y": null,
+   "en": "I can't untie it."
   },
   {
    "t": [
@@ -246,7 +257,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我穿著睡。",
-   "y": null
+   "y": null,
+   "en": "I sleep in them."
   }
  ],
  "labels": [
@@ -284,7 +296,7 @@
    45.71
   ]
  ],
- "ig": "一條繩子繞來繞去，兩頭一拉，會打結還是變直？🪢\n\n五關，先用手指比一下再回答。\n第一關跟第二關看起來一模一樣，其實只差一個交叉。\n第三關最亂，答案你一定想不到。\n\n最後一關是鞋帶。\n上場前鞋帶打兩個結，多出來的塞進鞋子裡。打到一半鬆掉，會絆倒，節奏也會斷。\n\n你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一條繩子繞來繞去，兩頭一拉，會打結還是變直？🪢\n\n五關，先用手指比一下再回答。\n第一關跟第二關看起來一模一樣，其實只差一個交叉。\n第三關最亂，答案你一定想不到。\n\n最後一關是鞋帶。\n上場前鞋帶打兩個結，多出來的塞進鞋子裡。打到一半鬆掉，會絆倒，節奏也會斷。\n\n你猜對幾關？\n\nA tangled rope. Pull both ends: a knot, or a straight line? 🪢 Rounds one and two look the same, but one crossing is different. The last one is a shoelace. How many did you get right?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一條繩子繞來繞去，兩頭一拉，會打結還是變直？🪢\n\n第一關跟第二關看起來一模一樣，其實只差一個交叉。\n先用手指比一下再回答。\n\n上場前鞋帶打兩個結，多的塞進去，才不會打到一半絆倒。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -299,5 +311,10 @@
    "鞋帶打兩個結、多的塞進去",
    "一般教練做法"
   ]
- ]
+ ],
+ "zh": "00750ee231bb1dbd7ca0a98f941c8d194ad48f91",
+ "en": {
+  "title": "Pull both ends. Will it knot?",
+  "ig": "A tangled rope. Pull both ends: a knot, or a straight line? 🪢 Rounds one and two look the same, but one crossing is different. The last one is a shoelace. How many did you get right?"
+ }
 }
