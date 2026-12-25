@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which cup fills up first?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "果汁倒下去，哪杯先滿？",
-   "y": null
+   "y": null,
+   "en": "Pour the juice. Which cup fills first?"
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.75,
    "words": 9,
    "text": "雙打也是，先看誰擋著。",
-   "y": null
+   "y": null,
+   "en": "Same in doubles: see who's in the way."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "中間通的，打中間。",
-   "y": null
+   "y": null,
+   "en": "Middle's open? Hit the middle."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 1.8,
    "words": 3,
    "text": "第五杯，",
-   "y": null
+   "y": null,
+   "en": "Cup number five…"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 1.8,
    "words": 4,
    "text": "被喝掉了。",
-   "y": null
+   "y": null,
+   "en": "somebody drank it."
   }
  ],
  "labels": [
@@ -300,7 +306,7 @@
    53.38
   ]
  ],
- "ig": "果汁倒下去，哪一杯先滿？🧃\n\n先選好，再看水怎麼流。\n小心：有的水管堵住了，有的裂了，有的杯子根本沒有底。\n\n第四關很多人會選錯，因為最快的那一杯，水不是從水管進去的。\n\n這題要贏，只有一個方法：先把路看清楚，不要跟著第一眼跑。\n雙打也一樣。打之前先看對面兩個人站哪裡，空的地方有人顧著，就不是空的。兩個人中間那條路，常常才是通的，而且中間的網子最低。\n\n你五關對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "果汁倒下去，哪一杯先滿？🧃\n\n先選好，再看水怎麼流。\n小心：有的水管堵住了，有的裂了，有的杯子根本沒有底。\n\n第四關很多人會選錯，因為最快的那一杯，水不是從水管進去的。\n\n這題要贏，只有一個方法：先把路看清楚，不要跟著第一眼跑。\n雙打也一樣。打之前先看對面兩個人站哪裡，空的地方有人顧著，就不是空的。兩個人中間那條路，常常才是通的，而且中間的網子最低。\n\n你五關對幾關？\n\nPour the juice: which cup fills first? 🧃 Pick one before it flows. Some pipes are blocked, some are cracked, and some cups have no bottom. Read the whole path first. Works in doubles too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "果汁倒下去，哪一杯先滿？🧃\n\n小心：有的水管堵住了，有的裂了，有的杯子沒有底。先選好，再看水怎麼流。\n\n你五關對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -319,5 +325,10 @@
    "第五杯被喝掉",
    "劇情"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "Which cup fills up first?",
+  "ig": "Pour the juice: which cup fills first? 🧃 Pick one before it flows. Some pipes are blocked, some are cracked, and some cups have no bottom. Read the whole path first. Works in doubles too."
+ }
 }

@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Catch it before it hits the floor!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "碰到地板前一格，按住。",
-   "y": null
+   "y": null,
+   "en": "Press just before it hits the floor."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.25,
    "words": 7,
    "text": "低的球，不要彎腰。",
-   "y": null
+   "y": null,
+   "en": "Low ball? Don't bend at the waist."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "彎膝蓋，屁股往下坐。",
-   "y": null
+   "y": null,
+   "en": "Bend your knees and sit down into it."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 5,
    "text": "貓：不用你接。",
-   "y": null
+   "y": null,
+   "en": "Cat: I don't need your help."
   }
  ],
  "labels": [
@@ -417,7 +422,7 @@
    56.0
   ]
  ],
- "ig": "手機掉下來，碰到地板前最後一格，按住螢幕。你按到幾分？\n\n五關，一關比一關快：手機、冰淇淋、一顆蛋、獎盃，最後一關掉下來的是貓。每一關有兩次機會，第一次先看，第二次再按。\n\n打球碰到很低的球也一樣，不要彎腰去撈。膝蓋彎下去，屁股往下坐，拍子才鑽得到球下面。\n\n貓說不用你接。\n\n這五樣東西，你最怕哪一個掉下來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "手機掉下來，碰到地板前最後一格，按住螢幕。你按到幾分？\n\n五關，一關比一關快：手機、冰淇淋、一顆蛋、獎盃，最後一關掉下來的是貓。每一關有兩次機會，第一次先看，第二次再按。\n\n打球碰到很低的球也一樣，不要彎腰去撈。膝蓋彎下去，屁股往下坐，拍子才鑽得到球下面。\n\n貓說不用你接。\n\n這五樣東西，你最怕哪一個掉下來？\n\nA phone, an ice cream, an egg, a trophy… and a cat. Press on the last frame before each one hits the floor 📱 Same with low balls: bend your knees, not your back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "手機掉下來，碰到地板前一格，按住。\n\n五關，最後一關掉下來的是貓。\n\n低的球不要彎腰，膝蓋彎下去、屁股往下坐。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -440,5 +445,10 @@
    "接到了又飛回桌上",
    "劇情，倒帶"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "Catch it before it hits the floor!",
+  "ig": "A phone, an ice cream, an egg, a trophy… and a cat. Press on the last frame before each one hits the floor 📱 Same with low balls: bend your knees, not your back."
+ }
 }
