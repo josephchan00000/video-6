@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Do you go straight home after tennis?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "At closing time, lights go off zone by zone."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Zone one: walk slowly for five minutes."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Calves: heel down, no bouncing."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Shoulders: arm across, pull gently."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Forearms: arm straight, fingers back."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Today: before you get in the car,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "all four spots, 30 seconds each."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1381,
     1479
-   ]
+   ],
+   "en": "\"Thanks for coming. See you tomorrow.\""
   }
  ],
  "labels": [
@@ -312,7 +321,7 @@
    40.0
   ]
  ],
- "ig": "百貨公司打烊，燈是一區一區關的。身體也一樣。\n\n打完球，照這個順序：\n一、慢走五分鐘，讓心跳慢慢降下來。\n二、小腿：手扶柱子，後腳腳跟踩住。\n三、肩膀：手橫過胸前，另一手輕輕拉。\n四、前臂：手伸直，把手指往回扳。\n每個地方左右各三十秒，慢慢拉住，不要用彈的。\n\n說老實話：研究發現收操不保證隔天不痠，但能讓身體慢慢降溫，也是伸展最好拉的時候。\n\n今天就練：打完先別坐車，做完這四個再走。\n\n你打完球都做什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球收操 #伸展",
+ "ig": "百貨公司打烊，燈是一區一區關的。身體也一樣。\n\n打完球，照這個順序：\n一、慢走五分鐘，讓心跳慢慢降下來。\n二、小腿：手扶柱子，後腳腳跟踩住。\n三、肩膀：手橫過胸前，另一手輕輕拉。\n四、前臂：手伸直，把手指往回扳。\n每個地方左右各三十秒，慢慢拉住，不要用彈的。\n\n說老實話：研究發現收操不保證隔天不痠，但能讓身體慢慢降溫，也是伸展最好拉的時候。\n\n今天就練：打完先別坐車，做完這四個再走。\n\n你打完球都做什麼？\n\nA department store turns its lights off zone by zone, and your body likes that, too 🏬 Walk slowly for five minutes, then stretch your calves, shoulders and forearms, 30 seconds a side, no bouncing. It won't promise you no soreness, but it helps you cool down. What do you do after you play?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球收操 #伸展",
  "threads": "打完球別急著坐車。\n\n慢走五分鐘\n小腿、肩膀、前臂，各拉三十秒，不要彈\n\n研究說收操不保證隔天不痠，不過這時候身體是熱的，最好拉。\n\n你打完都做什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -331,5 +340,10 @@
    "慢走五分鐘",
    "入門量，不是研究結果（Tennis Australia 建議 10～20 分鐘慢跑或騎車）"
   ]
- ]
+ ],
+ "zh": "7f3d4634132a5f7d444935f5d75e66fb6367c4bf",
+ "en": {
+  "title": "Do you go straight home after tennis?",
+  "ig": "A department store turns its lights off zone by zone, and your body likes that, too 🏬 Walk slowly for five minutes, then stretch your calves, shoulders and forearms, 30 seconds a side, no bouncing. It won't promise you no soreness, but it helps you cool down. What do you do after you play?"
+ }
 }

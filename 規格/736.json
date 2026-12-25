@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Everyone has a twin. Who doesn't?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "只有一隻，沒有雙胞胎。",
-   "y": null
+   "y": null,
+   "en": "Only one of them has no twin."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "大家都有雙胞胎。",
-   "y": null
+   "y": null,
+   "en": "Everybody has a twin."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 1.8,
    "words": 5,
    "text": "沒有的，是你。",
-   "y": null
+   "y": null,
+   "en": "The one without a twin is you."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "找不一樣，先看顏色。",
-   "y": null
+   "y": null,
+   "en": "To spot the odd one, check colors first."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "對手換拍子，也看得到。",
-   "y": null
+   "y": null,
+   "en": "Works when they switch rackets, too."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "沒關係，",
-   "y": null
+   "y": null,
+   "en": "That's okay."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我跟你一組。",
-   "y": null
+   "y": null,
+   "en": "I'll pair up with you."
   }
  ],
  "labels": [
@@ -264,7 +272,7 @@
    37.67
   ]
  ],
- "ig": "全家福📸 每一隻都有一個一模一樣的，\n只有一隻沒有。找得到嗎？\n\n13 隻、21 隻、31 隻、還會走來走去。\n最後一關那一隻……你一定認識。\n\n找不一樣的小訣竅：先看顏色，再看形狀。\n打球也用得到：對手換了一支不一樣顏色的拍子，\n上場前看一眼就知道。\n\n你最快幾秒找到？最後一關有沒有被騙？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "全家福📸 每一隻都有一個一模一樣的，\n只有一隻沒有。找得到嗎？\n\n13 隻、21 隻、31 隻、還會走來走去。\n最後一關那一隻……你一定認識。\n\n找不一樣的小訣竅：先看顏色，再看形狀。\n打球也用得到：對手換了一支不一樣顏色的拍子，\n上場前看一眼就知道。\n\n你最快幾秒找到？最後一關有沒有被騙？\n\nFamily photo 📸 Everyone has an identical twin, except for one. Can you find it? 13, 21, 31, and then they start walking around. Tip: check colors first, then shapes. Did the last one fool you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰📸\n\n每一隻都有雙胞胎，只有一隻沒有。\n五關，最後一關請先坐好。\n\n我做的時候自己找第三關找了十幾秒。\n\n找不一樣，先看顏色最快。\n\n你最後一關有沒有被騙到？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -279,5 +287,10 @@
    "對手換拍子看得出來",
    "教學上的比喻：看顏色就知道"
   ]
- ]
+ ],
+ "zh": "7f3d4634132a5f7d444935f5d75e66fb6367c4bf",
+ "en": {
+  "title": "Everyone has a twin. Who doesn't?",
+  "ig": "Family photo 📸 Everyone has an identical twin, except for one. Can you find it? 13, 21, 31, and then they start walking around. Tip: check colors first, then shapes. Did the last one fool you?"
+ }
 }
