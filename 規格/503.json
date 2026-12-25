@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "襪子穿對水泡少一半",
- "file": "影片/503_襪子穿對水泡少一半.mp4",
- "cover": "首圖/503_襪子穿對水泡少一半.jpg",
- "music": "音軌/503_襪子穿對水泡少一半_音樂.m4a",
- "sfx": "音軌/503_襪子穿對水泡少一半_音效.m4a",
- "key": "少一半",
+ "name": "腳一直起水泡_先看你的襪子",
+ "file": "影片/503_腳一直起水泡_先看你的襪子.mp4",
+ "cover": "首圖/503_腳一直起水泡_先看你的襪子.jpg",
+ "music": "音軌/503_腳一直起水泡_先看你的襪子_音樂.m4a",
+ "sfx": "音軌/503_腳一直起水泡_先看你的襪子_音效.m4a",
+ "key": "襪子",
  "size": [
   1080,
   1920
@@ -58,11 +58,12 @@
    ],
    "need": 2.75,
    "words": 9,
-   "text": "襪子穿對／水泡少一半",
+   "text": "腳一直起水泡？／先看你的襪子",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Blisters again? Check your socks first."
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "He can't find his other half."
   },
   {
    "t": [
@@ -90,7 +92,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "But he knows feet."
   },
   {
    "t": [
@@ -104,7 +107,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "All cotton gets wet and stays wet."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "It keeps rubbing, and you get a blister."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Socks of the same thickness:"
   },
   {
    "t": [
@@ -146,7 +152,8 @@
    "y": [
     513,
     1501
-   ]
+   ],
+   "en": "all cotton gave twice the blisters."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "One: go a bit thicker."
   },
   {
    "t": [
@@ -174,7 +182,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Two: pick a sweat-wicking pair."
   },
   {
    "t": [
@@ -188,7 +197,8 @@
    "y": [
     1407,
     1501
-   ]
+   ],
+   "en": "Three: a snug fit, no wrinkles."
   },
   {
    "t": [
@@ -202,7 +212,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Sweat a lot? Bring a second pair."
   },
   {
    "t": [
@@ -216,7 +227,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Change after one set."
   },
   {
    "t": [
@@ -230,7 +242,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "And his other half?"
   },
   {
    "t": [
@@ -244,7 +257,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "He was in the dryer."
   }
  ],
  "labels": [
@@ -335,7 +349,7 @@
    47.75
   ]
  ],
- "ig": "襪子穿對，水泡少一半。\n\n1990 年有個實驗，三十五位長跑的人穿兩種一樣厚的襪子：全棉的那一雙，起的水泡是另一雙的兩倍。\n後來換成薄襪子再做一次，差別就不見了。所以厚度跟材質，兩個都要顧。\n\n一、厚一點，尤其腳跟跟前掌。\n二、會排汗，不要全棉。\n三、剛剛好的大小，穿起來不要皺。\n汗多的人帶第二雙，打完一盤就換。\n\n已經起水泡、破皮又一直紅腫，先讓它休息，去看醫生。\n\n你家也有找不到另一半的襪子嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #球襪 #網球教學",
+ "ig": "襪子穿對，水泡少一半。\n\n1990 年有個實驗，三十五位長跑的人穿兩種一樣厚的襪子：全棉的那一雙，起的水泡是另一雙的兩倍。\n後來換成薄襪子再做一次，差別就不見了。所以厚度跟材質，兩個都要顧。\n\n一、厚一點，尤其腳跟跟前掌。\n二、會排汗，不要全棉。\n三、剛剛好的大小，穿起來不要皺。\n汗多的人帶第二雙，打完一盤就換。\n\n已經起水泡、破皮又一直紅腫，先讓它休息，去看醫生。\n\n你家也有找不到另一半的襪子嗎？\n\nThe right socks can cut blisters in half 🧦 In a 1990 test, 35 runners wore two equally thick pairs, and the all-cotton one gave twice as many. Go a bit thicker, sweat-wicking, and snug with no wrinkles. If a blister breaks and stays red and swollen, rest it and see a doctor. Do you have a sock that lost its other half?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #球襪 #網球教學",
  "threads": "襪子穿對，水泡少一半。\n\n厚一點、會排汗、不要皺，汗多就帶第二雙，打完一盤換。\n\n至於不見的那一隻，他在烘衣機裡。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -358,5 +372,10 @@
    "畫面上的水泡數量是照兩倍畫的示意",
    "說明"
   ]
- ]
+ ],
+ "zh": "5b11a7e314b875b1733e5f57647ba7cfa30e2d38",
+ "en": {
+  "title": "Blisters again? Check your socks first.",
+  "ig": "The right socks can cut blisters in half 🧦 In a 1990 test, 35 runners wore two equally thick pairs, and the all-cotton one gave twice as many. Go a bit thicker, sweat-wicking, and snug with no wrinkles. If a blister breaks and stays red and swollen, rest it and see a doctor. Do you have a sock that lost its other half?"
+ }
 }

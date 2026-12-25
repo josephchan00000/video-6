@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "It bounced twice. Only you know."
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1407,
     1497
-   ]
+   ],
+   "en": "No umpire. Nobody saw it."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "One bounce. Two bounces."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "Then you hit it."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     654,
     1497
-   ]
+   ],
+   "en": "Did you hit it after one bounce,"
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     714,
     1504
-   ]
+   ],
+   "en": "or after two?"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     654,
     1504
-   ]
+   ],
+   "en": "\"One.\""
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "And nobody asks you to play again."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     693,
     1497
-   ]
+   ],
+   "en": "\"Two. It's your point.\""
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1401,
     1502
-   ]
+   ],
+   "en": "Honest players get all three."
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1401,
     1506
-   ]
+   ],
+   "en": "Only you can call two bounces."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Stop right away. Raise your hand."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1400,
     1508
-   ]
+   ],
+   "en": "Is the gold one yours?"
   },
   {
    "t": [
@@ -248,7 +261,8 @@
    "y": [
     1400,
     1504
-   ]
+   ],
+   "en": "\"None of these are mine.\""
   },
   {
    "t": [
@@ -262,7 +276,8 @@
    "y": [
     1401,
     1502
-   ]
+   ],
+   "en": "\"Mine's the plastic one.\""
   }
  ],
  "labels": [
@@ -378,7 +393,7 @@
    42.29
   ]
  ],
- "ig": "球彈了兩下你才打到，對面沒看到。你會說嗎？\n\n沒有裁判的時候，彈兩下只有打球的那個人能喊，對面不能幫你喊。\n發現是兩下，馬上停，舉手說「兩下」，這分給對方。\n\n真的不確定，就把那一分給對方。\n\n你老實說兩下，下次你喊出界，對面也會相信你。\n\n湖裡的神後來給了他三支球拍。他只要塑膠的那一支。\n\n你碰過最老實的球友，做過什麼事？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
+ "ig": "球彈了兩下你才打到，對面沒看到。你會說嗎？\n\n沒有裁判的時候，彈兩下只有打球的那個人能喊，對面不能幫你喊。\n發現是兩下，馬上停，舉手說「兩下」，這分給對方。\n\n真的不確定，就把那一分給對方。\n\n你老實說兩下，下次你喊出界，對面也會相信你。\n\n湖裡的神後來給了他三支球拍。他只要塑膠的那一支。\n\n你碰過最老實的球友，做過什麼事？\n\nThe ball bounced twice before you hit it, and nobody saw. Would you say so? 🎾 With no umpire, you're the one who calls it on your side. Stop, raise your hand, and give them the point. Next time you call a ball out, they'll believe you. What's the most honest thing a partner of yours has done?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則 #網球教學",
  "threads": "球彈了兩下，只有你知道。\n\n沒有裁判的時候，這一球只有你自己能喊。\n\n說「兩下，這分你的」，大概三秒鐘。\n\n下次還有沒有人找你打，看這三秒。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -397,5 +412,10 @@
    "不確定時把分讓給對方",
    "Tennis.com, Court of Appeals: Double Bounce（自己喊的狀況，不確定就認）"
   ]
- ]
+ ],
+ "zh": "fd9443f7c2dfeb017ad7e896ec056d80ed68e6dd",
+ "en": {
+  "title": "It bounced twice. Only you know.",
+  "ig": "The ball bounced twice before you hit it, and nobody saw. Would you say so? 🎾 With no umpire, you're the one who calls it on your side. Stop, raise your hand, and give them the point. Next time you call a ball out, they'll believe you. What's the most honest thing a partner of yours has done?"
+ }
 }

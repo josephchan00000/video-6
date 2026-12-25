@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The longer path gets there first?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "起點一樣，終點一樣。",
-   "y": null
+   "y": null,
+   "en": "Same start, same finish."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "先往下掉，先拿到速度。",
-   "y": null
+   "y": null,
+   "en": "Drop first, and you get your speed first."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "救球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same when you chase a ball."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第一步，用力蹬出去。",
-   "y": null
+   "y": null,
+   "en": "Push off hard on the first step."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "等他，等了好久。",
-   "y": null
+   "y": null,
+   "en": "I waited for him. For ages."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "「我走捷徑，所以遲到。」",
-   "y": null
+   "y": null,
+   "en": "\"I took the shortcut. That's why I'm late.\""
   }
  ],
  "labels": [
@@ -276,7 +283,7 @@
    49.58
   ]
  ],
- "ig": "兩顆一樣的球，起點一樣、終點一樣。\n一條直直的，一條往下凹、路比較長。\n\n長的那顆先到，而且快很多。\n\n因為它一開始就往下掉，先拿到速度，後面整段都用那個速度在跑。\n但是挖太深也不行，路又太長了。\n剛剛好的那條彎，叫「最速降線」，三百多年前就有人算出來。\n\n救球也一樣，第一步用力蹬出去，後面才追得到。\n\n（畫面上的秒數都是照一公尺一公尺算的，沒有算摩擦。）\n五關，你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "兩顆一樣的球，起點一樣、終點一樣。\n一條直直的，一條往下凹、路比較長。\n\n長的那顆先到，而且快很多。\n\n因為它一開始就往下掉，先拿到速度，後面整段都用那個速度在跑。\n但是挖太深也不行，路又太長了。\n剛剛好的那條彎，叫「最速降線」，三百多年前就有人算出來。\n\n救球也一樣，第一步用力蹬出去，後面才追得到。\n\n（畫面上的秒數都是照一公尺一公尺算的，沒有算摩擦。）\n五關，你猜對幾關？\n\nTwo identical balls, same start, same finish. One path is straight, one dips and is longer, and the longer one wins 🎱 It drops first, so it has speed for the rest of the way. Chasing a ball in tennis is the same: push off hard on step one. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "兩顆一樣的球，起點一樣、終點一樣。\n路比較長的那顆，反而先到。\n\n因為它一開始就往下掉，先拿到速度。\n救球的第一步也一樣，用力蹬出去。\n\n五關，你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -295,5 +302,10 @@
    "五關的答案",
    "B 往下凹的、C 先掉再平的、A、一起到、B 直的"
   ]
- ]
+ ],
+ "zh": "fd9443f7c2dfeb017ad7e896ec056d80ed68e6dd",
+ "en": {
+  "title": "The longer path gets there first?",
+  "ig": "Two identical balls, same start, same finish. One path is straight, one dips and is longer, and the longer one wins 🎱 It drops first, so it has speed for the rest of the way. Chasing a ball in tennis is the same: push off hard on step one. How many of the five did you get?"
+ }
 }
