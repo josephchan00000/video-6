@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Four photos. Which happened first?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "找出最早的那張。",
-   "y": null
+   "y": null,
+   "en": "Find the earliest one."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看懂先後，就看懂戰術。",
-   "y": null
+   "y": null,
+   "en": "See the order, and you see the tactics."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "先，把他拉開。",
-   "y": null
+   "y": null,
+   "en": "First, pull him wide."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.0,
    "words": 6,
    "text": "再打，空的那邊。",
-   "y": null
+   "y": null,
+   "en": "Then hit the open side."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "四張，都一樣啊。",
-   "y": null
+   "y": null,
+   "en": "They're all the same."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 2.5,
    "words": 8,
    "text": "「我比較喜歡第一張。」",
-   "y": null
+   "y": null,
+   "en": "\"I like the first one best.\""
   }
  ],
  "labels": [],
@@ -209,7 +216,7 @@
    52.79
   ]
  ],
- "ig": "暗房裡掛了四張照片，順序全亂了。\n哪一張最先發生？先選好，再看答案。\n\n前四關慢慢看就有。\n第五關比較麻煩，照片裡的人會自己走去別張。\n\n看懂先後，其實就是看懂戰術：\n先把對手拉到一邊，下一球再打空的那邊。\n兩球是一起想的，不是打一球算一球。\n\n最後那四張……攝影師自己很滿意。\n\n你第五關有跟上嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "暗房裡掛了四張照片，順序全亂了。\n哪一張最先發生？先選好，再看答案。\n\n前四關慢慢看就有。\n第五關比較麻煩，照片裡的人會自己走去別張。\n\n看懂先後，其實就是看懂戰術：\n先把對手拉到一邊，下一球再打空的那邊。\n兩球是一起想的，不是打一球算一球。\n\n最後那四張……攝影師自己很滿意。\n\n你第五關有跟上嗎？\n\nFour photos, all out of order. Which one happened first? 📸 Reading the order is reading tactics: pull your opponent wide, then hit the open side. Think of the two shots as one plan.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "四張照片，哪一張最先發生？\n\n煎蛋很簡單，下雨也還好。\n第五關照片裡的人會自己走去別張，超煩。\n\n你卡在第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -220,5 +227,10 @@
    "先把他拉開，再打空的那邊",
    "網球基本戰術（打開場地、打空檔），教學講法，不是統計數字"
   ]
- ]
+ ],
+ "zh": "8406ba390cd6060cf3bcf4424b6f9a3c8a936433",
+ "en": {
+  "title": "Four photos. Which happened first?",
+  "ig": "Four photos, all out of order. Which one happened first? 📸 Reading the order is reading tactics: pull your opponent wide, then hit the open side. Think of the two shots as one plan."
+ }
 }

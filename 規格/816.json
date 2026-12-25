@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "An ice-cold pillow. Whose room is this?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看房間，猜主人。",
-   "y": null
+   "y": null,
+   "en": "See the room, guess the owner."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球袋，也是房間。",
-   "y": null
+   "y": null,
+   "en": "Your tennis bag is a room, too."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "水，毛巾，第二支拍子。",
-   "y": null
+   "y": null,
+   "en": "Water, a towel, a second racket."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "前一晚，先放好。",
-   "y": null
+   "y": null,
+   "en": "Pack them the night before."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "你的房間，該收了。",
-   "y": null
+   "y": null,
+   "en": "Your room needs cleaning."
   }
  ],
  "labels": [
@@ -266,7 +272,7 @@
    54.33
   ]
  ],
- "ig": "這是誰的房間？主人還沒回家，先從門上的洞偷看一下。\n\n一共五間，每一間五秒，看東西猜人。\n\n最後一間，我猜你一秒就認出來了。\n\n房間會說話，球袋也會。水、毛巾、第二支拍子都在，這個人今天是來打球的。拉開只有一支拍子跟上禮拜的襪子，線斷了就只好回家。\n\n今天晚上就做：睡覺前把球袋打開，放水、毛巾、第二支拍子（沒有第二支，就放一卷新的握把布）。三樣，一分鐘。\n\n最後一間像不像你家？沙發上那個手機也很像吧。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #猜猜看",
+ "ig": "這是誰的房間？主人還沒回家，先從門上的洞偷看一下。\n\n一共五間，每一間五秒，看東西猜人。\n\n最後一間，我猜你一秒就認出來了。\n\n房間會說話，球袋也會。水、毛巾、第二支拍子都在，這個人今天是來打球的。拉開只有一支拍子跟上禮拜的襪子，線斷了就只好回家。\n\n今天晚上就做：睡覺前把球袋打開，放水、毛巾、第二支拍子（沒有第二支，就放一卷新的握把布）。三樣，一分鐘。\n\n最後一間像不像你家？沙發上那個手機也很像吧。\n\nPeek through the door and guess who lives there 🚪 A tennis bag is a room, too. Tonight, pack three things: water, a towel, and a second racket. It takes a minute.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #猜猜看",
  "threads": "這是誰的房間？主人還沒回家，看東西猜人。\n\n第五間不用猜，你現在就坐在裡面。\n\n球袋也是一間房間：水、毛巾、第二支拍子，前一晚先放好。\n\n你的球袋現在打開，裡面最不該出現的是什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -281,5 +287,10 @@
    "最後一句",
    "劇情"
   ]
- ]
+ ],
+ "zh": "8406ba390cd6060cf3bcf4424b6f9a3c8a936433",
+ "en": {
+  "title": "An ice-cold pillow. Whose room is this?",
+  "ig": "Peek through the door and guess who lives there 🚪 A tennis bag is a room, too. Tonight, pack three things: water, a towel, and a second racket. It takes a minute."
+ }
 }

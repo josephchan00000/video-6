@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One periscope sweep. How many ships?"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "只掃一次，數船。",
-   "y": null
+   "y": null,
+   "en": "One sweep. Count the ships."
   },
   {
    "t": [
@@ -99,7 +101,8 @@
    "need": 1.8,
    "words": 2,
    "text": "三艘。",
-   "y": null
+   "y": null,
+   "en": "Three."
   },
   {
    "t": [
@@ -121,7 +124,8 @@
    "need": 1.8,
    "words": 2,
    "text": "四艘。",
-   "y": null
+   "y": null,
+   "en": "Four."
   },
   {
    "t": [
@@ -132,7 +136,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，起霧了。",
-   "y": null
+   "y": null,
+   "en": "Level 3: fog rolls in."
   },
   {
    "t": [
@@ -143,7 +148,8 @@
    "need": 1.8,
    "words": 2,
    "text": "五艘。",
-   "y": null
+   "y": null,
+   "en": "Five."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四關，浪很大。",
-   "y": null
+   "y": null,
+   "en": "Level 4: big waves."
   },
   {
    "t": [
@@ -165,7 +172,8 @@
    "need": 1.8,
    "words": 2,
    "text": "六艘。",
-   "y": null
+   "y": null,
+   "en": "Six."
   },
   {
    "t": [
@@ -176,7 +184,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，有假的。",
-   "y": null
+   "y": null,
+   "en": "Last level: there's a fake."
   },
   {
    "t": [
@@ -187,7 +196,8 @@
    "need": 2.0,
    "words": 6,
    "text": "六艘，不是七艘。",
-   "y": null
+   "y": null,
+   "en": "Six, not seven."
   },
   {
    "t": [
@@ -198,7 +208,8 @@
    "need": 2.75,
    "words": 9,
    "text": "眼睛在跑，是看不到的。",
-   "y": null
+   "y": null,
+   "en": "Moving eyes don't really see."
   },
   {
    "t": [
@@ -209,7 +220,8 @@
    "need": 2.5,
    "words": 8,
    "text": "停下來，才看得清楚。",
-   "y": null
+   "y": null,
+   "en": "Stop them, and it gets clear."
   },
   {
    "t": [
@@ -220,7 +232,8 @@
    "need": 3.0,
    "words": 10,
    "text": "對手打到球，眼睛先停好。",
-   "y": null
+   "y": null,
+   "en": "Eyes still when your opponent hits."
   },
   {
    "t": [
@@ -231,7 +244,8 @@
    "need": 2.0,
    "words": 6,
    "text": "有一艘，是鯊魚。",
-   "y": null
+   "y": null,
+   "en": "One of them was a shark."
   }
  ],
  "labels": [],
@@ -265,7 +279,7 @@
    58.33
   ]
  ],
- "ig": "潛望鏡只掃一次，海上有幾艘船？\n\n五關，一關比一關快。第三關起霧，第四關浪很大，最後一關有一艘是假的。\n\n為什麼會漏掉？因為眼睛在快速移動的時候，看東西的能力會變差；停下來的那一下，才是真的在看。\n\n打球也一樣：對手打到球的那一瞬間，眼睛先停好，不要還在跑。\n\n你最後一關數到幾艘？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "潛望鏡只掃一次，海上有幾艘船？\n\n五關，一關比一關快。第三關起霧，第四關浪很大，最後一關有一艘是假的。\n\n為什麼會漏掉？因為眼睛在快速移動的時候，看東西的能力會變差；停下來的那一下，才是真的在看。\n\n打球也一樣：對手打到球的那一瞬間，眼睛先停好，不要還在跑。\n\n你最後一關數到幾艘？\n\nOne sweep of the periscope. How many ships did you count? 🚢 Your vision drops while your eyes are racing. So the moment your opponent hits, hold your eyes still.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "潛望鏡只掃一次，海上有幾艘船？\n\n我最後一關數到七艘，答案是六艘。\n\n眼睛在跑的時候其實看不清楚，停下來才算數。對手打到球那一下，眼睛先停好。\n\n你數到幾艘？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -284,5 +298,10 @@
    "公平",
    "每一艘都完整掃過圓形視野，最快一關也看得到大約 0.6 秒（視野 28 度，92 度掃 2.1 秒）"
   ]
- ]
+ ],
+ "zh": "8406ba390cd6060cf3bcf4424b6f9a3c8a936433",
+ "en": {
+  "title": "One periscope sweep. How many ships?",
+  "ig": "One sweep of the periscope. How many ships did you count? 🚢 Your vision drops while your eyes are racing. So the moment your opponent hits, hold your eyes still."
+ }
 }
