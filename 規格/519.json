@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball hits your racket twice: legal?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "I knocked once. It knocked twice."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "Two touches on the racket. A foul?"
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1332,
     1423
-   ]
+   ],
+   "en": "One swing, two touches by accident:"
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "not a foul. Play on."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Stop, then push it again"
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "on purpose: that's a foul."
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Don't count the knocks."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Count the swings."
   },
   {
    "t": [
@@ -192,7 +201,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "Practice this today:"
   },
   {
    "t": [
@@ -206,7 +216,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "one swing, all the way through."
   },
   {
    "t": [
@@ -220,7 +231,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "There's nobody behind the door."
   },
   {
    "t": [
@@ -234,7 +246,8 @@
    "y": [
     1302,
     1453
-   ]
+   ],
+   "en": "…Really."
   }
  ],
  "labels": [
@@ -365,7 +378,7 @@
    50.58
   ]
  ],
- "ig": "一拍打出去，叩、叩，碰到兩下。算犯規嗎？🚪\n\n看的不是響幾下，是你揮了幾次。\n\n👉 同一次揮拍，不小心碰到兩下：不算犯規，繼續打\n👉 打完停下來，又推第二次：故意的，就犯規，這分給對方\n\n沒有裁判的時候，由打的人自己說。所以老實一點。\n\n今天就練這個：揮一次，就揮到底，中間不要停。\n\n門後面沒有人。……真的。\n\n你打過「叩、叩」的球嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "一拍打出去，叩、叩，碰到兩下。算犯規嗎？🚪\n\n看的不是響幾下，是你揮了幾次。\n\n👉 同一次揮拍，不小心碰到兩下：不算犯規，繼續打\n👉 打完停下來，又推第二次：故意的，就犯規，這分給對方\n\n沒有裁判的時候，由打的人自己說。所以老實一點。\n\n今天就練這個：揮一次，就揮到底，中間不要停。\n\n門後面沒有人。……真的。\n\n你打過「叩、叩」的球嗎？\n\nTwo touches on one swing? Accidents are legal, play on. A second push on purpose is a foul 🚪\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "一拍打出去，叩、叩，碰到兩下，算犯規嗎？\n\n同一次揮拍，不小心碰到兩下，不算。\n\n停下來又推第二次，才算。\n\n不是看響幾下，是看你揮了幾次。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -376,5 +389,10 @@
    "沒有裁判時，由打球的人自己判定有沒有兩次推",
    "USTA「What's the call? Who calls double hits?」2017-01-11"
   ]
- ]
+ ],
+ "zh": "5e292afb3fc2a29e3f00caf210d21badd2e3be90",
+ "en": {
+  "title": "Ball hits your racket twice: legal?",
+  "ig": "Two touches on one swing? Accidents are legal, play on. A second push on purpose is a foul 🚪"
+ }
 }

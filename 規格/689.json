@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Press when the dog bites the disc!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "咬到那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen the frame he bites."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，近的。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，遠的。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，有風。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，兩個。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一關，披薩。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "跳高壓球，也一樣。",
-   "y": null
+   "y": null,
+   "en": "A jump smash works the same way."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.0,
    "words": 6,
    "text": "人先到，手再到。",
-   "y": null
+   "y": null,
+   "en": "Feet get there first, then the arm."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "那是我的晚餐。",
-   "y": null
+   "y": null,
+   "en": "That was my dinner."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 2,
    "text": "好吃。",
-   "y": null
+   "y": null,
+   "en": "Delicious."
   }
  ],
  "labels": [
@@ -398,7 +409,7 @@
    42.25
   ]
  ],
- "ig": "狗狗咬到飛盤那一格，按住螢幕。🐶🥏\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：近的、遠的、有風、兩個飛盤。\n最後一關飛過來的，是別人的晚餐。\n\n看牠怎麼接：腳先跑到，嘴巴再張開。\n打高壓球也一樣。很多人球一高就先舉手，腳還留在原地。人先到球的下面，手再出去。\n\n你按到幾分？傳給家裡有狗的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "狗狗咬到飛盤那一格，按住螢幕。🐶🥏\n\n畫面上會告訴你：早了幾分，晚了幾分。\n剛剛好那一格，一百分。\n\n一共五關：近的、遠的、有風、兩個飛盤。\n最後一關飛過來的，是別人的晚餐。\n\n看牠怎麼接：腳先跑到，嘴巴再張開。\n打高壓球也一樣。很多人球一高就先舉手，腳還留在原地。人先到球的下面，手再出去。\n\n你按到幾分？傳給家裡有狗的朋友。\n\nHold the screen on the exact frame he bites 🐶 Smashes work the same way: get your feet under the ball first, then swing.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "狗狗咬到飛盤那一格，按住螢幕🐶🥏\n\n五關，最後一關飛過來的是披薩。\n打高壓球也一樣：人先到，手再到。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -413,5 +424,10 @@
    "狗、飛盤、披薩",
    "劇情；狗是網球做的，不要給真的狗吃披薩"
   ]
- ]
+ ],
+ "zh": "5e292afb3fc2a29e3f00caf210d21badd2e3be90",
+ "en": {
+  "title": "Press when the dog bites the disc!",
+  "ig": "Hold the screen on the exact frame he bites 🐶 Smashes work the same way: get your feet under the ball first, then swing."
+ }
 }
