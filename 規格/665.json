@@ -71,7 +71,7 @@
     1240,
     1560
    ],
-   "en": "Hold the screen. Which oddball are you?"
+   "en": "Hold the screen. Which weirdo are you?"
   },
   {
    "t": [
@@ -83,7 +83,7 @@
    "words": 9,
    "text": "按住螢幕，看你抽到誰。",
    "y": null,
-   "en": "Hold the screen to see who you get."
+   "en": "Hold the screen. Who do you get?"
   },
   {
    "t": [
@@ -98,7 +98,7 @@
     258,
     311
    ],
-   "en": "Round one: you are…"
+   "en": "Round 1: this is you."
   },
   {
    "t": [
@@ -125,7 +125,7 @@
     258,
     311
    ],
-   "en": "Round two: your tennis buddy is…"
+   "en": "Round 2: your tennis buddy."
   },
   {
    "t": [
@@ -152,7 +152,7 @@
     258,
     311
    ],
-   "en": "Round three: your coach is…"
+   "en": "Round 3: your coach."
   },
   {
    "t": [
@@ -164,7 +164,7 @@
    "words": 8,
    "text": "沒抽到的，都在看你。",
    "y": null,
-   "en": "The ones you didn't get are watching."
+   "en": "The ones you didn't draw are watching."
   },
   {
    "t": [
@@ -176,7 +176,7 @@
    "words": 6,
    "text": "抽到誰都一樣，",
    "y": null,
-   "en": "Whoever you got,"
+   "en": "No matter who you got,"
   },
   {
    "t": [
@@ -188,7 +188,7 @@
    "words": 8,
    "text": "先打最有把握的球。",
    "y": null,
-   "en": "play your safest shot first."
+   "en": "start with the shot you trust most."
   }
  ],
  "labels": [
@@ -442,7 +442,7 @@
    43.5
   ]
  ],
- "ig": "按住螢幕，看你是哪一隻怪咖👇\n\n第一輪：你自己\n第二輪：你的球友\n第三輪：你的教練\n\n一共 155 隻，一隻只出現 0.17 秒。\n停在哪一張，就是哪一張，不准重抽。\n（好啦，可以重抽一次。）\n\n我們的小提醒：抽到誰都一樣，比賽緊張的時候，先打自己最有把握的那一球。\n\n截圖，傳給你第一個想到的人。\n\nHold the screen: which oddball are you? 👇 155 characters, 0.17 seconds each. Draw yourself, your tennis buddy and your coach, then send it to the first person you thought of.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #測驗",
+ "ig": "按住螢幕，看你是哪一隻怪咖👇\n\n第一輪：你自己\n第二輪：你的球友\n第三輪：你的教練\n\n一共 155 隻，一隻只出現 0.17 秒。\n停在哪一張，就是哪一張，不准重抽。\n（好啦，可以重抽一次。）\n\n我們的小提醒：抽到誰都一樣，比賽緊張的時候，先打自己最有把握的那一球。\n\n截圖，傳給你第一個想到的人。\n\nHold the screen: first you, then your tennis buddy, then your coach. 155 weirdos, 0.17 seconds each, and whoever you stop on is final. (Okay, one redraw.) 🎴\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #測驗",
  "threads": "按住螢幕，看你是哪一隻怪咖。\n\n155 隻，一隻只出現 0.17 秒。\n停在哪一張，就是哪一張。\n\n第二輪是你的球友，第三輪是你的教練。\n\n（抽到酷便便的人不要難過，那張是五顆星。）\n\n你抽到誰？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -454,9 +454,9 @@
    "tennisfiles.com〈How to Handle the Pressure on Big Points〉：關鍵分打自己的強項、打成功率高的球；tennisserver.com Mike Whittington〈Play Percentage Doubles For Better Results〉：先知道自己在壓力下哪一種球最有把握"
   ]
  ],
- "zh": "fa0b098f3fd44971467635effd1791924d4fe875",
+ "zh": "5e292afb3fc2a29e3f00caf210d21badd2e3be90",
  "en": {
-  "title": "Hold the screen. Which oddball are you?",
-  "ig": "Hold the screen: which oddball are you? 👇 155 characters, 0.17 seconds each. Draw yourself, your tennis buddy and your coach, then send it to the first person you thought of."
+  "title": "Hold the screen. Which weirdo are you?",
+  "ig": "Hold the screen: first you, then your tennis buddy, then your coach. 155 weirdos, 0.17 seconds each, and whoever you stop on is final. (Okay, one redraw.) 🎴"
  }
 }
