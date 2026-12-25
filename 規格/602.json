@@ -1,0 +1,299 @@
+{
+ "id": "602",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "雞跟蛋去辦出生證明_櫃台說少一張",
+ "file": "影片/602_雞跟蛋去辦出生證明_櫃台說少一張.mp4",
+ "cover": "首圖/602_雞跟蛋去辦出生證明_櫃台說少一張.jpg",
+ "music": "音軌/602_雞跟蛋去辦出生證明_櫃台說少一張_音樂.m4a",
+ "sfx": "音軌/602_雞跟蛋去辦出生證明_櫃台說少一張_音效.m4a",
+ "key": "少一張",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 50.0,
+ "opening": [
+  0,
+  4.25
+ ],
+ "shots": [
+  [
+   0.0,
+   4.25
+  ],
+  [
+   4.25,
+   8.0
+  ],
+  [
+   8.0,
+   11.12
+  ],
+  [
+   11.12,
+   15.62
+  ],
+  [
+   15.62,
+   19.25
+  ],
+  [
+   19.25,
+   22.25
+  ],
+  [
+   22.25,
+   24.5
+  ],
+  [
+   24.5,
+   30.0
+  ],
+  [
+   30.0,
+   32.5
+  ],
+  [
+   32.5,
+   35.0
+  ],
+  [
+   35.0,
+   39.75
+  ],
+  [
+   39.75,
+   42.25
+  ],
+  [
+   42.25,
+   44.75
+  ],
+  [
+   44.75,
+   47.0
+  ],
+  [
+   47.0,
+   50.0
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.25
+   ],
+   "need": 4.25,
+   "words": 15,
+   "text": "雞跟蛋去辦出生證明／櫃台說：少一張",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A chicken and an egg need birth certificates."
+  },
+  {
+   "t": [
+    4.75,
+    7.75
+   ],
+   "stays": 7.75,
+   "need": 3.0,
+   "words": 10,
+   "text": "「來賓一號，請問要辦什麼？」",
+   "y": null,
+   "en": "\"Number one. How can I help?\""
+  },
+  {
+   "t": [
+    8.29,
+    10.79
+   ],
+   "stays": 10.79,
+   "need": 2.5,
+   "words": 8,
+   "text": "「我們要辦出生證明。」",
+   "y": null,
+   "en": "\"We need birth certificates.\""
+  },
+  {
+   "t": [
+    11.42,
+    13.42
+   ],
+   "stays": 13.42,
+   "need": 2.0,
+   "words": 6,
+   "text": "「照片是你本人？」",
+   "y": null,
+   "en": "\"Is this you in the photo?\""
+  },
+  {
+   "t": [
+    13.58,
+    15.38
+   ],
+   "stays": 15.38,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……以前的。」",
+   "y": null,
+   "en": "\"...It used to be.\""
+  },
+  {
+   "t": [
+    16.75,
+    19.0
+   ],
+   "stays": 19.0,
+   "need": 2.25,
+   "words": 7,
+   "text": "「雞的，要先附蛋的。」",
+   "y": null,
+   "en": "\"First I need the egg's.\""
+  },
+  {
+   "t": [
+    19.79,
+    22.04
+   ],
+   "stays": 22.04,
+   "need": 2.25,
+   "words": 7,
+   "text": "「蛋的，要先附雞的。」",
+   "y": null,
+   "en": "\"First I need the chicken's.\""
+  },
+  {
+   "t": [
+    24.75,
+    26.75
+   ],
+   "stays": 26.75,
+   "need": 2.0,
+   "words": 6,
+   "text": "「這個要去五號。」",
+   "y": null,
+   "en": "\"That's window five.\""
+  },
+  {
+   "t": [
+    26.92,
+    28.92
+   ],
+   "stays": 28.92,
+   "need": 2.0,
+   "words": 6,
+   "text": "「這個要去三號。」",
+   "y": null,
+   "en": "\"That's window three.\""
+  },
+  {
+   "t": [
+    30.25,
+    32.05
+   ],
+   "stays": 32.05,
+   "need": 1.8,
+   "words": 5,
+   "text": "「二號，還在等。」",
+   "y": null,
+   "en": "\"Number two is still waiting.\""
+  },
+  {
+   "t": [
+    32.83,
+    34.63
+   ],
+   "stays": 34.63,
+   "need": 1.8,
+   "words": 5,
+   "text": "「我請主任來。」",
+   "y": null,
+   "en": "\"I'll get my supervisor.\""
+  },
+  {
+   "t": [
+    36.75,
+    39.5
+   ],
+   "stays": 39.5,
+   "need": 2.75,
+   "words": 9,
+   "text": "「兩位，我可以一起處理。」",
+   "y": null,
+   "en": "\"I can take care of you both. Together.\""
+  },
+  {
+   "t": [
+    42.75,
+    44.55
+   ],
+   "stays": 44.55,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……下一位。」",
+   "y": null,
+   "en": "\"...Next.\""
+  },
+  {
+   "t": [
+    45.0,
+    46.8
+   ],
+   "stays": 46.8,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……終於。」",
+   "y": null,
+   "en": "\"...Finally.\""
+  },
+  {
+   "t": [
+    47.54,
+    49.34
+   ],
+   "stays": 49.34,
+   "need": 1.8,
+   "words": 5,
+   "text": "「照片，要重拍。」",
+   "y": null,
+   "en": "\"You need a new photo.\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   15.38,
+   16.75
+  ],
+  [
+   22.04,
+   24.75
+  ],
+  [
+   28.92,
+   30.25
+  ],
+  [
+   34.63,
+   36.75
+  ],
+  [
+   39.5,
+   42.75
+  ]
+ ],
+ "ig": "雞跟蛋，一起去辦出生證明。\n\n櫃台：「雞的，要先附蛋的。」\n櫃台：「蛋的，要先附雞的。」\n\n兩個人站在那邊，互看了很久。\n\n「這個要去五號。」\n「這個要去三號。」\n五號跟三號，是同一個人。\n\n「二號，還在等。」（二號已經剩骨頭了）💀\n\n傳給那個，每次去辦事都會少帶一張的朋友。\n\nA chicken and an egg go to the registry office for birth certificates. For the chicken's, he needs the egg's first. For the egg's, he needs the chicken's first. Window five? Same clerk as window three. Number two is still waiting. He's a skeleton now. 💀 Send this to the friend who always forgets one form.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #公務員 #上班日常",
+ "threads": "雞跟蛋去辦出生證明。\n\n「雞的，要先附蛋的。」\n「蛋的，要先附雞的。」\n\n然後叫他們去五號。\n五號叫他們回三號。\n五號跟三號是同一個人。\n\n最後主任出來了，說：\n「兩位，我可以一起處理。」\n\n主任是一支平底鍋。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [],
+ "en": {
+  "title": "A chicken and an egg need birth certificates.",
+  "ig": "A chicken and an egg go to the registry office for birth certificates. For the chicken's, he needs the egg's first. For the egg's, he needs the chicken's first. Window five? Same clerk as window three. Number two is still waiting. He's a skeleton now. 💀 Send this to the friend who always forgets one form."
+ }
+}
