@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Weird stripes. Pull, and he runs"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先猜，他在做什麼。",
-   "y": null
+   "y": null,
+   "en": "Guess first: what's he doing?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一張照片，看不出好壞。",
-   "y": null
+   "y": null,
+   "en": "One photo can't tell you if it's good."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.0,
    "words": 6,
    "text": "要看，前後三張。",
-   "y": null
+   "y": null,
+   "en": "Look at three in a row."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "動作，要連起來看。",
-   "y": null
+   "y": null,
+   "en": "See the whole motion, not one shot."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 4,
    "text": "「再拉一次。」",
-   "y": null
+   "y": null,
+   "en": "\"Pull it again.\""
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「我還沒跑完。」",
-   "y": null
+   "y": null,
+   "en": "\"I'm not done running.\""
   }
  ],
  "labels": [],
@@ -209,7 +216,7 @@
    49.5
   ]
  ],
- "ig": "一張看不懂的條紋圖，蓋上畫滿黑線的透明片，一拉，裡面的人就開始動。\n\n這是真的可以做的老玩具：把六張圖切成細條排在一起，黑線一次只讓你看到其中一張。\n\n先猜他在做什麼，再看答案。\n五關，最後一關他會停下來。\n\n打球也一樣，一張照片看不出好壞，要看前後三張：\n拉拍、碰到球、收拍，連起來看才知道哪裡斷掉。\n\n你猜對幾個？最後一關有沒有嚇到？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一張看不懂的條紋圖，蓋上畫滿黑線的透明片，一拉，裡面的人就開始動。\n\n這是真的可以做的老玩具：把六張圖切成細條排在一起，黑線一次只讓你看到其中一張。\n\n先猜他在做什麼，再看答案。\n五關，最後一關他會停下來。\n\n打球也一樣，一張照片看不出好壞，要看前後三張：\n拉拍、碰到球、收拍，連起來看才知道哪裡斷掉。\n\n你猜對幾個？最後一關有沒有嚇到？\n\nSlide a striped sheet over a weird picture, and the person inside starts to move 🎞️ One photo can't tell you if a swing is good. Look at three: racket back, contact, finish.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一張看不懂的條紋圖，蓋上黑線的透明片，一拉，裡面的人就開始動。\n\n先猜他在做什麼，再看答案。最後一關他會停下來。\n\n你猜對幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -220,5 +227,10 @@
    "一張照片看不出好壞，要看前後三張",
    "教學講法：看影片一格一格看拉拍、碰球、收拍，不是統計數字"
   ]
- ]
+ ],
+ "zh": "f7ee180ee630518032179dcbdd85e5478c36e91d",
+ "en": {
+  "title": "Weird stripes. Pull, and he runs",
+  "ig": "Slide a striped sheet over a weird picture, and the person inside starts to move 🎞️ One photo can't tell you if a swing is good. Look at three: racket back, contact, finish."
+ }
 }

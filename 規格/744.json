@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You'll say \"same.\" You'll be wrong"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 1.8,
    "words": 5,
    "text": "先猜，我再量。",
-   "y": null
+   "y": null,
+   "en": "Guess, then I'll measure."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球場也會騙你。",
-   "y": null
+   "y": null,
+   "en": "The court tricks you, too."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.25,
    "words": 11,
    "text": "遠的線看起來短，其實一樣。",
-   "y": null
+   "y": null,
+   "en": "The far line looks shorter. It's the same."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.75,
    "words": 9,
    "text": "所以斜線，要打深一點。",
-   "y": null
+   "y": null,
+   "en": "So hit your crosscourts deeper."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.0,
    "words": 6,
    "text": "真的不一樣啦！",
-   "y": null
+   "y": null,
+   "en": "They really are different!"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "相信我。",
-   "y": null
+   "y": null,
+   "en": "Trust me."
   }
  ],
  "labels": [
@@ -400,7 +407,7 @@
    48.83
   ]
  ],
- "ig": "上面下面兩條線，哪一條比較長？📏\n\n先猜，我再拿布尺量給你看。\n五關：比線、比扣子、比彎不彎、比桌子，最後一關大家都猜錯。\n\n不服氣的話，拿尺量螢幕，真的。\n\n球場也一樣會騙你。站在底線看過去，對面那條底線看起來好短，其實跟你腳下這條一樣寬。斜線又比直線遠一公尺多，所以很多人打斜線都掉太淺。\n\n今天就練：打斜線的時候，瞄準比你以為的再深一步的地方。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "上面下面兩條線，哪一條比較長？📏\n\n先猜，我再拿布尺量給你看。\n五關：比線、比扣子、比彎不彎、比桌子，最後一關大家都猜錯。\n\n不服氣的話，拿尺量螢幕，真的。\n\n球場也一樣會騙你。站在底線看過去，對面那條底線看起來好短，其實跟你腳下這條一樣寬。斜線又比直線遠一公尺多，所以很多人打斜線都掉太淺。\n\n今天就練：打斜線的時候，瞄準比你以為的再深一步的地方。\n\n你答對幾關？\n\nWhich line is longer? Guess, then watch me measure 📏 The court fools you the same way: the far baseline is as wide as yours. And crosscourt is over a meter longer, so aim deeper than feels right.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰📏 上面下面兩條線，哪一條比較長？先猜，我再量給你看。\n\n最後一關，大家都猜錯。\n\n球場也會騙你：對面底線看起來短，其實一樣寬。斜線又更遠，記得打深一點。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -419,5 +426,10 @@
    "斜線比直線遠一公尺多",
    "算的：√(23.77² + 8.23²) = 25.15 公尺，比 23.77 多 1.38 公尺"
   ]
- ]
+ ],
+ "zh": "f7ee180ee630518032179dcbdd85e5478c36e91d",
+ "en": {
+  "title": "You'll say \"same.\" You'll be wrong",
+  "ig": "Which line is longer? Guess, then watch me measure 📏 The court fools you the same way: the far baseline is as wide as yours. And crosscourt is over a meter longer, so aim deeper than feels right."
+ }
 }
