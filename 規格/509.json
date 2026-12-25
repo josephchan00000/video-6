@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "You catch a serve going out. Whose point?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Ding-dong. A ball for you."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     848,
     1428
-   ]
+   ],
+   "en": "It's going out, and he catches it."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "Touch it before it lands,"
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     104,
     1432
-   ]
+   ],
+   "en": "and the server wins the point."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "Same if it hits your partner."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1323,
     1432
-   ]
+   ],
+   "en": "If it clips the net first, replay it."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "So when a serve is going out,"
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1322,
     1434
-   ]
+   ],
+   "en": "get out of the way!"
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1321,
     1434
-   ]
+   ],
+   "en": "What's this?"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1302,
     1453
-   ]
+   ],
+   "en": "…It's a point."
   }
  ],
  "labels": [
@@ -333,7 +344,7 @@
    50.75
   ]
  ],
- "ig": "發球快出界了，你順手把它接住。算誰的？📦\n\n算發球的人得分。\n\n球還沒落地就碰到你，就是你「簽收」了：\n👉 打到你、你的衣服、你用手接，都算\n👉 雙打打到你的搭檔，也一樣\n👉 就算那顆球明明會出界，也一樣\n\n只有一種例外：球先擦到網子，才打到人，那就重發。\n\n所以站後面一點，看到快出界的發球，閃開就好，讓它落地。\n\n這是什麼？……是一分（給對面的）。\n\n你以前是不是也接過？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
+ "ig": "發球快出界了，你順手把它接住。算誰的？📦\n\n算發球的人得分。\n\n球還沒落地就碰到你，就是你「簽收」了：\n👉 打到你、你的衣服、你用手接，都算\n👉 雙打打到你的搭檔，也一樣\n👉 就算那顆球明明會出界，也一樣\n\n只有一種例外：球先擦到網子，才打到人，那就重發。\n\n所以站後面一點，看到快出界的發球，閃開就好，讓它落地。\n\n這是什麼？……是一分（給對面的）。\n\n你以前是不是也接過？\n\nA serve is flying long and you catch it. Whose point? The server's 📦 Touch it before it lands and you've signed for it, even if it was going out. In doubles, your partner counts too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #網球規則",
  "threads": "發球明明要出界，你用手接住，算誰的？\n\n算發球的人得分。球還沒落地就碰到你，或你的搭檔，都算。\n\n例外只有一個：先擦到網子才打到人，重發。\n\n快出界的球，閃開就好。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -344,5 +355,10 @@
    "先擦網再打到人，重發",
    "ITF Rule 22(a)，tennis.com「Court of Appeals」引用原文：發球碰到網子後，在落地前碰到接球員或搭檔，重發"
   ]
- ]
+ ],
+ "zh": "3d6f65f0a6e46ff73c988e04d4a1faa242cacf1c",
+ "en": {
+  "title": "You catch a serve going out. Whose point?",
+  "ig": "A serve is flying long and you catch it. Whose point? The server's 📦 Touch it before it lands and you've signed for it, even if it was going out. In doubles, your partner counts too."
+ }
 }

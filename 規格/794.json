@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The music stops. Can you keep the beat?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "跟著數，第四拍按住。",
-   "y": null
+   "y": null,
+   "en": "Count along. Hold on beat four."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球落地，數「彈」。",
-   "y": null
+   "y": null,
+   "en": "When it bounces, say \"bounce.\""
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 1.8,
    "words": 5,
    "text": "打到球，數「打」。",
-   "y": null
+   "y": null,
+   "en": "When you hit it, say \"hit.\""
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.25,
    "words": 7,
    "text": "數慢了，就是晚打。",
-   "y": null
+   "y": null,
+   "en": "Say it late, and you hit it late."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 1.8,
    "words": 4,
    "text": "噓，我在數。",
-   "y": null
+   "y": null,
+   "en": "Shh. I'm counting."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不是我拍的。",
-   "y": null
+   "y": null,
+   "en": "That clap wasn't me."
   }
  ],
  "labels": [
@@ -364,7 +371,7 @@
    45.58
   ]
  ],
- "ig": "你的節奏感有多準？開聲音玩。🥁\n\n玩法：\n1. 跟著鼓數拍子\n2. 第一關第四拍按，後面都是第八拍按\n3. 音樂會停掉，你要自己在心裡數完\n\n按下去，畫面會寫你早了還是晚了幾毫秒。最後一關，旁邊有人亂拍手。\n\n打球也可以這樣數：球落地，心裡數「彈」；打到球，數「打」。\n數得慢了，就是打得晚了，自己聽得出來。每天熱身數五分鐘，節奏會越來越穩。\n\n你差幾毫秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "你的節奏感有多準？開聲音玩。🥁\n\n玩法：\n1. 跟著鼓數拍子\n2. 第一關第四拍按，後面都是第八拍按\n3. 音樂會停掉，你要自己在心裡數完\n\n按下去，畫面會寫你早了還是晚了幾毫秒。最後一關，旁邊有人亂拍手。\n\n打球也可以這樣數：球落地，心裡數「彈」；打到球，數「打」。\n數得慢了，就是打得晚了，自己聽得出來。每天熱身數五分鐘，節奏會越來越穩。\n\n你差幾毫秒？\n\nSound on 🥁 Count with the drum and hold the screen on beat four, then on beat eight. The music will stop, so keep counting in your head. In tennis, say \"bounce\" and \"hit\" and you'll hear if you're late.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "你的節奏感有多準？開聲音玩。🥁\n\n跟著鼓數，音樂會停掉，你自己在心裡數到第八拍，點一下畫面。\n\n上面會寫你早了還是晚了幾毫秒。\n\n你差幾毫秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -379,5 +386,10 @@
    "旁邊有人亂拍手",
    "劇情"
   ]
- ]
+ ],
+ "zh": "3d6f65f0a6e46ff73c988e04d4a1faa242cacf1c",
+ "en": {
+  "title": "The music stops. Can you keep the beat?",
+  "ig": "Sound on 🥁 Count with the drum and hold the screen on beat four, then on beat eight. The music will stop, so keep counting in your head. In tennis, say \"bounce\" and \"hit\" and you'll hear if you're late."
+ }
 }

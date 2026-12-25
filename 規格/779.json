@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One of these is different. Find it."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "找出，不一樣的字。",
-   "y": null
+   "y": null,
+   "en": "Find the odd one out."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.75,
    "words": 9,
    "text": "不要看一團，看一個點。",
-   "y": null
+   "y": null,
+   "en": "Don't look at the whole. Pick one spot."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球飛來，看它往哪轉。",
-   "y": null
+   "y": null,
+   "en": "On an incoming ball, watch the spin."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 5,
    "text": "我寫錯而已。",
-   "y": null
+   "y": null,
+   "en": "I just made a typo."
   }
  ],
  "labels": [
@@ -226,7 +231,7 @@
    52.08
   ]
  ],
- "ig": "哪一個字不一樣？每一關五秒。\n\n一、網\n二、拍\n三、場\n四、贏（這關很難，請戴眼鏡）\n五、勝\n\n最後一關找不到的人，再看一次，不要只看字。\n\n眼睛一次看一整片，每個字都長得一樣。要一個一個看，才會看到不一樣的那一個。\n\n球也是。看「一顆黃黃的」飛過來，跟看「那條白線往哪邊轉」，差很多。看得到它怎麼轉，才知道它彈起來會往前衝，還是停在那邊。\n\n今天就練：對打的時候，球彈起來那一下，在心裡說「上旋」或「下旋」，說十球。\n\n你第幾關卡住？傳給那個說自己眼睛很好的朋友。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #找字",
+ "ig": "哪一個字不一樣？每一關五秒。\n\n一、網\n二、拍\n三、場\n四、贏（這關很難，請戴眼鏡）\n五、勝\n\n最後一關找不到的人，再看一次，不要只看字。\n\n眼睛一次看一整片，每個字都長得一樣。要一個一個看，才會看到不一樣的那一個。\n\n球也是。看「一顆黃黃的」飛過來，跟看「那條白線往哪邊轉」，差很多。看得到它怎麼轉，才知道它彈起來會往前衝，還是停在那邊。\n\n今天就練：對打的時候，球彈起來那一下，在心裡說「上旋」或「下旋」，說十球。\n\n你第幾關卡住？傳給那個說自己眼睛很好的朋友。\n\nNo Chinese needed: one character on the wall is different. Five seconds per round 🔍 Don't look at the whole wall, look at one at a time. Same with a tennis ball: watch which way the seams turn.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #找字",
  "threads": "哪一個字不一樣？每一關五秒。\n\n第四關請戴眼鏡。\n第五關不要只看字。\n\n看球也一樣：不要看一團黃黃的，看那條白線往哪邊轉。\n\n你第幾關卡住？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -245,5 +250,10 @@
    "他寫錯而已",
    "劇情"
   ]
- ]
+ ],
+ "zh": "3d6f65f0a6e46ff73c988e04d4a1faa242cacf1c",
+ "en": {
+  "title": "One of these is different. Find it.",
+  "ig": "No Chinese needed: one character on the wall is different. Five seconds per round 🔍 Don't look at the whole wall, look at one at a time. Same with a tennis ball: watch which way the seams turn."
+ }
 }
