@@ -51,7 +51,7 @@
     1240,
     1560
    ],
-   "en": "He yells \"It's gonna pop!\" Ears covered?"
+   "en": "\"It's gonna blow!\" Cover your ears in time?"
   },
   {
    "t": [
@@ -63,7 +63,7 @@
    "words": 5,
    "text": "「磅」那一格，按！",
    "y": null,
-   "en": "Press on the BANG!"
+   "en": "Press right on the BOOM!"
   },
   {
    "t": [
@@ -130,7 +130,7 @@
    "words": 8,
    "text": "不要等到聽見聲音。",
    "y": null,
-   "en": "Don't wait until you hear it."
+   "en": "Don't wait to hear it."
   },
   {
    "t": [
@@ -142,7 +142,7 @@
    "words": 5,
    "text": "對手一拉拍，",
    "y": null,
-   "en": "When your opponent takes it back,"
+   "en": "When they take the racket back,"
   },
   {
    "t": [
@@ -154,7 +154,7 @@
    "words": 8,
    "text": "你的拍子也要拉好。",
    "y": null,
-   "en": "your racket should be back too."
+   "en": "yours should be back too."
   },
   {
    "t": [
@@ -169,7 +169,7 @@
     579,
     659
    ],
-   "en": "Sir, how much is a bag?"
+   "en": "Sir, how much for a bag?"
   },
   {
    "t": [
@@ -593,7 +593,7 @@
    43.46
   ]
  ],
- "ig": "廟口的爆米香要爆了，摀耳朵！🍚\n\n「磅」一聲、袋子整個鼓起來的那一格，按！\n\n阿伯很愛喊「要爆了喔」，喊了不一定爆。他打哈欠的時候反而爆了。\n最後一關連指針都掉了，只能看大家什麼時候摀耳朵。\n\n秘訣：不要聽他喊，看指針。\n\n打球也一樣，等聽到對手「碰」一聲才動，拍子一定來不及。\n對手一拉拍，你就跟著把拍子拉好，球過來只剩一件事：打。\n\n今天就練：對手手一往後，你的拍子就往後。\n\n你小時候會站很遠摀耳朵，還是站最前面？\n\nA popped-rice cannon at a temple fair: press on the bang 🍚 Don't listen to him, watch the needle. On court too: when he takes his racket back, take yours back.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "廟口的爆米香要爆了，摀耳朵！🍚\n\n「磅」一聲、袋子整個鼓起來的那一格，按！\n\n阿伯很愛喊「要爆了喔」，喊了不一定爆。他打哈欠的時候反而爆了。\n最後一關連指針都掉了，只能看大家什麼時候摀耳朵。\n\n秘訣：不要聽他喊，看指針。\n\n打球也一樣，等聽到對手「碰」一聲才動，拍子一定來不及。\n對手一拉拍，你就跟著把拍子拉好，球過來只剩一件事：打。\n\n今天就練：對手手一往後，你的拍子就往後。\n\n你小時候會站很遠摀耳朵，還是站最前面？\n\nA street rice popper is about to blow 🍚 Press the moment it goes boom. The old man loves to yell \"it's gonna blow,\" but watch the needle, not him. In tennis, racket back when theirs goes back, not when you hear the hit.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🍚 廟口爆米香，「磅」一聲袋子鼓起來那一格，按！\n\n阿伯喊「要爆了喔」不一定爆，看指針比較準。\n\n打球也是：對手一拉拍，你的拍子就先拉好，不要等到聽見聲音。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -611,7 +611,7 @@
  ],
  "zh": "a8aee3d61aebd7cd0a70321cf02506d182f69eb5",
  "en": {
-  "title": "He yells \"It's gonna pop!\" Ears covered?",
-  "ig": "A popped-rice cannon at a temple fair: press on the bang 🍚 Don't listen to him, watch the needle. On court too: when he takes his racket back, take yours back."
+  "title": "\"It's gonna blow!\" Cover your ears in time?",
+  "ig": "A street rice popper is about to blow 🍚 Press the moment it goes boom. The old man loves to yell \"it's gonna blow,\" but watch the needle, not him. In tennis, racket back when theirs goes back, not when you hear the hit."
  }
 }

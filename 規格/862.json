@@ -91,7 +91,7 @@
     1240,
     1560
    ],
-   "en": "\"Aaah\" into the fan. Can you time it?"
+   "en": "Ever yell \"aaah\" into a fan? Time it."
   },
   {
    "t": [
@@ -103,7 +103,7 @@
    "words": 9,
    "text": "轉到你面前，按住螢幕。",
    "y": null,
-   "en": "Hold the screen when it faces you."
+   "en": "Hold the screen when the fan faces you."
   },
   {
    "t": [
@@ -170,7 +170,7 @@
    "words": 7,
    "text": "對手也會左右跑。",
    "y": null,
-   "en": "Opponents swing left and right too."
+   "en": "Opponents swing side to side too."
   },
   {
    "t": [
@@ -182,7 +182,7 @@
    "words": 10,
    "text": "等他離開中間，打另一邊。",
    "y": null,
-   "en": "When he leaves the middle, hit the other side."
+   "en": "When he leaves the middle, go the other way."
   },
   {
    "t": [
@@ -194,7 +194,7 @@
    "words": 4,
    "text": "啊～～～。",
    "y": null,
-   "en": "Aaaaah."
+   "en": "Aaaaaah."
   }
  ],
  "labels": [
@@ -339,7 +339,7 @@
    53.92
   ]
  ],
- "ig": "對電風扇「啊～」，你抓得準嗎？\n\n小時候一定做過。電風扇轉到你正前面，按住螢幕，看你按到幾分。\n\n五關：一台、兩台都要對著你、有人擋住、媽媽要關掉，最後一關電風扇會騙你。\n\n電風扇左右轉，對手也會左右跑。不用急著打，等他離開中間，再打另外一邊，球不用很快他也追不到。\n\n最後全家都坐過來了。\n\n你按到幾分？家裡第一個對電風扇「啊」的是誰？\n\nHold the screen when the fan faces you: \"aaah\" 🌀 Your opponent sweeps side to side too. Wait till he leaves the middle, then hit the other way.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "對電風扇「啊～」，你抓得準嗎？\n\n小時候一定做過。電風扇轉到你正前面，按住螢幕，看你按到幾分。\n\n五關：一台、兩台都要對著你、有人擋住、媽媽要關掉，最後一關電風扇會騙你。\n\n電風扇左右轉，對手也會左右跑。不用急著打，等他離開中間，再打另外一邊，球不用很快他也追不到。\n\n最後全家都坐過來了。\n\n你按到幾分？家裡第一個對電風扇「啊」的是誰？\n\nEverybody has yelled \"aaah\" into a fan 🌀 Hold the screen when it points right at you. In tennis, opponents swing left and right too. Wait until he leaves the middle, then hit the other side.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "對電風扇「啊～」，轉到你正前面，按住螢幕。\n\n我第三關被一朵雲擋住。\n\n對手也會左右跑，等他離開中間，再打另外一邊。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -361,7 +361,7 @@
  ],
  "zh": "3267495a103b8ca76f9cbee750fcee62f0767859",
  "en": {
-  "title": "\"Aaah\" into the fan. Can you time it?",
-  "ig": "Hold the screen when the fan faces you: \"aaah\" 🌀 Your opponent sweeps side to side too. Wait till he leaves the middle, then hit the other way."
+  "title": "Ever yell \"aaah\" into a fan? Time it.",
+  "ig": "Everybody has yelled \"aaah\" into a fan 🌀 Hold the screen when it points right at you. In tennis, opponents swing left and right too. Wait until he leaves the middle, then hit the other side."
  }
 }
