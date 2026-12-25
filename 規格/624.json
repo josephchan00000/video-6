@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Red light! Press the moment she turns."
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Wait for the frame, then hold the screen."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對手要打了，先小跳。",
-   "y": null
+   "y": null,
+   "en": "They're about to hit? Split step first."
   },
   {
    "t": [
@@ -141,7 +144,8 @@
    "y": [
     226,
     433
-   ]
+   ],
+   "en": "Land, then go. You're 0.1 seconds faster."
   },
   {
    "t": [
@@ -152,7 +156,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你剛剛，也動了。",
-   "y": null
+   "y": null,
+   "en": "You just moved, too."
   }
  ],
  "labels": [
@@ -249,7 +254,7 @@
    51.0
   ]
  ],
- "ig": "一二三木頭人，她轉過來那一格，按！\n\n看準那一格，按住螢幕（畫面會停）。\n停在哪一格，上面就是你的分數，轉過來剛好看著你就是 100 分。\n\n五關數的速度都不一樣，第四關會拖很長，第五關沒數完就轉。\n\n看到才按，手已經慢了大約 0.2 秒，所以要先抓到她的節奏。\n\n打球也一樣：對手要打的時候先小跳一下，落地再出發，會比站著不動快 0.1 秒左右。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "一二三木頭人，她轉過來那一格，按！\n\n看準那一格，按住螢幕（畫面會停）。\n停在哪一格，上面就是你的分數，轉過來剛好看著你就是 100 分。\n\n五關數的速度都不一樣，第四關會拖很長，第五關沒數完就轉。\n\n看到才按，手已經慢了大約 0.2 秒，所以要先抓到她的節奏。\n\n打球也一樣：對手要打的時候先小跳一下，落地再出發，會比站著不動快 0.1 秒左右。\n\n你按到幾分？\n\nRed light, green light: stop on the exact frame she turns around 🚨 Same in tennis: split step just before they hit, land, then go.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "她轉過來那一格，按住螢幕。\n\n停在哪一格，上面就是你的分數。\n\n第四關會拖很長，第五關沒數完就轉。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -268,5 +273,10 @@
    "職業選手接發球：對手碰到球前後開始小跳",
    "Mecheri 等 2019，Journal of Sports Sciences"
   ]
- ]
+ ],
+ "zh": "5e292afb3fc2a29e3f00caf210d21badd2e3be90",
+ "en": {
+  "title": "Red light! Press the moment she turns.",
+  "ig": "Red light, green light: stop on the exact frame she turns around 🚨 Same in tennis: split step just before they hit, land, then go."
+ }
 }
