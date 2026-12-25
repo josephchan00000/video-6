@@ -1,0 +1,331 @@
+{
+ "id": "957",
+ "series": "霓虹網球教室",
+ "ep": 0,
+ "cap": 2,
+ "color": "#00F0FF",
+ "name": "影子馬戲團_練習都贏一比賽就輸",
+ "file": "影片/957_影子馬戲團_練習都贏一比賽就輸.mp4",
+ "cover": "首圖/957_影子馬戲團_練習都贏一比賽就輸.jpg",
+ "music": "音軌/957_影子馬戲團_練習都贏一比賽就輸_音樂.m4a",
+ "sfx": "音軌/957_影子馬戲團_練習都贏一比賽就輸_音效.m4a",
+ "key": "一比賽就輸",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 49.46,
+ "opening": [
+  0,
+  2.75
+ ],
+ "shots": [
+  [
+   0.0,
+   2.75
+  ],
+  [
+   2.75,
+   8.58
+  ],
+  [
+   8.58,
+   13.0
+  ],
+  [
+   13.0,
+   16.46
+  ],
+  [
+   16.46,
+   24.21
+  ],
+  [
+   24.21,
+   27.04
+  ],
+  [
+   27.04,
+   30.04
+  ],
+  [
+   30.04,
+   33.21
+  ],
+  [
+   33.21,
+   40.38
+  ],
+  [
+   40.38,
+   44.21
+  ],
+  [
+   44.21,
+   49.46
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    2.75
+   ],
+   "need": 2.75,
+   "words": 9,
+   "text": "練習都贏／一比賽就輸？",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Great in practice, awful in matches?"
+  },
+  {
+   "t": [
+    3.04,
+    6.04
+   ],
+   "stays": 6.04,
+   "need": 3.0,
+   "words": 10,
+   "text": "沒人看的時候，他是老虎。",
+   "y": null,
+   "en": "When no one's watching, he's a tiger."
+  },
+  {
+   "t": [
+    9.67,
+    11.92
+   ],
+   "stays": 11.92,
+   "need": 2.25,
+   "words": 7,
+   "text": "一計分，就變小貓。",
+   "y": null,
+   "en": "Keep score, and he's a kitten."
+  },
+  {
+   "t": [
+    13.25,
+    16.25
+   ],
+   "stays": 16.25,
+   "need": 3.0,
+   "words": 10,
+   "text": "練習可以重來，比賽不行。",
+   "y": null,
+   "en": "Practice has a redo. Matches don't."
+  },
+  {
+   "t": [
+    16.67,
+    20.17
+   ],
+   "stays": 20.17,
+   "need": 3.5,
+   "words": 12,
+   "text": "有人把射飛鏢的，掛在牆上練。",
+   "y": null,
+   "en": "Scientists hung dart throwers on a wall."
+  },
+  {
+   "t": [
+    20.46,
+    23.71
+   ],
+   "stays": 23.71,
+   "need": 3.25,
+   "words": 11,
+   "text": "練的時候怕過，比賽就不歪。",
+   "y": null,
+   "en": "Practice a little scared, and you won't choke."
+  },
+  {
+   "t": [
+    24.46,
+    26.71
+   ],
+   "stays": 26.71,
+   "need": 2.25,
+   "words": 7,
+   "text": "一，每一球都算分。",
+   "y": null,
+   "en": "One: every ball counts."
+  },
+  {
+   "t": [
+    27.25,
+    29.25
+   ],
+   "stays": 29.25,
+   "need": 2.0,
+   "words": 6,
+   "text": "二，輸的做五下。",
+   "y": null,
+   "en": "Two: the loser does five squats."
+  },
+  {
+   "t": [
+    30.25,
+    32.5
+   ],
+   "stays": 32.5,
+   "need": 2.25,
+   "words": 7,
+   "text": "三，發球只有一次。",
+   "y": null,
+   "en": "Three: one serve. No second."
+  },
+  {
+   "t": [
+    33.46,
+    36.96
+   ],
+   "stays": 36.96,
+   "need": 3.5,
+   "words": 12,
+   "text": "今天就練：三十比四十開始打，",
+   "y": null,
+   "en": "Try this: start at 30-40,"
+  },
+  {
+   "t": [
+    37.25,
+    39.05
+   ],
+   "stays": 39.05,
+   "need": 1.8,
+   "words": 4,
+   "text": "連打五局。",
+   "y": null,
+   "en": "five games in a row."
+  },
+  {
+   "t": [
+    44.96,
+    47.46
+   ],
+   "stays": 47.46,
+   "need": 2.5,
+   "words": 8,
+   "text": "「我可以在後台打嗎。」",
+   "y": null,
+   "en": "\"Can I play backstage instead?\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    4.25,
+    8.62
+   ],
+   "text": "連中 100",
+   "y": [
+    661,
+    738
+   ]
+  },
+  {
+   "t": [
+    14.0,
+    15.49
+   ],
+   "text": "倒帶重來",
+   "y": [
+    657,
+    722
+   ]
+  },
+  {
+   "t": [
+    15.75,
+    16.5
+   ],
+   "text": "不能倒帶",
+   "y": [
+    657,
+    722
+   ]
+  },
+  {
+   "t": [
+    16.75,
+    20.37
+   ],
+   "text": "練習：掛低低",
+   "y": [
+    259,
+    320
+   ]
+  },
+  {
+   "t": [
+    20.38,
+    24.25
+   ],
+   "text": "測驗：掛很高",
+   "y": [
+    259,
+    320
+   ]
+  },
+  {
+   "t": [
+    21.75,
+    24.25
+   ],
+   "text": "照樣準",
+   "y": [
+    972,
+    1047
+   ]
+  }
+ ],
+ "free": [
+  [
+   6.04,
+   9.67
+  ],
+  [
+   11.92,
+   13.25
+  ],
+  [
+   29.25,
+   30.25
+  ],
+  [
+   32.5,
+   33.46
+  ],
+  [
+   39.05,
+   44.96
+  ],
+  [
+   47.46,
+   49.46
+  ]
+ ],
+ "ig": "沒人看的時候，他是老虎。🐯\n一計分，就變小貓。🐱\n\n練習打得好、比賽就縮，不是你心臟小，是練習裡少了一樣東西：會怕的感覺。\n\n有人做過實驗：把射飛鏢的新手掛在攀岩牆上練，先在低的地方、有一點怕。後來掛到很高的地方去射，照樣準。\n\n所以練習要加一點壓力：\n① 每一球都算分\n② 輸的做五下深蹲\n③ 發球只有一次機會\n\n今天就練：從 30 比 40 開始打，連打五局。\n\n你比賽的時候，影子是老虎還是小貓？\n\nWhen nobody's watching he's a tiger 🐯 Turn on the scoreboard and he's a kitten 🐱 The fix is practice with a little pressure in it: every ball counts, the loser squats, and you only get one serve.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #比賽 #抗壓",
+ "threads": "練習都贏，一比賽就輸？\n你缺的不是技術，是「練習的時候也要會怕」。\n\n每一球算分、輸的深蹲五下、發球只有一次。今天就從 30 比 40 開始打，連打五局。\n\n你比賽時是老虎還是小貓？\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "掛在攀岩牆上射飛鏢：練習時有一點怕，之後掛高也一樣準",
+   "Oudejans & Pijpers 2010, Psychology of Sport and Exercise 11(1):44–50"
+  ],
+  [
+   "有壓力的練習，讓職業級籃球員罰球時不會因為壓力變差",
+   "Oudejans & Pijpers 2009, Quarterly Journal of Experimental Psychology 62(8):1631–1647"
+  ],
+  [
+   "把練習加上壓力，整體有中等效果（14 個研究，394 人）",
+   "Low 等 2021, Sport, Exercise, and Performance Psychology 10(1):149–163"
+  ]
+ ],
+ "en": {
+  "title": "Great in practice, awful in matches?",
+  "ig": "When nobody's watching he's a tiger 🐯 Turn on the scoreboard and he's a kitten 🐱 The fix is practice with a little pressure in it: every ball counts, the loser squats, and you only get one serve."
+ }
+}
