@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "An egg jumps from the 5th floor!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看準他碰到鍋子，",
-   "y": null
+   "y": null,
+   "en": "The moment he hits the pan,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他說，他本來就想，",
-   "y": null
+   "y": null,
+   "en": "He says he always wanted to be"
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 1.8,
    "words": 4,
    "text": "當荷包蛋。",
-   "y": null
+   "y": null,
+   "en": "a fried egg."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "往下掉，會越來越快。",
-   "y": null
+   "y": null,
+   "en": "Falling things keep speeding up."
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 2.5,
    "words": 8,
    "text": "高吊球，早點站好等。",
-   "y": null
+   "y": null,
+   "en": "So get under a lob early."
   }
  ],
  "labels": [
@@ -427,7 +434,7 @@
    46.88
   ]
  ],
- "ig": "蛋從五樓跳下來，碰到鍋子的那一格，按住螢幕！🍳\n\n每一關先看一次，第二次換你按。\n停下來就看得到分數，剛好碰到是 100 分，差一格少 8 分。\n\n一樓、兩樓、三樓、五樓，越高掉得越快。\n最後一次他偷偷開了降落傘。\n\n往下掉的東西，會越來越快。\n高吊球也一樣，看起來很慢，掉到你頭上的時候很快，所以要早點站好等它。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "蛋從五樓跳下來，碰到鍋子的那一格，按住螢幕！🍳\n\n每一關先看一次，第二次換你按。\n停下來就看得到分數，剛好碰到是 100 分，差一格少 8 分。\n\n一樓、兩樓、三樓、五樓，越高掉得越快。\n最後一次他偷偷開了降落傘。\n\n往下掉的東西，會越來越快。\n高吊球也一樣，看起來很慢，掉到你頭上的時候很快，所以要早點站好等它。\n\n你最高按到幾分？\n\nAn egg jumps from the fifth floor 🍳 Press when he hits the pan. The higher he starts, the faster he lands. Lobs do the same, so get in position early.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "蛋從五樓跳下來，碰到鍋子的那一格，按！🍳\n\n點一下暫停就看得到分數，剛好碰到是 100 分。\n最後一關他偷偷開了降落傘。\n\n高吊球也是這樣，看起來慢，掉下來很快，早點站好等它。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -446,5 +453,10 @@
    "高吊球早點站好等",
    "一般教練做法；往下掉的球會加速是物理"
   ]
- ]
+ ],
+ "zh": "d477babcc7261de46a02e9a171b59c52e4f7a4d0",
+ "en": {
+  "title": "An egg jumps from the 5th floor!",
+  "ig": "An egg jumps from the fifth floor 🍳 Press when he hits the pan. The higher he starts, the faster he lands. Lobs do the same, so get in position early."
+ }
 }
