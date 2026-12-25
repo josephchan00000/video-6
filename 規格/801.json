@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "3 liters + 5 liters. Can you make 4?"
   },
   {
    "t": [
@@ -64,7 +65,8 @@
    "y": [
     1454,
     1525
-   ]
+   ],
+   "en": "One holds 3 liters, one holds 5."
   },
   {
    "t": [
@@ -75,7 +77,8 @@
    "need": 2.25,
    "words": 7,
    "text": "怎麼量出 4 公升？",
-   "y": null
+   "y": null,
+   "en": "How do you get 4 liters?"
   },
   {
    "t": [
@@ -97,7 +100,8 @@
    "need": 2.0,
    "words": 6,
    "text": "這次，要 2 公升。",
-   "y": null
+   "y": null,
+   "en": "This time, 2 liters."
   },
   {
    "t": [
@@ -119,7 +123,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後，要 3 公升。",
-   "y": null
+   "y": null,
+   "en": "Last one: 3 liters."
   },
   {
    "t": [
@@ -130,7 +135,8 @@
    "need": 1.8,
    "words": 5,
    "text": "多的，就是 3。",
-   "y": null
+   "y": null,
+   "en": "What's left over is 3."
   },
   {
    "t": [
@@ -141,7 +147,8 @@
    "need": 2.25,
    "words": 7,
    "text": "比分落後，先別急。",
-   "y": null
+   "y": null,
+   "en": "Behind on the score? Don't panic."
   },
   {
    "t": [
@@ -152,7 +159,8 @@
    "need": 2.5,
    "words": 8,
    "text": "今天哪兩種打得進？",
-   "y": null
+   "y": null,
+   "en": "Which two shots are going in today?"
   },
   {
    "t": [
@@ -163,7 +171,8 @@
    "need": 1.8,
    "words": 5,
    "text": "就靠那兩種。",
-   "y": null
+   "y": null,
+   "en": "Go with those two."
   },
   {
    "t": [
@@ -174,7 +183,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我渴了，喝掉了。",
-   "y": null
+   "y": null,
+   "en": "I was thirsty. I drank it."
   }
  ],
  "labels": [
@@ -483,7 +493,7 @@
    55.83
   ]
  ],
- "ig": "一個 3 公升、一個 5 公升的水壺，\n怎麼量出剛好 4 公升？💧\n\n水壺上面沒有別的工具，只能裝滿、倒掉、互相倒。\n先猜最少幾步，再看我們倒給你看。\n\n一共三題：\n① 3 和 5，要 4\n② 5 和 8，要 2\n③ 4 和 9，要 3\n\n打球落後的時候也一樣，先看手上有什麼。\n不要想「我還缺什麼」，想一想今天哪兩種球打得進，就靠那兩種，先把比分追回來。\n\n家裡有水壺的人可以真的試試看。\n你第幾題想出來？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一個 3 公升、一個 5 公升的水壺，\n怎麼量出剛好 4 公升？💧\n\n水壺上面沒有別的工具，只能裝滿、倒掉、互相倒。\n先猜最少幾步，再看我們倒給你看。\n\n一共三題：\n① 3 和 5，要 4\n② 5 和 8，要 2\n③ 4 和 9，要 3\n\n打球落後的時候也一樣，先看手上有什麼。\n不要想「我還缺什麼」，想一想今天哪兩種球打得進，就靠那兩種，先把比分追回來。\n\n家裡有水壺的人可以真的試試看。\n你第幾題想出來？\n\nA 3-liter jug and a 5-liter jug. How do you get exactly 4? 💧 You can only fill, empty and pour. Guess the fewest steps first. When you're behind in a match, do the same: don't think about what's missing, use the two shots that are working today. Which puzzle did you solve?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一個 3 公升、一個 5 公升，怎麼量出剛好 4 公升？\n\n只能裝滿、倒掉、互相倒，最少六步。\n\n比賽落後也是，先看手上有什麼。\n今天哪兩種球打得進，就靠那兩種。\n\n（量好的水最後被喝掉了。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -494,5 +504,10 @@
    "落後的時候靠今天打得進的球",
    "John Mills（USPTA）〈Use What Is Working〉tennisserver.com：平常的球今天不靈就先不要用，換成今天有用的；active.com〈4 Ways to Maintain a High Level〉：回到當下最有把握的球。「兩種」是方便記的數字"
   ]
- ]
+ ],
+ "zh": "8f758cb888dab92f4a1ef76e141d818b3fde23e5",
+ "en": {
+  "title": "3 liters + 5 liters. Can you make 4?",
+  "ig": "A 3-liter jug and a 5-liter jug. How do you get exactly 4? 💧 You can only fill, empty and pour. Guess the fewest steps first. When you're behind in a match, do the same: don't think about what's missing, use the two shots that are working today. Which puzzle did you solve?"
+ }
 }

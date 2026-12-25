@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Two shoes. Does one step ahead?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "兩隻鞋，過馬路。",
-   "y": null
+   "y": null,
+   "en": "Two shoes crossing the road."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，鞋子。",
-   "y": null
+   "y": null,
+   "en": "Level 1: shoes."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，車子。",
-   "y": null
+   "y": null,
+   "en": "Level 2: cars."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，企鵝。",
-   "y": null
+   "y": null,
+   "en": "Level 3: penguins."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，網球。",
-   "y": null
+   "y": null,
+   "en": "Level 4: tennis balls."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，又是鞋子。",
-   "y": null
+   "y": null,
+   "en": "Last level: shoes again."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球飛過白色，會不見。",
-   "y": null
+   "y": null,
+   "en": "Over white, the ball disappears."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 3.0,
    "words": 10,
    "text": "早點看，從他的拍子開始。",
-   "y": null
+   "y": null,
+   "en": "Start early. Watch it off his racket."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.0,
    "words": 6,
    "text": "原來是兩個人。",
-   "y": null
+   "y": null,
+   "en": "It was two different people."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我們一直牽著手。",
-   "y": null
+   "y": null,
+   "en": "We were holding hands all along."
   }
  ],
  "labels": [
@@ -343,7 +354,7 @@
    39.75
   ]
  ],
- "ig": "兩隻鞋，真的一前一後嗎？👟👟\n\n看起來左腳、右腳、左腳、右腳。\n把斑馬線擦掉再看一次：從頭到尾，一樣快。\n\n五關：\n① 鞋子\n② 車子\n③ 企鵝\n④ 網球\n⑤ 又是鞋子（小心）\n\n這叫「腳步錯覺」。深藍色走到黑線上，邊邊看不清楚，看起來就慢了；走到白線上又變快。黃色剛好相反。所以看起來輪流走。\n\n打球也會遇到：球飛過白色的牆或看台，會突然不見。不要等它飛過來才找，從對手的拍子打到球那一刻就開始看。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "兩隻鞋，真的一前一後嗎？👟👟\n\n看起來左腳、右腳、左腳、右腳。\n把斑馬線擦掉再看一次：從頭到尾，一樣快。\n\n五關：\n① 鞋子\n② 車子\n③ 企鵝\n④ 網球\n⑤ 又是鞋子（小心）\n\n這叫「腳步錯覺」。深藍色走到黑線上，邊邊看不清楚，看起來就慢了；走到白線上又變快。黃色剛好相反。所以看起來輪流走。\n\n打球也會遇到：球飛過白色的牆或看台，會突然不見。不要等它飛過來才找，從對手的拍子打到球那一刻就開始看。\n\n你答對幾關？\n\nTwo shoes. Does one really step ahead of the other? 👟 Take away the stripes and look again: same speed the whole way. Dark blue gets lost on black, yellow gets lost on white, so they seem to take turns. A ball can vanish over a white wall, too, so watch it right off the racket. How many did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "兩隻鞋，真的一前一後嗎？👟👟\n\n把斑馬線擦掉，再看一次。\n\n背景會騙你的眼睛。打球也是：球飛過白色的牆會不見，從對手的拍子就開始看。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +373,10 @@
    "早點看，從他的拍子開始",
    "球離開拍子時背景是人和深色擋風網，比較好找；找到以後就跟著它走，不要等它飛到淺色背景前才開始找"
   ]
- ]
+ ],
+ "zh": "72b0139840d3e673aa6f3f6a3957c6b5ee691d0d",
+ "en": {
+  "title": "Two shoes. Does one step ahead?",
+  "ig": "Two shoes. Does one really step ahead of the other? 👟 Take away the stripes and look again: same speed the whole way. Dark blue gets lost on black, yellow gets lost on white, so they seem to take turns. A ball can vanish over a white wall, too, so watch it right off the racket. How many did you get?"
+ }
 }
