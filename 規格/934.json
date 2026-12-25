@@ -1,0 +1,352 @@
+{
+ "id": "934",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "星期一去互助會_沒人要坐他旁邊",
+ "file": "影片/934_星期一去互助會_沒人要坐他旁邊.mp4",
+ "cover": "首圖/934_星期一去互助會_沒人要坐他旁邊.jpg",
+ "music": "音軌/934_星期一去互助會_沒人要坐他旁邊_音樂.m4a",
+ "sfx": "音軌/934_星期一去互助會_沒人要坐他旁邊_音效.m4a",
+ "key": "沒人要坐",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 55.12,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   7.5
+  ],
+  [
+   7.5,
+   12.12
+  ],
+  [
+   12.12,
+   15.12
+  ],
+  [
+   15.12,
+   18.88
+  ],
+  [
+   18.88,
+   22.88
+  ],
+  [
+   22.88,
+   25.12
+  ],
+  [
+   25.12,
+   29.88
+  ],
+  [
+   29.88,
+   32.88
+  ],
+  [
+   32.88,
+   36.12
+  ],
+  [
+   36.12,
+   39.62
+  ],
+  [
+   39.62,
+   43.88
+  ],
+  [
+   43.88,
+   46.62
+  ],
+  [
+   46.62,
+   50.38
+  ],
+  [
+   50.38,
+   55.12
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "星期一去互助會／沒人要坐他旁邊",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "Monday joins a support group. Nobody sits by him."
+  },
+  {
+   "t": [
+    5.33,
+    7.13
+   ],
+   "stays": 7.13,
+   "need": 1.8,
+   "words": 5,
+   "text": "「誰要先開始？」",
+   "y": null,
+   "en": "\"Who wants to go first?\""
+  },
+  {
+   "t": [
+    7.71,
+    9.96
+   ],
+   "stays": 9.96,
+   "need": 2.25,
+   "words": 7,
+   "text": "「大家好，我是鬧鐘。」",
+   "y": null,
+   "en": "\"Hi, I'm the alarm clock.\""
+  },
+  {
+   "t": [
+    10.12,
+    11.93
+   ],
+   "stays": 11.93,
+   "need": 1.8,
+   "words": 3,
+   "text": "「鬧鐘好。」",
+   "y": null,
+   "en": "\"Hi, Alarm Clock.\""
+  },
+  {
+   "t": [
+    12.33,
+    14.83
+   ],
+   "stays": 14.83,
+   "need": 2.5,
+   "words": 8,
+   "text": "「他自己設的，他打我。」",
+   "y": null,
+   "en": "\"He sets me himself. Then he hits me.\""
+  },
+  {
+   "t": [
+    15.42,
+    18.17
+   ],
+   "stays": 18.17,
+   "need": 2.75,
+   "words": 9,
+   "text": "「大家好，我是軟體更新。」",
+   "y": null,
+   "en": "\"Hi, I'm the software update.\""
+  },
+  {
+   "t": [
+    19.38,
+    21.88
+   ],
+   "stays": 21.88,
+   "need": 2.5,
+   "words": 8,
+   "text": "「大家好……我是星期一。」",
+   "y": null,
+   "en": "\"Hi... I'm Monday.\""
+  },
+  {
+   "t": [
+    25.42,
+    27.42
+   ],
+   "stays": 27.42,
+   "need": 2.0,
+   "words": 6,
+   "text": "「我什麼都沒做。」",
+   "y": null,
+   "en": "\"I didn't do anything.\""
+  },
+  {
+   "t": [
+    27.71,
+    29.51
+   ],
+   "stays": 29.51,
+   "need": 1.8,
+   "words": 5,
+   "text": "「我只是……到了。」",
+   "y": null,
+   "en": "\"I just... arrived.\""
+  },
+  {
+   "t": [
+    30.08,
+    32.58
+   ],
+   "stays": 32.58,
+   "need": 2.5,
+   "words": 8,
+   "text": "「我被打，都是因為你！」",
+   "y": null,
+   "en": "\"I get hit because of YOU!\""
+  },
+  {
+   "t": [
+    37.08,
+    38.88
+   ],
+   "stays": 38.88,
+   "need": 1.8,
+   "words": 3,
+   "text": "「星期五！」",
+   "y": null,
+   "en": "\"FRIDAY!\""
+  },
+  {
+   "t": [
+    41.67,
+    43.47
+   ],
+   "stays": 43.47,
+   "need": 1.8,
+   "words": 5,
+   "text": "「我來接我哥。」",
+   "y": null,
+   "en": "\"I'm here for my brother.\""
+  },
+  {
+   "t": [
+    44.38,
+    46.17
+   ],
+   "stays": 46.17,
+   "need": 1.8,
+   "words": 5,
+   "text": "「那……下禮拜見。」",
+   "y": null,
+   "en": "\"So... see you next week.\""
+  },
+  {
+   "t": [
+    47.96,
+    49.76
+   ],
+   "stays": 49.76,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……可以不要嗎。」",
+   "y": null,
+   "en": "\"...Do we have to?\""
+  },
+  {
+   "t": [
+    50.58,
+    52.58
+   ],
+   "stays": 52.58,
+   "need": 2.0,
+   "words": 6,
+   "text": "明天是星期一",
+   "y": [
+    665,
+    809
+   ],
+   "en": "Tomorrow is Monday"
+  },
+  {
+   "t": [
+    52.88,
+    54.88
+   ],
+   "stays": 54.88,
+   "need": 2.0,
+   "words": 6,
+   "text": "這個不能延後",
+   "y": [
+    1252,
+    1356
+   ],
+   "en": "This one can't be snoozed"
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    50.62,
+    55.12
+   ],
+   "text": "稍後提醒",
+   "y": [
+    952,
+    1041
+   ]
+  },
+  {
+   "t": [
+    50.62,
+    55.12
+   ],
+   "text": "好吧",
+   "y": [
+    952,
+    1041
+   ]
+  }
+ ],
+ "free": [
+  [
+   4.0,
+   5.33
+  ],
+  [
+   18.17,
+   19.38
+  ],
+  [
+   21.88,
+   25.42
+  ],
+  [
+   32.58,
+   37.08
+  ],
+  [
+   38.88,
+   41.67
+  ],
+  [
+   43.47,
+   44.38
+  ],
+  [
+   46.17,
+   47.96
+  ],
+  [
+   49.76,
+   50.58
+  ]
+ ],
+ "ig": "星期天晚上，八點。\n「今天也被討厭了」互助會。\n\n「大家好，我是鬧鐘。」\n「鬧鐘好。」\n\n「大家好……我是星期一。」\n\n全部的椅子，一起往後退。連空的那兩張也是。\n\n「我什麼都沒做。」\n「我只是……到了。」😐\n\n傳給那個，每個禮拜天晚上就開始不開心的朋友。\n\nA support group for everything people hate. \"Hi, I'm the alarm clock.\" \"Hi, Alarm Clock.\" Then: \"Hi... I'm Monday.\" Every chair slides back, even the empty ones. \"I didn't do anything. I just... arrived.\" 😐 Send this to someone who gets sad every Sunday night.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #星期一 #上班日常",
+ "threads": "星期一去參加互助會。\n\n他說：「大家好……我是星期一。」\n\n全部的椅子一起往後退。\n連空的也是。\n\n他說：「我什麼都沒做。我只是……到了。」\n\n然後星期五走進來，大家都站起來抱他。\n\n他說：「我來接我哥。」\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [],
+ "en": {
+  "title": "Monday joins a support group. Nobody sits by him.",
+  "ig": "A support group for everything people hate. \"Hi, I'm the alarm clock.\" \"Hi, Alarm Clock.\" Then: \"Hi... I'm Monday.\" Every chair slides back, even the empty ones. \"I didn't do anything. I just... arrived.\" 😐 Send this to someone who gets sad every Sunday night."
+ }
+}
