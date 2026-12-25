@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "There's a hole in your hand"
   },
   {
    "t": [
@@ -77,7 +78,8 @@
    "need": 2.0,
    "words": 6,
    "text": "一張紙，捲成筒。",
-   "y": null
+   "y": null,
+   "en": "Roll up a sheet of paper."
   },
   {
    "t": [
@@ -88,7 +90,8 @@
    "need": 2.0,
    "words": 6,
    "text": "用右眼看進去。",
-   "y": null
+   "y": null,
+   "en": "Look in with your right eye."
   },
   {
    "t": [
@@ -99,7 +102,8 @@
    "need": 2.5,
    "words": 8,
    "text": "左手，貼在筒子旁邊。",
-   "y": null
+   "y": null,
+   "en": "Left hand, right next to the tube."
   },
   {
    "t": [
@@ -110,7 +114,8 @@
    "need": 2.25,
    "words": 7,
    "text": "兩隻眼睛都張開！",
-   "y": null
+   "y": null,
+   "en": "Keep both eyes open!"
   },
   {
    "t": [
@@ -121,7 +126,8 @@
    "need": 1.8,
    "words": 5,
    "text": "看到洞了嗎？",
-   "y": null
+   "y": null,
+   "en": "See the hole?"
   },
   {
    "t": [
@@ -132,7 +138,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二次，看遠一點。",
-   "y": null
+   "y": null,
+   "en": "Again. Look farther away."
   },
   {
    "t": [
@@ -143,7 +150,8 @@
    "need": 1.8,
    "words": 4,
    "text": "最後一次……",
-   "y": null
+   "y": null,
+   "en": "One last time..."
   },
   {
    "t": [
@@ -154,7 +162,8 @@
    "need": 2.0,
    "words": 6,
    "text": "有人也在看你。",
-   "y": null
+   "y": null,
+   "en": "Someone's looking back at you."
   },
   {
    "t": [
@@ -168,7 +177,8 @@
    "y": [
     206,
     318
-   ]
+   ],
+   "en": "Left eye sees a hand, right eye a hole."
   },
   {
    "t": [
@@ -182,7 +192,8 @@
    "y": [
     198,
     325
-   ]
+   ],
+   "en": "Your brain puts them together."
   },
   {
    "t": [
@@ -196,7 +207,8 @@
    "y": [
     216,
     383
-   ]
+   ],
+   "en": "Ball coming: watch the ball."
   },
   {
    "t": [
@@ -207,7 +219,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球飛過去，看對手。",
-   "y": null
+   "y": null,
+   "en": "Ball going: watch your opponent."
   },
   {
    "t": [
@@ -218,7 +231,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我看到你家了。",
-   "y": null
+   "y": null,
+   "en": "I can see your house."
   }
  ],
  "labels": [
@@ -316,7 +330,7 @@
    55.12
   ]
  ],
- "ig": "一張紙，就可以在手掌上看到一個洞。不會痛。🕳️\n\n1. 一張紙捲成筒，大概跟拍柄一樣粗\n2. 右眼看進去，輕輕靠著就好，不要戳到眼睛\n3. 左手張開，手掌對著自己，小指那一邊貼在筒子旁邊\n4. 兩隻眼睛都張開，看遠一點的地方\n\n等幾秒，手掌中間就會出現一個圓圓的洞。\n沒看到的話，手沿著筒子往前或往後移一點，或是換另一隻眼睛。\n\n為什麼？\n左眼看到手，右眼看到洞，腦袋把兩張圖拼成一張。\n\n打球的時候，眼睛也要知道現在該看哪裡：\n球飛過來，看球。\n球飛過去，不要一直追著自己的球，看對手。\n\n你在洞裡看到什麼？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "一張紙，就可以在手掌上看到一個洞。不會痛。🕳️\n\n1. 一張紙捲成筒，大概跟拍柄一樣粗\n2. 右眼看進去，輕輕靠著就好，不要戳到眼睛\n3. 左手張開，手掌對著自己，小指那一邊貼在筒子旁邊\n4. 兩隻眼睛都張開，看遠一點的地方\n\n等幾秒，手掌中間就會出現一個圓圓的洞。\n沒看到的話，手沿著筒子往前或往後移一點，或是換另一隻眼睛。\n\n為什麼？\n左眼看到手，右眼看到洞，腦袋把兩張圖拼成一張。\n\n打球的時候，眼睛也要知道現在該看哪裡：\n球飛過來，看球。\n球飛過去，不要一直追著自己的球，看對手。\n\n你在洞裡看到什麼？\n\nOne sheet of paper puts a hole in your hand 🕳️ Roll it up, look in with your right eye, hold your left hand next to the tube, keep both eyes open and look far away. Did you see it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "一張紙捲成筒，右眼看進去。\n\n左手的手掌貼在筒子旁邊，兩隻眼睛都張開，看遠一點。\n\n你的手掌上，會出現一個洞。\n\n你在洞裡看到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -335,5 +349,10 @@
    "球飛過來看球，球飛過去看對手",
    "Essential Tennis〈Watch the ball〉、New York Tennis Magazine：球過來要專心看球，打出去以後就看對手；Human Kinetics：來球用窄的視野、球離拍以後用寬的視野"
   ]
- ]
+ ],
+ "zh": "9e10a6752bdba5380280001e85ac9f6bef58dbaa",
+ "en": {
+  "title": "There's a hole in your hand",
+  "ig": "One sheet of paper puts a hole in your hand 🕳️ Roll it up, look in with your right eye, hold your left hand next to the tube, keep both eyes open and look far away. Did you see it?"
+ }
 }
