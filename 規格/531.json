@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ball at your face. How late do you dare?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "越晚躲，越高分。",
-   "y": null
+   "y": null,
+   "en": "Dodge later, score higher."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球往身上來，不要退。",
-   "y": null
+   "y": null,
+   "en": "Ball at your body? Don't back up."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.0,
    "words": 6,
    "text": "往旁邊，讓一步。",
-   "y": null
+   "y": null,
+   "en": "Take one step to the side."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手才有位子揮。",
-   "y": null
+   "y": null,
+   "en": "Now your arm has room to swing."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 1.8,
    "words": 5,
    "text": "老師，他打臉。",
-   "y": null
+   "y": null,
+   "en": "\"Teacher, he hit me in the face.\""
   }
  ],
  "labels": [
@@ -901,7 +907,7 @@
    55.17
   ]
  ],
- "ig": "躲避球飛過來了，躲！\n\n球往你的臉飛，按住螢幕就是躲。\n越晚按分數越高，上面會寫離你的鼻子還有幾公分。\n再晚一格，就打到臉了。\n\n五關：慢慢丟、用力丟、假裝丟、兩個人一起丟。\n最後一關那顆，我知道你會忍不住伸手。\n\n網球也有往身上打的球。大家第一個反應都是往後退，結果球還是黏在身上，手沒有地方揮。\n\n往旁邊讓一步就好。身體讓開，球就在手的旁邊，正拍反拍都打得到。\n\n今天就練：請朋友站在網前，把球輕輕丟向你的肚子，你往旁邊讓一步再打，左邊十顆、右邊十顆。\n\n你最近是幾公分？小時候被打過臉的，舉手。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "躲避球飛過來了，躲！\n\n球往你的臉飛，按住螢幕就是躲。\n越晚按分數越高，上面會寫離你的鼻子還有幾公分。\n再晚一格，就打到臉了。\n\n五關：慢慢丟、用力丟、假裝丟、兩個人一起丟。\n最後一關那顆，我知道你會忍不住伸手。\n\n網球也有往身上打的球。大家第一個反應都是往後退，結果球還是黏在身上，手沒有地方揮。\n\n往旁邊讓一步就好。身體讓開，球就在手的旁邊，正拍反拍都打得到。\n\n今天就練：請朋友站在網前，把球輕輕丟向你的肚子，你往旁邊讓一步再打，左邊十顆、右邊十顆。\n\n你最近是幾公分？小時候被打過臉的，舉手。\n\nA dodgeball is flying at your face. Press to dodge, as late as you dare 🍄 Tennis balls come at your body, too. Don't back up. Step to the side, and your arm has room. How close did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "躲避球往你的臉飛，按住螢幕就是躲。越晚按分數越高，再晚一格就打到臉。\n\n最後一關那顆，你會忍不住伸手。\n\n網球往身上來也一樣：不要往後退，往旁邊讓一步，手才有位子揮。\n\n你最近是幾公分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -920,5 +926,10 @@
    "老師，他打臉",
    "劇情"
   ]
- ]
+ ],
+ "zh": "b09fdde30914f903022923efe6bc1ca37f5af16a",
+ "en": {
+  "title": "Ball at your face. How late do you dare?",
+  "ig": "A dodgeball is flying at your face. Press to dodge, as late as you dare 🍄 Tennis balls come at your body, too. Don't back up. Step to the side, and your arm has room. How close did you get?"
+ }
 }

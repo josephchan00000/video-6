@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A shaken soda. How far will you open it?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 3.0,
    "words": 10,
    "text": "泡泡到瓶口，越晚越高分。",
-   "y": null
+   "y": null,
+   "en": "Stop the foam at the rim. Later is better."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "噴出來，就是 0！",
-   "y": null
+   "y": null,
+   "en": "If it sprays, you get zero!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球拍握太緊，會亂噴。",
-   "y": null
+   "y": null,
+   "en": "Grip too tight, and the ball sprays."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發球前，放鬆剩三分。",
-   "y": null
+   "y": null,
+   "en": "Before you serve, relax to 3 out of 10."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 1.8,
    "words": 3,
    "text": "誰搖的？",
-   "y": null
+   "y": null,
+   "en": "Who shook it?"
   },
   {
    "t": [
@@ -191,7 +197,8 @@
    "need": 1.8,
    "words": 1,
    "text": "……你？",
-   "y": null
+   "y": null,
+   "en": "…You?"
   }
  ],
  "labels": [
@@ -563,7 +570,7 @@
    53.12
   ]
  ],
- "ig": "有人搖過這瓶汽水，蓋子已經轉開了。🫧\n\n泡泡一直往上衝，剛好衝到瓶口的那一格，按住螢幕！\n越晚按分數越高，可是噴出來就是 0 分。\n\n每一關有兩次機會，停下來就看得到分數。\n有搖很久的、有特別大瓶的，還有一瓶看起來什麼事都沒有。\n\n發球也一樣，手握得越緊，球越會亂噴。\n10 分是最用力，發球前先放鬆到 3 分就好。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "有人搖過這瓶汽水，蓋子已經轉開了。🫧\n\n泡泡一直往上衝，剛好衝到瓶口的那一格，按住螢幕！\n越晚按分數越高，可是噴出來就是 0 分。\n\n每一關有兩次機會，停下來就看得到分數。\n有搖很久的、有特別大瓶的，還有一瓶看起來什麼事都沒有。\n\n發球也一樣，手握得越緊，球越會亂噴。\n10 分是最用力，發球前先放鬆到 3 分就好。\n\n你最高按到幾分？\n\nSomeone shook this soda. Press the screen the moment the foam reaches the rim 🫧 Later scores higher, but if it sprays, it's zero. Serving is the same: grip at 3 out of 10, not 10. What's your best score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "有人搖過這瓶汽水，泡泡衝到瓶口的那一格，按！🫧\n\n越晚按分數越高，噴出來就是 0 分。\n點一下暫停就看得到分數。\n\n發球也一樣，手握太緊，球會亂噴。先放鬆，用三分力握就好。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -574,5 +581,10 @@
    "發球前手放鬆，三分力",
    "tennis.com「Handle with care」：握太緊手腕甩不出去；tennisplayer.net 教練討論與 onlinetennisinstruction.com：10 分裡面大約 3～4 分"
   ]
- ]
+ ],
+ "zh": "b09fdde30914f903022923efe6bc1ca37f5af16a",
+ "en": {
+  "title": "A shaken soda. How far will you open it?",
+  "ig": "Someone shook this soda. Press the screen the moment the foam reaches the rim 🫧 Later scores higher, but if it sprays, it's zero. Serving is the same: grip at 3 out of 10, not 10. What's your best score?"
+ }
 }
