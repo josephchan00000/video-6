@@ -1,0 +1,312 @@
+{
+ "id": "933",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "馬鈴薯去薯條店找哥哥",
+ "file": "影片/933_馬鈴薯去薯條店找哥哥.mp4",
+ "cover": "首圖/933_馬鈴薯去薯條店找哥哥.jpg",
+ "music": "音軌/933_馬鈴薯去薯條店找哥哥_音樂.m4a",
+ "sfx": "音軌/933_馬鈴薯去薯條店找哥哥_音效.m4a",
+ "key": "找哥哥",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 49.88,
+ "opening": [
+  0,
+  3.0
+ ],
+ "shots": [
+  [
+   0.0,
+   3.0
+  ],
+  [
+   3.0,
+   7.75
+  ],
+  [
+   7.75,
+   11.88
+  ],
+  [
+   11.88,
+   15.25
+  ],
+  [
+   15.25,
+   21.12
+  ],
+  [
+   21.12,
+   22.25
+  ],
+  [
+   22.25,
+   25.88
+  ],
+  [
+   25.88,
+   29.5
+  ],
+  [
+   29.5,
+   31.75
+  ],
+  [
+   31.75,
+   34.0
+  ],
+  [
+   34.0,
+   37.25
+  ],
+  [
+   37.25,
+   41.75
+  ],
+  [
+   41.75,
+   49.88
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.0
+   ],
+   "need": 3.0,
+   "words": 10,
+   "text": "馬鈴薯去薯條店／找哥哥",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "A potato in a fry shop, looking for his brother"
+  },
+  {
+   "t": [
+    3.58,
+    6.08
+   ],
+   "stays": 6.08,
+   "need": 2.5,
+   "words": 8,
+   "text": "「請問，有看過我哥嗎？」",
+   "y": null,
+   "en": "\"Excuse me, have you seen my brother?\""
+  },
+  {
+   "t": [
+    8.0,
+    10.25
+   ],
+   "stays": 10.25,
+   "need": 2.25,
+   "words": 7,
+   "text": "「他說，在這裡上班。」",
+   "y": null,
+   "en": "\"He said he got a job here.\""
+  },
+  {
+   "t": [
+    12.08,
+    15.08
+   ],
+   "stays": 15.08,
+   "need": 3.0,
+   "words": 10,
+   "text": "「小時候，我們睡同一塊土。」",
+   "y": null,
+   "en": "\"As kids, we shared the same dirt.\""
+  },
+  {
+   "t": [
+    15.46,
+    18.21
+   ],
+   "stays": 18.21,
+   "need": 2.75,
+   "words": 9,
+   "text": "「哥，我們長大會變什麼？」",
+   "y": null,
+   "en": "\"Bro, what will we be when we grow up?\""
+  },
+  {
+   "t": [
+    18.42,
+    20.92
+   ],
+   "stays": 20.92,
+   "need": 2.5,
+   "words": 8,
+   "text": "「大家都會愛的東西。」",
+   "y": null,
+   "en": "\"Something everybody loves.\""
+  },
+  {
+   "t": [
+    23.12,
+    25.12
+   ],
+   "stays": 25.12,
+   "need": 2.0,
+   "words": 6,
+   "text": "「他現在……比較瘦。」",
+   "y": null,
+   "en": "\"He's... thinner now.\""
+  },
+  {
+   "t": [
+    27.54,
+    29.34
+   ],
+   "stays": 29.34,
+   "need": 1.8,
+   "words": 1,
+   "text": "「……弟？」",
+   "y": null,
+   "en": "\"...Little bro?\""
+  },
+  {
+   "t": [
+    29.71,
+    31.51
+   ],
+   "stays": 31.51,
+   "need": 1.8,
+   "words": 1,
+   "text": "「哥！」",
+   "y": null,
+   "en": "\"Bro!\""
+  },
+  {
+   "t": [
+    31.96,
+    33.76
+   ],
+   "stays": 33.76,
+   "need": 1.8,
+   "words": 3,
+   "text": "「弟！弟！弟！」",
+   "y": null,
+   "en": "\"Bro! Bro! Bro!\""
+  },
+  {
+   "t": [
+    37.62,
+    39.42
+   ],
+   "stays": 39.42,
+   "need": 1.8,
+   "words": 4,
+   "text": "「太感人了……」",
+   "y": null,
+   "en": "\"So touching...\""
+  },
+  {
+   "t": [
+    39.75,
+    41.55
+   ],
+   "stays": 41.55,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……你，先不要哭。」",
+   "y": null,
+   "en": "\"...Please, don't cry on us.\""
+  },
+  {
+   "t": [
+    42.17,
+    43.97
+   ],
+   "stays": 43.97,
+   "need": 1.8,
+   "words": 4,
+   "text": "「哥，你瘦了。」",
+   "y": null,
+   "en": "\"Bro, you've lost weight.\""
+  },
+  {
+   "t": [
+    44.21,
+    46.01
+   ],
+   "stays": 46.01,
+   "need": 1.8,
+   "words": 4,
+   "text": "「我們瘦了。」",
+   "y": null,
+   "en": "\"We've lost weight.\""
+  },
+  {
+   "t": [
+    47.5,
+    49.3
+   ],
+   "stays": 49.3,
+   "need": 1.8,
+   "words": 2,
+   "text": "「……表弟？」",
+   "y": null,
+   "en": "\"...Cousin?\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    12.38,
+    15.12
+   ],
+   "text": "薯先生（化名）",
+   "y": [
+    1198,
+    1266
+   ]
+  }
+ ],
+ "free": [
+  [
+   6.08,
+   8.0
+  ],
+  [
+   10.25,
+   12.08
+  ],
+  [
+   20.92,
+   23.12
+  ],
+  [
+   25.12,
+   27.54
+  ],
+  [
+   33.76,
+   37.62
+  ],
+  [
+   46.01,
+   47.5
+  ]
+ ],
+ "ig": "馬鈴薯走進薯條店，找他哥哥。🥔\n\n「他說，在這裡上班。」\n\n店員看了看照片。\n再看了看油鍋。\n\n「他現在……比較瘦。」\n\n後來他們相認了。\n哥哥，有二十一個。\n\n傳給你最愛吃薯條的那個朋友。\n\nA potato walks into a fry shop to find his brother. 🥔 \"He said he got a job here.\" The clerk looks at the photo. Then at the fryer. \"He's... thinner now.\" They find each other in the end. There are twenty-one of him. Send this to the friend who loves fries most.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #薯條 #兄弟",
+ "threads": "馬鈴薯走進薯條店：「請問，有看過我哥嗎？」\n\n全店的人，都停下來了。\n\n小時候他們睡同一塊土。\n弟弟問：「我們長大會變什麼？」\n哥哥說：「大家都會愛的東西。」\n\n……他沒有說錯。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "A potato in a fry shop, looking for his brother",
+  "ig": "A potato walks into a fry shop to find his brother. 🥔 \"He said he got a job here.\" The clerk looks at the photo. Then at the fryer. \"He's... thinner now.\" They find each other in the end. There are twenty-one of him. Send this to the friend who loves fries most."
+ }
+}
