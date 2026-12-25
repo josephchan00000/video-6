@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Losers draw a penalty. Hold the screen!"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.5,
    "words": 8,
    "text": "停在哪張，就做哪張。",
-   "y": null
+   "y": null,
+   "en": "Stop on a card. Do what it says."
   },
   {
    "t": [
@@ -84,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一輪，打球輸了。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -95,7 +98,8 @@
    "need": 2.0,
    "words": 6,
    "text": "學企鵝走一圈。",
-   "y": null
+   "y": null,
+   "en": "Walk a lap like a penguin."
   },
   {
    "t": [
@@ -106,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "連表情，都要像。",
-   "y": null
+   "y": null,
+   "en": "The face has to match, too."
   },
   {
    "t": [
@@ -117,7 +122,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二輪，猜拳輸了。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -128,7 +134,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對著球說三次謝謝。",
-   "y": null
+   "y": null,
+   "en": "Thank the ball three times."
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "它今天，也很辛苦。",
-   "y": null
+   "y": null,
+   "en": "It had a hard day, too."
   },
   {
    "t": [
@@ -150,7 +158,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三輪，沒輸也抽。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -161,7 +170,8 @@
    "need": 2.0,
    "words": 6,
    "text": "學冠軍舉獎盃。",
-   "y": null
+   "y": null,
+   "en": "Lift a trophy like a champion."
   },
   {
    "t": [
@@ -172,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先練習，免得忘記。",
-   "y": null
+   "y": null,
+   "en": "Practice now, so you're ready."
   },
   {
    "t": [
@@ -183,7 +194,8 @@
    "need": 2.5,
    "words": 8,
    "text": "練習輸了，也罰一個。",
-   "y": null
+   "y": null,
+   "en": "Lose in practice? Same penalty."
   },
   {
    "t": [
@@ -194,7 +206,8 @@
    "need": 2.5,
    "words": 8,
    "text": "比賽，手就比較不抖。",
-   "y": null
+   "y": null,
+   "en": "Then matches shake you up less."
   },
   {
    "t": [
@@ -205,7 +218,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你不是輸家。",
-   "y": null
+   "y": null,
+   "en": "You're not a loser."
   },
   {
    "t": [
@@ -216,7 +230,8 @@
    "need": 1.8,
    "words": 4,
    "text": "你是企鵝。",
-   "y": null
+   "y": null,
+   "en": "You're a penguin."
   }
  ],
  "labels": [
@@ -298,7 +313,7 @@
    45.04
   ]
  ],
- "ig": "打球輸的人，按住螢幕，停在哪張就做哪張。🐧\n\n一共二十四張，都很安全，也都很丟臉：\n學企鵝走一圈、對著球說三次謝謝、跟網子說對不起、下一局小聲講話……\n\n猜拳輸了也可以抽。\n沒輸的人，也請抽一張。\n\n練習的時候輸了有個小處罰，心裡會緊張一點點。先習慣這種緊張，比賽的時候手就比較不會抖。\n\n你抽到幾號？傳給要做的那個人。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "打球輸的人，按住螢幕，停在哪張就做哪張。🐧\n\n一共二十四張，都很安全，也都很丟臉：\n學企鵝走一圈、對著球說三次謝謝、跟網子說對不起、下一局小聲講話……\n\n猜拳輸了也可以抽。\n沒輸的人，也請抽一張。\n\n練習的時候輸了有個小處罰，心裡會緊張一點點。先習慣這種緊張，比賽的時候手就比較不會抖。\n\n你抽到幾號？傳給要做的那個人。\n\nLost the match? Hold the screen and do whatever the card says 🐧 24 penalties, all safe, all embarrassing. A small penalty in practice helps you get used to nerves before a real match.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "輸的人，按住螢幕抽一張🐧\n\n二十四張小處罰，停在哪張就做哪張。\n練習有一點緊張，比賽手就比較不抖。\n\n你抽到幾號？傳給要做的那個人。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -313,5 +328,10 @@
    "你是企鵝",
    "劇情"
   ]
- ]
+ ],
+ "zh": "4f58ac93d3515ac46fa956638664b097150a585b",
+ "en": {
+  "title": "Losers draw a penalty. Hold the screen!",
+  "ig": "Lost the match? Hold the screen and do whatever the card says 🐧 24 penalties, all safe, all embarrassing. A small penalty in practice helps you get used to nerves before a real match."
+ }
 }

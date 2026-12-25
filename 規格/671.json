@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold the screen to draw today's fortune!"
   },
   {
    "t": [
@@ -73,7 +74,8 @@
    "need": 2.75,
    "words": 9,
    "text": "按住螢幕，停在哪一支？",
-   "y": null
+   "y": null,
+   "en": "Hold the screen. Which one do you get?"
   },
   {
    "t": [
@@ -84,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一支，發球運。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -95,7 +98,8 @@
    "need": 2.25,
    "words": 7,
    "text": "二發不用靠運氣，",
-   "y": null
+   "y": null,
+   "en": "A second serve needs no luck."
   },
   {
    "t": [
@@ -106,7 +110,8 @@
    "need": 2.25,
    "words": 7,
    "text": "揮快一點多帶轉。",
-   "y": null
+   "y": null,
+   "en": "Swing faster, add more spin."
   },
   {
    "t": [
@@ -117,7 +122,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二支，搭檔運。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -128,7 +134,8 @@
    "need": 2.25,
    "words": 7,
    "text": "中間那顆是誰的，",
-   "y": null
+   "y": null,
+   "en": "Whose ball is the middle one?"
   },
   {
    "t": [
@@ -139,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先喊我的就沒事。",
-   "y": null
+   "y": null,
+   "en": "Yell \"mine!\" first. Solved."
   },
   {
    "t": [
@@ -150,7 +158,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三支，今天的運。",
-   "y": null
+   "y": null,
+   "en": "​​​​​​​​"
   },
   {
    "t": [
@@ -161,7 +170,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球會自己回來的，",
-   "y": null
+   "y": null,
+   "en": "The ball will come to you,"
   },
   {
    "t": [
@@ -172,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先走到位再等它。",
-   "y": null
+   "y": null,
+   "en": "so get there first and wait."
   },
   {
    "t": [
@@ -183,7 +194,8 @@
    "need": 2.75,
    "words": 9,
    "text": "下半句，都是真的打法。",
-   "y": null
+   "y": null,
+   "en": "The red lines are all real advice."
   },
   {
    "t": [
@@ -194,7 +206,8 @@
    "need": 2.5,
    "words": 8,
    "text": "抽著玩，練了才會準。",
-   "y": null
+   "y": null,
+   "en": "Draw for fun. Practice for real."
   },
   {
    "t": [
@@ -205,7 +218,8 @@
    "need": 1.8,
    "words": 5,
    "text": "不是我，是風。",
-   "y": null
+   "y": null,
+   "en": "Wasn't me. It was the wind."
   },
   {
    "t": [
@@ -216,7 +230,8 @@
    "need": 2.0,
    "words": 6,
    "text": "籤詩說：別怪風。",
-   "y": null
+   "y": null,
+   "en": "It says: \"Don't blame the wind.\""
   }
  ],
  "labels": [
@@ -268,7 +283,7 @@
    30.42
   ]
  ],
- "ig": "按住螢幕，停在哪一支，就是你今天的球運。🎋\n\n一共二十支，抽三次：\n① 發球運\n② 搭檔運\n③ 今天的運\n\n上半句是開玩笑的，下半句是真的打法：\n二發揮快一點、多帶轉；雙打中間那顆，先喊「我的」；逆風就打高、打深。\n\n抽著玩的，練了才會準。\n\n你抽到第幾籤？也幫你的搭檔抽一支。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "按住螢幕，停在哪一支，就是你今天的球運。🎋\n\n一共二十支，抽三次：\n① 發球運\n② 搭檔運\n③ 今天的運\n\n上半句是開玩笑的，下半句是真的打法：\n二發揮快一點、多帶轉；雙打中間那顆，先喊「我的」；逆風就打高、打深。\n\n抽著玩的，練了才會準。\n\n你抽到第幾籤？也幫你的搭檔抽一支。\n\nA temple fortune stick for your tennis day 🎋 Hold the screen to stop on yours. The top half is a joke, the red half is real coaching.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "按住螢幕，抽今天的球場籤🎋\n\n二十支，每一支的下半句都是真的打法。\n抽著玩的，練了才會準。\n\n你抽到第幾籤？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -299,5 +314,10 @@
    "籤詩、籤亭",
    "自己寫的、自己設計的，沒有用任何真的廟或真的籤詩"
   ]
- ]
+ ],
+ "zh": "c12a35126c115e56300701da84a26c343063fb61",
+ "en": {
+  "title": "Hold the screen to draw today's fortune!",
+  "ig": "A temple fortune stick for your tennis day 🎋 Hold the screen to stop on yours. The top half is a joke, the red half is real coaching."
+ }
 }
