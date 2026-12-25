@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How many folds of paper reach the Moon?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "摺一次，厚一倍。",
-   "y": null
+   "y": null,
+   "en": "Every fold doubles it."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，裁判椅。",
-   "y": null
+   "y": null,
+   "en": "Level 1: umpire's chair"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二關，摩天大樓。",
-   "y": null
+   "y": null,
+   "en": "Level 2: a skyscraper"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，飛機。",
-   "y": null
+   "y": null,
+   "en": "Level 3: a plane"
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第四關，太空站。",
-   "y": null
+   "y": null,
+   "en": "Level 4: the space station"
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後一關，月亮。",
-   "y": null
+   "y": null,
+   "en": "Last one: the Moon"
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "每天，多發十顆球。",
-   "y": null
+   "y": null,
+   "en": "Ten extra serves a day."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.75,
    "words": 9,
    "text": "一年，三千六百五十顆。",
-   "y": null
+   "y": null,
+   "en": "In a year, that's 3,650."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 4,
    "text": "還差一次。",
-   "y": null
+   "y": null,
+   "en": "Just one more fold."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我手痠了。",
-   "y": null
+   "y": null,
+   "en": "My hands are tired."
   }
  ],
  "labels": [
@@ -402,7 +413,7 @@
    52.67
   ]
  ],
- "ig": "一張紙對摺幾次，碰得到月亮？🌕\n\n紙很薄，只有 0.1 公釐。摺一次，厚一倍。\n\n先猜，再看：\n① 比裁判椅高\n② 比五百公尺的大樓高\n③ 比飛機高\n④ 比太空站高\n⑤ 碰到月亮\n\n摺到 41 次，才到一半。再摺一次，就超過了。\n\n（真的紙摺不了這麼多次，目前的紀錄是 12 次。這裡算的是厚度。）\n\n練球也是這樣，每天多一點點，看起來沒什麼。每天多發十顆，一年就是 3650 顆。\n\n最後一關，你猜幾次？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一張紙對摺幾次，碰得到月亮？🌕\n\n紙很薄，只有 0.1 公釐。摺一次，厚一倍。\n\n先猜，再看：\n① 比裁判椅高\n② 比五百公尺的大樓高\n③ 比飛機高\n④ 比太空站高\n⑤ 碰到月亮\n\n摺到 41 次，才到一半。再摺一次，就超過了。\n\n（真的紙摺不了這麼多次，目前的紀錄是 12 次。這裡算的是厚度。）\n\n練球也是這樣，每天多一點點，看起來沒什麼。每天多發十顆，一年就是 3650 顆。\n\n最後一關，你猜幾次？\n\nFold a sheet of paper and it doubles every time. So how many folds to reach the Moon? 🌕 Ten extra serves a day works the same way: 3,650 a year.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一張紙對摺幾次，碰得到月亮？🌕\n\n摺一次，厚一倍。先猜裁判椅、大樓、飛機、太空站，最後是月亮。\n\n摺到 41 次，才到一半。\n\n每天多發十顆球，一年就是 3650 顆。\n\n最後一關，你猜幾次？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -437,5 +448,10 @@
    "大小",
    "紙的寬度、月亮、地球和太空站都畫大了，高度的比例是真的（第五關是斜著看）"
   ]
- ]
+ ],
+ "zh": "44a119fff76772bdbf06c8b3f1c20bea456da5e6",
+ "en": {
+  "title": "How many folds of paper reach the Moon?",
+  "ig": "Fold a sheet of paper and it doubles every time. So how many folds to reach the Moon? 🌕 Ten extra serves a day works the same way: 3,650 a year."
+ }
 }

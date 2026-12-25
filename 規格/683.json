@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Line up the claw and press!"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "夾子對準星星，",
-   "y": null
+   "y": null,
+   "en": "When the claw is over the star,"
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "等它回來，不要追它。",
-   "y": null
+   "y": null,
+   "en": "Let it come back. Don't chase it."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球也在身體前面打。",
-   "y": null
+   "y": null,
+   "en": "Same with the ball: hit it out in front."
   },
   {
    "t": [
@@ -184,7 +189,8 @@
    "need": 1.8,
    "words": 4,
    "text": "再投一次。",
-   "y": null
+   "y": null,
+   "en": "One more coin."
   },
   {
    "t": [
@@ -195,7 +201,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……再一次。",
-   "y": null
+   "y": null,
+   "en": "…One more."
   }
  ],
  "labels": [
@@ -332,7 +339,7 @@
    43.62
   ]
  ],
- "ig": "夾子對準娃娃頭上的星星，那一格，按住螢幕！🕹️\n\n每一關夾子會過去一次、回來一次。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n\n第四關娃娃會自己躲。最後一關，夾子下面還有一支夾子。\n\n會按的人都是等它回來，不是它跑掉了才追。\n打球也一樣，球過來的時候，在身體前面打到它。等球跑到旁邊才打，就只能用手去撈。\n\n（五隻都有夾起來，真的。）\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "夾子對準娃娃頭上的星星，那一格，按住螢幕！🕹️\n\n每一關夾子會過去一次、回來一次。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n\n第四關娃娃會自己躲。最後一關，夾子下面還有一支夾子。\n\n會按的人都是等它回來，不是它跑掉了才追。\n打球也一樣，球過來的時候，在身體前面打到它。等球跑到旁邊才打，就只能用手去撈。\n\n（五隻都有夾起來，真的。）\n\n你最高按到幾分？\n\nThe claw swings out, then back. Freeze it right over the star 🕹️ Good timing means letting it come to you, and tennis is the same: meet the ball out in front.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "夾子對準娃娃頭上的星星，那一格，按！🕹️\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n第四關娃娃會自己躲。\n\n等它回來再按，不要追它。打球也是，在身體前面打。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -347,5 +354,10 @@
    "球在身體前面打",
    "一般教練做法：正拍、反拍、截擊的擊球點都在身體前面"
   ]
- ]
+ ],
+ "zh": "4f58ac93d3515ac46fa956638664b097150a585b",
+ "en": {
+  "title": "Line up the claw and press!",
+  "ig": "The claw swings out, then back. Freeze it right over the star 🕹️ Good timing means letting it come to you, and tennis is the same: meet the ball out in front."
+ }
 }
