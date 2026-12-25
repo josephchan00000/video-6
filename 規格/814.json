@@ -62,7 +62,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Think of a number. I'll guess it."
   },
   {
    "t": [
@@ -76,7 +77,8 @@
    "y": [
     855,
     966
-   ]
+   ],
+   "en": "Think of a number."
   },
   {
    "t": [
@@ -87,7 +89,8 @@
    "need": 2.5,
    "words": 8,
    "text": "照著算，不要說出來。",
-   "y": null
+   "y": null,
+   "en": "Do the math. Don't say it out loud."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "need": 1.8,
    "words": 5,
    "text": "是 5，對不對？",
-   "y": null
+   "y": null,
+   "en": "It's 5, right?"
   },
   {
    "t": [
@@ -123,7 +127,8 @@
    "need": 2.25,
    "words": 7,
    "text": "換一個數字，再來。",
-   "y": null
+   "y": null,
+   "en": "New number. Let's go again."
   },
   {
    "t": [
@@ -148,7 +153,8 @@
    "need": 1.8,
    "words": 4,
    "text": "這次是 7！",
-   "y": null
+   "y": null,
+   "en": "This time it's 7!"
   },
   {
    "t": [
@@ -159,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "再換一個，這次難。",
-   "y": null
+   "y": null,
+   "en": "One more. This one's harder."
   },
   {
    "t": [
@@ -184,7 +191,8 @@
    "need": 1.8,
    "words": 5,
    "text": "又猜到，是 3！",
-   "y": null
+   "y": null,
+   "en": "Got it again. It's 3!"
   },
   {
    "t": [
@@ -195,7 +203,8 @@
    "need": 2.5,
    "words": 8,
    "text": "你的數字，裝進袋子。",
-   "y": null
+   "y": null,
+   "en": "Your number goes in a bag."
   },
   {
    "t": [
@@ -206,7 +215,8 @@
    "need": 2.0,
    "words": 6,
    "text": "乘 2，再加 10 顆。",
-   "y": null
+   "y": null,
+   "en": "Times 2, plus 10 balls."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "need": 2.0,
    "words": 6,
    "text": "除以 2，剩一半。",
-   "y": null
+   "y": null,
+   "en": "Divide by 2. Half is left."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "need": 2.5,
    "words": 8,
    "text": "袋子拿走，永遠剩 5。",
-   "y": null
+   "y": null,
+   "en": "Take the bag away. Always 5."
   },
   {
    "t": [
@@ -239,7 +251,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球網中間，永遠最低。",
-   "y": null
+   "y": null,
+   "en": "The net is always lowest in the middle."
   },
   {
    "t": [
@@ -250,7 +263,8 @@
    "need": 2.25,
    "words": 7,
    "text": "沒把握，就打斜線。",
-   "y": null
+   "y": null,
+   "en": "Not sure? Go crosscourt."
   },
   {
    "t": [
@@ -261,7 +275,8 @@
    "need": 2.0,
    "words": 6,
    "text": "要再算一次嗎？",
-   "y": null
+   "y": null,
+   "en": "Want another round?"
   },
   {
    "t": [
@@ -272,7 +287,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我只會這三個。",
-   "y": null
+   "y": null,
+   "en": "I only know these three."
   }
  ],
  "labels": [
@@ -372,7 +388,7 @@
    56.0
   ]
  ],
- "ig": "心裡想一個 1 到 10 的數字，不要說出來。🔮\n\n照著影片算三輪，水晶球每一次都猜得到剩多少。\n換別的數字再算一次，答案還是一樣。\n\n其實不是猜的。\n你的數字先裝進袋子，最後袋子拿走了，剩下多少早就決定好了。\n\n網球也有永遠不變的事：\n球網中間最低，只有 91 公分，兩邊是 107 公分。\n斜線又最長，球比較不會飛出去。\n沒把握的時候，就打斜線。\n\n你想的是幾號？三輪都被猜中了嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "心裡想一個 1 到 10 的數字，不要說出來。🔮\n\n照著影片算三輪，水晶球每一次都猜得到剩多少。\n換別的數字再算一次，答案還是一樣。\n\n其實不是猜的。\n你的數字先裝進袋子，最後袋子拿走了，剩下多少早就決定好了。\n\n網球也有永遠不變的事：\n球網中間最低，只有 91 公分，兩邊是 107 公分。\n斜線又最長，球比較不會飛出去。\n沒把握的時候，就打斜線。\n\n你想的是幾號？三輪都被猜中了嗎？\n\nThink of a number from 1 to 10 and don't say it. The crystal ball gets it every time 🔮 It isn't magic: your number goes in the bag, and then the bag is taken away. In tennis, the net is always lowest in the middle, so when in doubt, go crosscourt. Did it guess all three?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "心裡想一個 1 到 10 的數字，不要說出來。🔮\n\n照著影片算三輪，水晶球每一次都猜得到剩多少。\n\n網球也有永遠不變的事：球網中間最低，斜線最長。\n沒把握的時候，就打斜線。\n\n三輪都被猜中了嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -387,5 +403,10 @@
    "斜線比較長、比較安全",
    "單打場地：直線 23.77 公尺、對角約 25.15 公尺；而且會經過網子最低的中間"
   ]
- ]
+ ],
+ "zh": "fdc907e7e3ead8d29939aee3c29695f9660a70c5",
+ "en": {
+  "title": "Think of a number. I'll guess it.",
+  "ig": "Think of a number from 1 to 10 and don't say it. The crystal ball gets it every time 🔮 It isn't magic: your number goes in the bag, and then the bag is taken away. In tennis, the net is always lowest in the middle, so when in doubt, go crosscourt. Did it guess all three?"
+ }
 }
