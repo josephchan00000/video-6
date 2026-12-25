@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lights out, press! How fast are you?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 3.0,
    "words": 10,
    "text": "五盞燈全部熄掉，就按住。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen when all five lights go out."
   },
   {
    "t": [
@@ -138,7 +140,8 @@
    "y": [
     499,
     572
-   ]
+   ],
+   "en": "Most people: about 230 milliseconds."
   },
   {
    "t": [
@@ -149,7 +152,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發球過來，只要半秒多。",
-   "y": null
+   "y": null,
+   "en": "A serve reaches you in about half a second."
   },
   {
    "t": [
@@ -160,7 +164,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先看拋球，先猜一半。",
-   "y": null
+   "y": null,
+   "en": "Watch the toss and guess early."
   },
   {
    "t": [
@@ -171,7 +176,8 @@
    "need": 3.0,
    "words": 10,
    "text": "烏龜說，他已經在前面了。",
-   "y": null
+   "y": null,
+   "en": "The turtle says he's already ahead."
   }
  ],
  "labels": [
@@ -492,7 +498,7 @@
    55.92
   ]
  ],
- "ig": "五盞紅燈全部熄掉就按，你是幾毫秒？🚦\n\n真的可以量：每一格上面的數字，就是「熄掉以後過了幾毫秒」。\n看到熄掉，按住螢幕，那個數字就是你的反應時間。\n\n100 以下　偷跑（人做不到）\n150 左右　短跑選手\n230 左右　一般人\n300 以上　恍神\n700 以上　烏龜\n\n五關等的時間都不一樣，第四關有假的，第五關有人會擋住。\n（手機自己也會慢一點點，所以跟朋友用同一支比最公平。）\n\n職業選手的發球，半秒多就到你面前，光是「看到」就用掉 0.23 秒。\n所以接發球不能只靠反應：先看他的拋球，先猜一半。\n\n你最快是幾毫秒？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #反應時間",
+ "ig": "五盞紅燈全部熄掉就按，你是幾毫秒？🚦\n\n真的可以量：每一格上面的數字，就是「熄掉以後過了幾毫秒」。\n看到熄掉，按住螢幕，那個數字就是你的反應時間。\n\n100 以下　偷跑（人做不到）\n150 左右　短跑選手\n230 左右　一般人\n300 以上　恍神\n700 以上　烏龜\n\n五關等的時間都不一樣，第四關有假的，第五關有人會擋住。\n（手機自己也會慢一點點，所以跟朋友用同一支比最公平。）\n\n職業選手的發球，半秒多就到你面前，光是「看到」就用掉 0.23 秒。\n所以接發球不能只靠反應：先看他的拋球，先猜一半。\n\n你最快是幾毫秒？\n\nFive red lights. When they go out, press and hold: the number on screen is your reaction time in milliseconds. Turtle or sprinter? 🚦\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #反應時間",
  "threads": "五盞紅燈全部熄掉就按，你是幾毫秒？\n\n上面的數字就是你的反應時間。\n\n230 一般人\n150 短跑選手\n100 以下就是偷跑\n700 以上……是烏龜\n\n我第四關被騙了。你幾毫秒？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -519,5 +525,10 @@
    "烏龜在前面",
    "劇情"
   ]
- ]
+ ],
+ "zh": "87bda9697e30cb90b0a5accb24d93a383dcef2fc",
+ "en": {
+  "title": "Lights out, press! How fast are you?",
+  "ig": "Five red lights. When they go out, press and hold: the number on screen is your reaction time in milliseconds. Turtle or sprinter? 🚦"
+ }
 }

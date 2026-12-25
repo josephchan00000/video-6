@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Ten dancers. Which one's the robot?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "有一個，是機器人。",
-   "y": null
+   "y": null,
+   "en": "One of them is a robot."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.75,
    "words": 9,
    "text": "他每一次，都一模一樣。",
-   "y": null
+   "y": null,
+   "en": "It moves exactly the same every time."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 3.0,
    "words": 10,
    "text": "每一球都差一點，很正常。",
-   "y": null
+   "y": null,
+   "en": "Every swing is a little off. That's normal."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "練習，是讓誤差變小。",
-   "y": null
+   "y": null,
+   "en": "Practice makes the misses smaller."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "「我。不是。機器人。」",
-   "y": null
+   "y": null,
+   "en": "\"I. Am not. A robot.\""
   }
  ],
  "labels": [
@@ -310,7 +316,7 @@
    59.5
   ]
  ],
- "ig": "十個人在跳舞，誰是機器人？🤖\n\n同一個動作，每個人做六次。\n人，每一次都會差一點點。\n機器人，每一次都一模一樣。\n\n五關，從四個人到十個人。\n先選好號碼，再看答案。\n最後一關……你看了就知道。\n\n打球也一樣：同一球打八次，不會有兩次一模一樣，連很會打的人也不會。\n練習不是要變成 0，是讓那個「差」越來越小。\n所以這一球歪了，不用生氣，看下一球有沒有比較靠近就好。\n\n你找到幾個機器人？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "十個人在跳舞，誰是機器人？🤖\n\n同一個動作，每個人做六次。\n人，每一次都會差一點點。\n機器人，每一次都一模一樣。\n\n五關，從四個人到十個人。\n先選好號碼，再看答案。\n最後一關……你看了就知道。\n\n打球也一樣：同一球打八次，不會有兩次一模一樣，連很會打的人也不會。\n練習不是要變成 0，是讓那個「差」越來越小。\n所以這一球歪了，不用生氣，看下一球有沒有比較靠近就好。\n\n你找到幾個機器人？\n\nTen dancers, one robot. People are always a little off; the robot never is. Can you spot it in all five rounds? 🤖\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "十個人在跳舞，有一個是機器人。\n\n人每一次都會差一點點，機器人每一次都一模一樣。\n最後一關，我看了三次才發現不對勁。\n\n你找到幾個？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -329,5 +335,10 @@
    "差越小，打得越準",
    "Menayo 等 2012, Journal of Human Kinetics 33:45-53：17 位選手各發 20 球，手的變化大，球速和準度可能變差；所以說「讓差變小」，不說「變成 0」"
   ]
- ]
+ ],
+ "zh": "87bda9697e30cb90b0a5accb24d93a383dcef2fc",
+ "en": {
+  "title": "Ten dancers. Which one's the robot?",
+  "ig": "Ten dancers, one robot. People are always a little off; the robot never is. Can you spot it in all five rounds? 🤖"
+ }
 }
