@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He yells \"It's gonna blow!\" Ears covered?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「磅」那一格，按！",
-   "y": null
+   "y": null,
+   "en": "Press right on the bang!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不要等到聽見聲音。",
-   "y": null
+   "y": null,
+   "en": "Don't wait until you hear it."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 1.8,
    "words": 5,
    "text": "對手一拉拍，",
-   "y": null
+   "y": null,
+   "en": "When they take the racket back,"
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "你的拍子也要拉好。",
-   "y": null
+   "y": null,
+   "en": "take yours back, too."
   },
   {
    "t": [
@@ -163,7 +168,8 @@
    "y": [
     579,
     659
-   ]
+   ],
+   "en": "How much for a bag, sir?"
   },
   {
    "t": [
@@ -174,7 +180,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……你說什麼？",
-   "y": null
+   "y": null,
+   "en": "…What did you say?"
   }
  ],
  "labels": [
@@ -586,7 +593,7 @@
    43.46
   ]
  ],
- "ig": "廟口的爆米香要爆了，摀耳朵！🍚\n\n「磅」一聲、袋子整個鼓起來的那一格，按！\n\n阿伯很愛喊「要爆了喔」，喊了不一定爆。他打哈欠的時候反而爆了。\n最後一關連指針都掉了，只能看大家什麼時候摀耳朵。\n\n秘訣：不要聽他喊，看指針。\n\n打球也一樣，等聽到對手「碰」一聲才動，拍子一定來不及。\n對手一拉拍，你就跟著把拍子拉好，球過來只剩一件事：打。\n\n今天就練：對手手一往後，你的拍子就往後。\n\n你小時候會站很遠摀耳朵，還是站最前面？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "廟口的爆米香要爆了，摀耳朵！🍚\n\n「磅」一聲、袋子整個鼓起來的那一格，按！\n\n阿伯很愛喊「要爆了喔」，喊了不一定爆。他打哈欠的時候反而爆了。\n最後一關連指針都掉了，只能看大家什麼時候摀耳朵。\n\n秘訣：不要聽他喊，看指針。\n\n打球也一樣，等聽到對手「碰」一聲才動，拍子一定來不及。\n對手一拉拍，你就跟著把拍子拉好，球過來只剩一件事：打。\n\n今天就練：對手手一往後，你的拍子就往後。\n\n你小時候會站很遠摀耳朵，還是站最前面？\n\nThe popped rice is about to go off. Cover your ears! 🍚 He keeps yelling that it's gonna blow, but don't trust him, watch the needle. In tennis, too: when they take the racket back, you take yours back. Did you stand far away or right in front as a kid?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🍚 廟口爆米香，「磅」一聲袋子鼓起來那一格，按！\n\n阿伯喊「要爆了喔」不一定爆，看指針比較準。\n\n打球也是：對手一拉拍，你的拍子就先拉好，不要等到聽見聲音。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -601,5 +608,10 @@
    "爆米香",
    "米放進密閉的鐵爐加熱加壓，打開的瞬間壓力變小，米就膨起來；影片裡的指針、喊聲是編的"
   ]
- ]
+ ],
+ "zh": "a8aee3d61aebd7cd0a70321cf02506d182f69eb5",
+ "en": {
+  "title": "He yells \"It's gonna blow!\" Ears covered?",
+  "ig": "The popped rice is about to go off. Cover your ears! 🍚 He keeps yelling that it's gonna blow, but don't trust him, watch the needle. In tennis, too: when they take the racket back, you take yours back. Did you stand far away or right in front as a kid?"
+ }
 }

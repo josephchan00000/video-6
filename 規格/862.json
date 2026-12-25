@@ -90,7 +90,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Going \"aah\" into the fan. Good timing?"
   },
   {
    "t": [
@@ -101,7 +102,8 @@
    "need": 2.75,
    "words": 9,
    "text": "轉到你面前，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "When it faces you, hold the screen."
   },
   {
    "t": [
@@ -167,7 +169,8 @@
    "need": 2.25,
    "words": 7,
    "text": "對手也會左右跑。",
-   "y": null
+   "y": null,
+   "en": "Your opponent runs side to side, too."
   },
   {
    "t": [
@@ -178,7 +181,8 @@
    "need": 3.0,
    "words": 10,
    "text": "等他離開中間，打另一邊。",
-   "y": null
+   "y": null,
+   "en": "Wait till they leave the middle. Hit away."
   },
   {
    "t": [
@@ -189,7 +193,8 @@
    "need": 1.8,
    "words": 4,
    "text": "啊～～～。",
-   "y": null
+   "y": null,
+   "en": "Aaaaah."
   }
  ],
  "labels": [
@@ -334,7 +339,7 @@
    53.92
   ]
  ],
- "ig": "對電風扇「啊～」，你抓得準嗎？\n\n小時候一定做過。電風扇轉到你正前面，按住螢幕，看你按到幾分。\n\n五關：一台、兩台都要對著你、有人擋住、媽媽要關掉，最後一關電風扇會騙你。\n\n電風扇左右轉，對手也會左右跑。不用急著打，等他離開中間，再打另外一邊，球不用很快他也追不到。\n\n最後全家都坐過來了。\n\n你按到幾分？家裡第一個對電風扇「啊」的是誰？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "對電風扇「啊～」，你抓得準嗎？\n\n小時候一定做過。電風扇轉到你正前面，按住螢幕，看你按到幾分。\n\n五關：一台、兩台都要對著你、有人擋住、媽媽要關掉，最後一關電風扇會騙你。\n\n電風扇左右轉，對手也會左右跑。不用急著打，等他離開中間，再打另外一邊，球不用很快他也追不到。\n\n最後全家都坐過來了。\n\n你按到幾分？家裡第一個對電風扇「啊」的是誰？\n\nDid you ever go \"aah\" into a fan? Press when it's facing you 🌀 One fan, two fans, someone in the way, Mom turning it off, and a last one that tricks you. In tennis, wait until they leave the middle, then hit the other side. Who does it first at your place?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "對電風扇「啊～」，轉到你正前面，按住螢幕。\n\n我第三關被一朵雲擋住。\n\n對手也會左右跑，等他離開中間，再打另外一邊。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -353,5 +358,10 @@
    "全家一起啊",
    "劇情"
   ]
- ]
+ ],
+ "zh": "3267495a103b8ca76f9cbee750fcee62f0767859",
+ "en": {
+  "title": "Going \"aah\" into the fan. Good timing?",
+  "ig": "Did you ever go \"aah\" into a fan? Press when it's facing you 🌀 One fan, two fans, someone in the way, Mom turning it off, and a last one that tricks you. In tennis, wait until they leave the middle, then hit the other side. Who does it first at your place?"
+ }
 }

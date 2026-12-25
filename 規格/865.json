@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Stuck at the top. Who pulled the plug?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "轉到最高點，按！",
-   "y": null
+   "y": null,
+   "en": "Press when it reaches the top!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "先把拍子拉好，",
-   "y": null
+   "y": null,
+   "en": "Get your racket back first,"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 1.8,
    "words": 3,
    "text": "然後，等。",
-   "y": null
+   "y": null,
+   "en": "then wait."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球來了，只剩下打。",
-   "y": null
+   "y": null,
+   "en": "When the ball comes, just hit."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 4,
    "text": "停在這裡，",
-   "y": null
+   "y": null,
+   "en": "Let's stay up here,"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 3,
    "text": "好不好？",
-   "y": null
+   "y": null,
+   "en": "okay?"
   }
  ],
  "labels": [
@@ -400,7 +407,7 @@
    53.71
   ]
  ],
- "ig": "情人節的摩天輪，轉到最高點那一格，按！🎡💛\n\n黃色有愛心的那台，剛好掛進最上面的愛心，就是一百分。\n\n會變快、會有兩台黃色的、會倒著轉。最後一關停電了……是誰拔的插頭，看到最後就知道。\n\n秘訣：先盯住最上面的愛心，不要跟著車廂轉。\n\n打球也是這樣：先把拍子拉好，然後等。球來的時候只剩下打，就不會手忙腳亂。\n\n今天就練：球過網以前，拍子已經在後面。\n\n你會想跟誰一起停在最高點？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "情人節的摩天輪，轉到最高點那一格，按！🎡💛\n\n黃色有愛心的那台，剛好掛進最上面的愛心，就是一百分。\n\n會變快、會有兩台黃色的、會倒著轉。最後一關停電了……是誰拔的插頭，看到最後就知道。\n\n秘訣：先盯住最上面的愛心，不要跟著車廂轉。\n\n打球也是這樣：先把拍子拉好，然後等。球來的時候只剩下打，就不會手忙腳亂。\n\n今天就練：球過網以前，拍子已經在後面。\n\n你會想跟誰一起停在最高點？\n\nPress when the yellow car with the heart reaches the very top 🎡 It speeds up, it doubles, it turns backwards, and then the power goes out. Tennis works the same way: racket back early, then wait, and all that's left is to hit. Who would you want to be stuck up there with?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🎡 摩天輪轉到最高點那一格，按！\n\n黃色有愛心的才算，它會變快，也會倒著轉。最後一關停電了，看看是誰拔的插頭。\n\n打球也一樣，拍子先拉好，再等球。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -415,5 +422,10 @@
    "拔插頭",
    "編的，真的摩天輪不會這樣"
   ]
- ]
+ ],
+ "zh": "051a8767a7c1e281ba97fe03a29c0b5a041e13df",
+ "en": {
+  "title": "Stuck at the top. Who pulled the plug?",
+  "ig": "Press when the yellow car with the heart reaches the very top 🎡 It speeds up, it doubles, it turns backwards, and then the power goes out. Tennis works the same way: racket back early, then wait, and all that's left is to hit. Who would you want to be stuck up there with?"
+ }
 }

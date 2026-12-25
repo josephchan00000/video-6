@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which one is Bobo? And which is Kiki?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "沒有人教過你。",
-   "y": null
+   "y": null,
+   "en": "Nobody ever taught you this."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看第一眼，就選。",
-   "y": null
+   "y": null,
+   "en": "Go with your first look."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.75,
    "words": 9,
    "text": "打到中間，聲音圓圓的。",
-   "y": null
+   "y": null,
+   "en": "Hit the middle, and it sounds round."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打到框，聲音刺刺的。",
-   "y": null
+   "y": null,
+   "en": "Hit the frame, and it sounds spiky."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "「我們都叫小白。」",
-   "y": null
+   "y": null,
+   "en": "\"We're both called Snowy.\""
   }
  ],
  "labels": [
@@ -391,7 +397,7 @@
    59.08
   ]
  ],
- "ig": "一個叫波波，一個叫奇奇。誰是誰？👶\n\n沒有人教過你，看第一眼就選。\n圓圓的那個，還是刺刺的那個？\n\n研究找了 25 種語言、九百多個人來選，\n大約 100 個人裡面有 72 個，選得一樣。\n（好玩的是：那一次講中文的人，選得比較不一樣。你是哪一邊？）\n\n後面四對也選選看，問問你家裡的人，看是不是跟你一樣。\n最後一對，我們也分不出來。\n\n打球也有圓圓的聲音跟刺刺的聲音：\n打到拍子中間，聲音悶悶圓圓的；打到框，聲音又尖又硬。\n下次閉上眼睛，聽別人打十球，猜猜看哪幾球打得好。\n\n你跟家人選的一樣嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一個叫波波，一個叫奇奇。誰是誰？👶\n\n沒有人教過你，看第一眼就選。\n圓圓的那個，還是刺刺的那個？\n\n研究找了 25 種語言、九百多個人來選，\n大約 100 個人裡面有 72 個，選得一樣。\n（好玩的是：那一次講中文的人，選得比較不一樣。你是哪一邊？）\n\n後面四對也選選看，問問你家裡的人，看是不是跟你一樣。\n最後一對，我們也分不出來。\n\n打球也有圓圓的聲音跟刺刺的聲音：\n打到拍子中間，聲音悶悶圓圓的；打到框，聲音又尖又硬。\n下次閉上眼睛，聽別人打十球，猜猜看哪幾球打得好。\n\n你跟家人選的一樣嗎？\n\nOne is Bobo, one is Kiki. Which is which? 👶 In a study of 25 languages, about 72 out of 100 people picked the same way. Tennis has round and spiky sounds, too: the middle of the strings and the frame. Did your family pick the same as you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "一個叫波波，一個叫奇奇。誰是誰？\n\n沒有人教過你，看第一眼就選。\n100 個人裡面，大約 72 個選得一樣。\n\n你選左邊還是右邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -414,5 +420,10 @@
    "打到中間和打到框，聲音不一樣",
    "Cross 1998, Sports Engineering 1:63-78〈The sweet spots of a tennis racquet〉：打在振動最小的點，拍框幾乎不抖；打偏了拍框會抖，聲音和手感都不同"
   ]
- ]
+ ],
+ "zh": "a8aee3d61aebd7cd0a70321cf02506d182f69eb5",
+ "en": {
+  "title": "Which one is Bobo? And which is Kiki?",
+  "ig": "One is Bobo, one is Kiki. Which is which? 👶 In a study of 25 languages, about 72 out of 100 people picked the same way. Tennis has round and spiky sounds, too: the middle of the strings and the frame. Did your family pick the same as you?"
+ }
 }
