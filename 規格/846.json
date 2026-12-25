@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "One sheet of paper. Can you walk through?"
   },
   {
    "t": [
@@ -89,7 +90,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一張 A4，剪一個洞。",
-   "y": null
+   "y": null,
+   "en": "One sheet of A4. Cut a hole in it."
   },
   {
    "t": [
@@ -100,7 +102,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你走得過去嗎？",
-   "y": null
+   "y": null,
+   "en": "Can you walk through it?"
   },
   {
    "t": [
@@ -111,7 +114,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一步，長邊對摺。",
-   "y": null
+   "y": null,
+   "en": "Step 1: fold it the long way."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二步，左右輪流剪。",
-   "y": null
+   "y": null,
+   "en": "Step 2: cut from alternate sides."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     738,
     821
-   ]
+   ],
+   "en": "​"
   },
   {
    "t": [
@@ -147,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "留一公分，別剪斷。",
-   "y": null
+   "y": null,
+   "en": "Stop 1 cm short. Don't cut through."
   },
   {
    "t": [
@@ -158,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三步，剪開摺線。",
-   "y": null
+   "y": null,
+   "en": "Step 3: slit along the fold."
   },
   {
    "t": [
@@ -172,7 +180,8 @@
    "y": [
     293,
     1262
-   ]
+   ],
+   "en": "​"
   },
   {
    "t": [
@@ -183,7 +192,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停在這裡，照著剪。",
-   "y": null
+   "y": null,
+   "en": "Pause here and copy it."
   },
   {
    "t": [
@@ -194,7 +204,8 @@
    "need": 1.8,
    "words": 5,
    "text": "打開，慢慢拉。",
-   "y": null
+   "y": null,
+   "en": "Open it. Pull slowly."
   },
   {
    "t": [
@@ -205,7 +216,8 @@
    "need": 2.25,
    "words": 7,
    "text": "整個人走過去了！",
-   "y": null
+   "y": null,
+   "en": "All of me, straight through!"
   },
   {
    "t": [
@@ -216,7 +228,8 @@
    "need": 2.5,
    "words": 8,
    "text": "每條剪細，剩一公分，",
-   "y": null
+   "y": null,
+   "en": "Make every strip 1 cm wide,"
   },
   {
    "t": [
@@ -227,7 +240,8 @@
    "need": 2.0,
    "words": 6,
    "text": "冰箱也過得去！",
-   "y": null
+   "y": null,
+   "en": "and a fridge fits too!"
   },
   {
    "t": [
@@ -238,7 +252,8 @@
    "need": 2.5,
    "words": 8,
    "text": "他擋在網前，沒有路？",
-   "y": null
+   "y": null,
+   "en": "He's at the net. No way past?"
   },
   {
    "t": [
@@ -249,7 +264,8 @@
    "need": 2.25,
    "words": 7,
    "text": "那就從他頭上過。",
-   "y": null
+   "y": null,
+   "en": "Then go over his head."
   },
   {
    "t": [
@@ -260,7 +276,8 @@
    "need": 1.8,
    "words": 4,
    "text": "那公車呢？",
-   "y": null
+   "y": null,
+   "en": "What about a bus?"
   }
  ],
  "labels": [
@@ -368,7 +385,7 @@
    53.04
   ]
  ],
- "ig": "一張 A4，剪一個洞，整個人走得過去。真的。✂️\n\n1. 長邊對摺。\n2. 左右輪流剪，頭跟尾都從摺線那邊剪，每一刀留一公分不要剪斷。\n3. 剪開摺線，最上面跟最下面那一條不要剪。\n4. 打開，慢慢拉。\n\n影片中間有一張圖，停下來照著剪就好，一共 15 刀。\n每條剪得越細，洞就越大，不過也越容易斷。\n剪刀小心，小朋友找大人一起。\n\n打球也一樣，看起來沒有路，換個方法就有。\n對手站在網前，旁邊過不去，就從他頭上過。\n\n你剪得出來嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
+ "ig": "一張 A4，剪一個洞，整個人走得過去。真的。✂️\n\n1. 長邊對摺。\n2. 左右輪流剪，頭跟尾都從摺線那邊剪，每一刀留一公分不要剪斷。\n3. 剪開摺線，最上面跟最下面那一條不要剪。\n4. 打開，慢慢拉。\n\n影片中間有一張圖，停下來照著剪就好，一共 15 刀。\n每條剪得越細，洞就越大，不過也越容易斷。\n剪刀小心，小朋友找大人一起。\n\n打球也一樣，看起來沒有路，換個方法就有。\n對手站在網前，旁邊過不去，就從他頭上過。\n\n你剪得出來嗎？\n\nOne sheet of paper, one hole, and a whole person walks through. Really ✂️ Pause on the diagram and try it. In tennis too, when there's no way past them, go over.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #身體挑戰 #網球教學",
  "threads": "一張 A4，剪一個洞，整個人走得過去。真的。✂️\n\n長邊對摺，左右輪流剪，再剪開摺線（頭尾不要剪），慢慢拉開。\n影片中間有一張圖，停下來照著剪，一共 15 刀。\n\n打球也一樣，對手站在網前，旁邊過不去，就從他頭上過。\n\n你剪得出來嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -383,5 +400,9 @@
    "對手在網前就打高球",
    "一般教練做法：對手貼網時，除了兩邊的穿越球，還可以打過他頭上的高球"
   ]
- ]
+ ],
+ "en": {
+  "title": "One sheet of paper. Can you walk through?",
+  "ig": "One sheet of paper, one hole, and a whole person walks through. Really ✂️ Pause on the diagram and try it. In tennis too, when there's no way past them, go over."
+ }
 }
