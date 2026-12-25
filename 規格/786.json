@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Boba time: hit the exact center!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "吸管對準紅星星，",
-   "y": null
+   "y": null,
+   "en": "When the straw is over the star,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "截擊，就像戳吸管。",
-   "y": null
+   "y": null,
+   "en": "A volley is like popping a straw in."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "往前一下，就停。",
-   "y": null
+   "y": null,
+   "en": "One short punch, then stop."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你點的是熱的。",
-   "y": null
+   "y": null,
+   "en": "You ordered it hot."
   }
  ],
  "labels": [
@@ -325,7 +331,7 @@
    47.96
   ]
  ],
- "ig": "吸管對準紅星星的那一格，按住螢幕！🧋\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n杯子會滑、冰塊會擋，最後一關兩個人戳同一杯，看紅色那支。\n\n網前截擊也像戳吸管：往前短短一下，就停住。\n不用像正拍那樣整個揮過去，球自己會彈回去。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "吸管對準紅星星的那一格，按住螢幕！🧋\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n杯子會滑、冰塊會擋，最後一關兩個人戳同一杯，看紅色那支。\n\n網前截擊也像戳吸管：往前短短一下，就停住。\n不用像正拍那樣整個揮過去，球自己會彈回去。\n\n你最高按到幾分？\n\nFreeze the frame when the straw is right over the star 🧋 A volley works the same way: one short punch forward, then stop.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "吸管對準紅星星的那一格，按！🧋\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n最後一關兩個人戳同一杯，看紅色那支。\n\n網前截擊也像戳吸管：往前短短一下，就停住，不用整個揮過去。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -340,5 +346,10 @@
    "截擊往前短短一下就停",
    "一般教練做法：截擊引拍短、擊球在身體前面、隨揮很短"
   ]
- ]
+ ],
+ "zh": "539c073c5d1c2a61ef3aec6093ca845e252bc7b0",
+ "en": {
+  "title": "Boba time: hit the exact center!",
+  "ig": "Freeze the frame when the straw is right over the star 🧋 A volley works the same way: one short punch forward, then stop."
+ }
 }

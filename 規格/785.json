@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Guess the Chinese idiom they're acting"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他們演，你猜成語。",
-   "y": null
+   "y": null,
+   "en": "They act it out. You guess the idiom."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 3.0,
    "words": 10,
    "text": "教練講的，你演得出來嗎？",
-   "y": null
+   "y": null,
+   "en": "Can you act out what your coach says?"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.0,
    "words": 10,
    "text": "身體會演，才是真的聽懂。",
-   "y": null
+   "y": null,
+   "en": "If your body can do it, you got it."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 1.8,
    "words": 4,
    "text": "牛聽得懂。",
-   "y": null
+   "y": null,
+   "en": "The cow gets it."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "牛覺得難聽。",
-   "y": null
+   "y": null,
+   "en": "The cow just hates it."
   }
  ],
  "labels": [
@@ -268,7 +274,7 @@
    51.17
   ]
  ],
- "ig": "他們在演成語，你猜得到嗎？五題，每題四個字，先給你第一個字。\n\n適合全家一起猜，按暫停也可以。\n\n最後一題跟第一題一樣，可是這次牛自己開始打鼓了。牛聽得懂，牛覺得難聽。\n\n學球也可以這樣玩：教練講一句「手肘抬高」，你先不要點頭，用身體演一次給他看。演得出來，才是真的聽懂。\n\n你猜對幾題？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他們在演成語，你猜得到嗎？五題，每題四個字，先給你第一個字。\n\n適合全家一起猜，按暫停也可以。\n\n最後一題跟第一題一樣，可是這次牛自己開始打鼓了。牛聽得懂，牛覺得難聽。\n\n學球也可以這樣玩：教練講一句「手肘抬高」，你先不要點頭，用身體演一次給他看。演得出來，才是真的聽懂。\n\n你猜對幾題？\n\nFour animals, four Chinese idioms. In Chinese, \"playing music to a cow\" means it's lost on your audience. This cow understood, though 🐮\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "他們在演成語，你猜得到嗎？\n\n五題，先給你第一個字。最後一題牛自己開始打鼓。\n\n教練講的話也一樣，演得出來才是真的聽懂。\n\n你猜對幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -287,5 +293,10 @@
    "牛覺得難聽",
    "劇情"
   ]
- ]
+ ],
+ "zh": "539c073c5d1c2a61ef3aec6093ca845e252bc7b0",
+ "en": {
+  "title": "Guess the Chinese idiom they're acting",
+  "ig": "Four animals, four Chinese idioms. In Chinese, \"playing music to a cow\" means it's lost on your audience. This cow understood, though 🐮"
+ }
 }
