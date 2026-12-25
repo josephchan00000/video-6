@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The table spins. Where did your dish go?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "記住你的那一盤。",
-   "y": null
+   "y": null,
+   "en": "Remember your dish."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 1.8,
    "words": 5,
    "text": "轉到你面前，",
-   "y": null
+   "y": null,
+   "en": "It comes around to you…"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 3,
    "text": "……剩醬汁。",
-   "y": null
+   "y": null,
+   "en": "…and only the sauce is left."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.75,
    "words": 9,
    "text": "牙籤罐也在轉，一起記。",
-   "y": null
+   "y": null,
+   "en": "The toothpick jar spins too. Track both."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 3.0,
    "words": 10,
    "text": "打球也是，球跟線一起看。",
-   "y": null
+   "y": null,
+   "en": "In tennis, watch the ball and the line."
   }
  ],
  "labels": [
@@ -372,7 +378,7 @@
    50.67
   ]
  ],
- "ig": "辦桌的圓桌轉來轉去，你那盤停在幾號？🥢\n\n每一關先告訴你是哪一盤，蓋子蓋下來就開始轉。\n你選幾號？先選好，再看答案。\n\n第四關有人半路伸筷子，最後一關兩個人搶著轉。\n\n偷偷跟你說：桌子中間的牙籤罐也在轉。記住你那盤跟牙籤罐的方向，就算眼睛跟丟了也找得回來。\n打球也一樣，不要只盯著球，連旁邊的線一起看，比較知道球在哪。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "辦桌的圓桌轉來轉去，你那盤停在幾號？🥢\n\n每一關先告訴你是哪一盤，蓋子蓋下來就開始轉。\n你選幾號？先選好，再看答案。\n\n第四關有人半路伸筷子，最後一關兩個人搶著轉。\n\n偷偷跟你說：桌子中間的牙籤罐也在轉。記住你那盤跟牙籤罐的方向，就算眼睛跟丟了也找得回來。\n打球也一樣，不要只盯著球，連旁邊的線一起看，比較知道球在哪。\n\n你是第幾關跟丟的？\n\nThe lid drops, the table spins. Which number is your dish at? 🥢 Track the toothpick jar along with your dish. In tennis, too, watch the ball and the line together.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "辦桌的圓桌轉來轉去，你那盤停在幾號？🥢\n\n蓋子蓋下來就開始轉，先選好再看答案。\n提示：桌子中間的牙籤罐也在轉。\n\n你是第幾關跟丟的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -387,5 +393,10 @@
    "球跟線一起看",
    "教練常用的說法，不是那篇研究的結論"
   ]
- ]
+ ],
+ "zh": "c69d60bef3e9cc314dd9bf49162fe17f7b01793b",
+ "en": {
+  "title": "The table spins. Where did your dish go?",
+  "ig": "The lid drops, the table spins. Which number is your dish at? 🥢 Track the toothpick jar along with your dish. In tennis, too, watch the ball and the line together."
+ }
 }
