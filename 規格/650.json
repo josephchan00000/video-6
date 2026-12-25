@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The whole orchestra is waiting for you."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "看準那一格，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen right on the last beat."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看到才按，就慢了。",
-   "y": null
+   "y": null,
+   "en": "If you wait to see it, you're late."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發球前拍球，也是在數。",
-   "y": null
+   "y": null,
+   "en": "Bouncing before a serve is counting, too."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.5,
    "words": 8,
    "text": "四分鐘，他早了一拍。",
-   "y": null
+   "y": null,
+   "en": "Four minutes, and he's a beat early."
   }
  ],
  "labels": [
@@ -255,7 +260,7 @@
    55.33
   ]
  ],
- "ig": "整個樂團都在等他敲那一下，你來按🔔\n\n怎麼玩：數到最後一拍那一格，按住螢幕。停在哪一格，上面就是你的分數。\n一共五關：八拍、十六拍、越來越慢、中間沒聲音，最後一關全團停下來看你。\n（閉著眼睛玩更準，真的。）\n\n小祕密：看到才按，一定慢 0.2 秒，要跟著數。\n打球也一樣，發球前拍球不是在發呆，是在數拍子。每次都拍一樣多下，心就穩了。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "整個樂團都在等他敲那一下，你來按🔔\n\n怎麼玩：數到最後一拍那一格，按住螢幕。停在哪一格，上面就是你的分數。\n一共五關：八拍、十六拍、越來越慢、中間沒聲音，最後一關全團停下來看你。\n（閉著眼睛玩更準，真的。）\n\n小祕密：看到才按，一定慢 0.2 秒，要跟著數。\n打球也一樣，發球前拍球不是在發呆，是在數拍子。每次都拍一樣多下，心就穩了。\n\n你最高按到幾分？\n\nA whole orchestra is waiting for one ding 🔔 Count along and press on the last beat: eight, sixteen, slower and slower, then in total silence. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🔔\n\n整個樂團都在等他敲那一下。數到最後一拍，按住螢幕，停在哪一格就是你的分數。\n\n第四關中間會沒聲音，要自己數。\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -274,5 +279,10 @@
    "四分鐘",
    "劇情"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "The whole orchestra is waiting for you.",
+  "ig": "A whole orchestra is waiting for one ding 🔔 Count along and press on the last beat: eight, sixteen, slower and slower, then in total silence. How high did you score?"
+ }
 }

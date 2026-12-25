@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Three cards. Where's the heart?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.25,
    "words": 7,
    "text": "盯住紅心，別眨眼。",
-   "y": null
+   "y": null,
+   "en": "Follow the heart. Don't blink."
   },
   {
    "t": [
@@ -142,7 +144,8 @@
    "need": 1.8,
    "words": 4,
    "text": "答對了嗎？",
-   "y": null
+   "y": null,
+   "en": "Did you get it?"
   },
   {
    "t": [
@@ -153,7 +156,8 @@
    "need": 2.5,
    "words": 8,
    "text": "那，剛剛是誰在發牌？",
-   "y": null
+   "y": null,
+   "en": "So… who was dealing?"
   },
   {
    "t": [
@@ -164,7 +168,8 @@
    "need": 2.5,
    "words": 8,
    "text": "發牌的，換了四個人。",
-   "y": null
+   "y": null,
+   "en": "There were four different dealers."
   },
   {
    "t": [
@@ -175,7 +180,8 @@
    "need": 2.75,
    "words": 9,
    "text": "桌布，也換了三種顏色。",
-   "y": null
+   "y": null,
+   "en": "And three different table colors."
   },
   {
    "t": [
@@ -186,7 +192,8 @@
    "need": 2.5,
    "words": 8,
    "text": "一半的人都沒發現。",
-   "y": null
+   "y": null,
+   "en": "About half of people never notice."
   },
   {
    "t": [
@@ -197,7 +204,8 @@
    "need": 2.75,
    "words": 9,
    "text": "發球前，先抬頭看對手。",
-   "y": null
+   "y": null,
+   "en": "Before you serve, look at your opponent."
   },
   {
    "t": [
@@ -208,7 +216,8 @@
    "need": 3.0,
    "words": 10,
    "text": "從頭到尾，沒人看我的臉。",
-   "y": null
+   "y": null,
+   "en": "Nobody looked at my face the whole time."
   }
  ],
  "labels": [
@@ -368,7 +377,7 @@
    55.46
   ]
  ],
- "ig": "三張牌換來換去，紅心在哪一張？\n\n先選好 A、B、C，再看答案。\n\n不過，這支真正的題目不是牌。倒帶看一次：發牌的人一共換了四個，桌布換了三種顏色，牌背面的花紋也有三種。\n\n這叫做「改變視盲」。1998 年有一個很有名的實驗：問路問到一半，把眼前的人換掉，大約一半的人沒發現。\n\n打球也一樣。眼睛只盯著球，對手換了站的位置都不知道。發球前，先抬頭看一眼對手站哪裡。\n\n你有發現發牌的人換了嗎？老實說，換到第幾個才發現？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "三張牌換來換去，紅心在哪一張？\n\n先選好 A、B、C，再看答案。\n\n不過，這支真正的題目不是牌。倒帶看一次：發牌的人一共換了四個，桌布換了三種顏色，牌背面的花紋也有三種。\n\n這叫做「改變視盲」。1998 年有一個很有名的實驗：問路問到一半，把眼前的人換掉，大約一半的人沒發現。\n\n打球也一樣。眼睛只盯著球，對手換了站的位置都不知道。發球前，先抬頭看一眼對手站哪裡。\n\n你有發現發牌的人換了嗎？老實說，換到第幾個才發現？\n\nThree cards, one heart. Easy? The real question isn't the card 🃏 Rewind and look at the dealer. It's called change blindness. Before you serve, look up: where is your opponent standing?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "盯住紅心，看它在哪一張。\n\n答對的人先別高興。發牌的人換了四個，你有發現嗎？\n\n發球前也要記得抬頭，看對手站哪。\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -391,5 +400,10 @@
    "發球前先抬頭看對手站哪",
    "常見的發球前固定動作；接球的人站的位置決定哪一邊比較空"
   ]
- ]
+ ],
+ "zh": "612ddef4051a9dd1092fe17665c754a9646269c6",
+ "en": {
+  "title": "Three cards. Where's the heart?",
+  "ig": "Three cards, one heart. Easy? The real question isn't the card 🃏 Rewind and look at the dealer. It's called change blindness. Before you serve, look up: where is your opponent standing?"
+ }
 }
