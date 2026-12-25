@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Hold the screen. What do you get?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "按住螢幕，抽一個紅包。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen to draw a red envelope."
   },
   {
    "t": [
@@ -99,7 +101,8 @@
    "y": [
     233,
     304
-   ]
+   ],
+   "en": "Envelope one, from your elders."
   },
   {
    "t": [
@@ -110,7 +113,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他幫你收走了。",
-   "y": null
+   "y": null,
+   "en": "And he takes it all back."
   },
   {
    "t": [
@@ -124,7 +128,8 @@
    "y": [
     233,
     304
-   ]
+   ],
+   "en": "Envelope two, from your boss."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "need": 2.25,
    "words": 7,
    "text": "大獎，就是這一張。",
-   "y": null
+   "y": null,
+   "en": "The grand prize: \"Go! Go! Go!\""
   },
   {
    "t": [
@@ -149,7 +155,8 @@
    "y": [
     234,
     304
-   ]
+   ],
+   "en": "Envelope three, from yourself."
   },
   {
    "t": [
@@ -160,7 +167,8 @@
    "need": 2.0,
    "words": 6,
    "text": "截圖，傳家族群。",
-   "y": null
+   "y": null,
+   "en": "Screenshot it. Send the family."
   },
   {
    "t": [
@@ -171,7 +179,8 @@
    "need": 2.5,
    "words": 8,
    "text": "年菜吃太多，先別衝。",
-   "y": null
+   "y": null,
+   "en": "Big holiday dinner? Don't run yet."
   },
   {
    "t": [
@@ -182,7 +191,8 @@
    "need": 2.5,
    "words": 8,
    "text": "隔天先走走，再打球。",
-   "y": null
+   "y": null,
+   "en": "Walk it off tomorrow. Then play."
   },
   {
    "t": [
@@ -193,7 +203,8 @@
    "need": 2.0,
    "words": 6,
    "text": "我先幫你保管。",
-   "y": null
+   "y": null,
+   "en": "I'll keep it safe for you."
   }
  ],
  "labels": [
@@ -381,7 +392,7 @@
    47.17
   ]
  ],
- "ig": "按住螢幕，看你今年的紅包有多少🧧\n\n第一包：長輩給的\n第二包：老闆給的\n第三包：自己給自己的\n\n一共 144 包，一包只出現 0.17 秒。\n停在哪一包，就是哪一包，不可以重抽。\n（好啦，過年，可以重抽一次。）\n\n提醒：年菜吃太多，先不要衝去球場。吃完大餐至少隔 3 到 4 小時再運動，隔天先走二十分鐘，再慢慢打。\n\n截圖，傳到你們家的群組，看誰抽到「幫你存起來」。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #紅包",
+ "ig": "按住螢幕，看你今年的紅包有多少🧧\n\n第一包：長輩給的\n第二包：老闆給的\n第三包：自己給自己的\n\n一共 144 包，一包只出現 0.17 秒。\n停在哪一包，就是哪一包，不可以重抽。\n（好啦，過年，可以重抽一次。）\n\n提醒：年菜吃太多，先不要衝去球場。吃完大餐至少隔 3 到 4 小時再運動，隔天先走二十分鐘，再慢慢打。\n\n截圖，傳到你們家的群組，看誰抽到「幫你存起來」。\n\nHold the screen to draw a red envelope 🧧 144 of them: from your elders, from your boss, and from yourself. Which one did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #按住螢幕 #紅包",
  "threads": "按住螢幕，看你今年的紅包有多少🧧\n\n三包：長輩給的、老闆給的、自己給自己的。\n停在哪一包，就是哪一包。\n\n我抽到「1000 元，其中 900 是下個月的」。\n\n你抽到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -400,5 +411,9 @@
    "紙鈔、票、獎狀",
    "都是自己畫的，沒有照真的錢或真的票"
   ]
- ]
+ ],
+ "en": {
+  "title": "Hold the screen. What do you get?",
+  "ig": "Hold the screen to draw a red envelope 🧧 144 of them: from your elders, from your boss, and from yourself. Which one did you get?"
+ }
 }

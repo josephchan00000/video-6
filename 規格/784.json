@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "He pops out? Throw a firecracker!"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "年獸整張臉出來，按住。",
-   "y": null
+   "y": null,
+   "en": "Press when you see the monster's whole face."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先看清楚，再出手。",
-   "y": null
+   "y": null,
+   "en": "Read it first. Then swing."
   },
   {
    "t": [
@@ -145,7 +148,8 @@
    "y": [
     961,
     1293
-   ]
+   ],
+   "en": "Flat ball? Just block it back."
   },
   {
    "t": [
@@ -159,7 +163,8 @@
    "y": [
     283,
     1293
-   ]
+   ],
+   "en": "Heavy spin? Swing up, hard."
   },
   {
    "t": [
@@ -170,7 +175,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你到底要幹嘛？",
-   "y": null
+   "y": null,
+   "en": "What do you even want?"
   },
   {
    "t": [
@@ -181,7 +187,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我只是來拿紅包。",
-   "y": null
+   "y": null,
+   "en": "I just came for my red envelope."
   }
  ],
  "labels": [
@@ -436,7 +443,7 @@
    43.38
   ]
  ],
- "ig": "除夕晚上，三扇門、兩扇窗，年獸不知道會從哪裡探頭。🧨\n\n玩法：\n1. 年獸整張臉都跑出來那一格\n2. 按住螢幕，鞭炮就丟出去\n3. 停在哪一格，上面就寫你幾分\n\n小心，會探頭的不只有年獸：舞獅、阿公、穿恐龍裝的弟弟。丟錯人，要道歉。\n\n打球也要先認出來，再出手。對面打過來的球：\n又平又快的，拍子不用拉很大，短短擋回去就好。\n轉很多、會彈很高的，就要從下往上，用力揮出去。\n\n過年跟家人比一場，誰的分數最高？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "除夕晚上，三扇門、兩扇窗，年獸不知道會從哪裡探頭。🧨\n\n玩法：\n1. 年獸整張臉都跑出來那一格\n2. 按住螢幕，鞭炮就丟出去\n3. 停在哪一格，上面就寫你幾分\n\n小心，會探頭的不只有年獸：舞獅、阿公、穿恐龍裝的弟弟。丟錯人，要道歉。\n\n打球也要先認出來，再出手。對面打過來的球：\n又平又快的，拍子不用拉很大，短短擋回去就好。\n轉很多、會彈很高的，就要從下往上，用力揮出去。\n\n過年跟家人比一場，誰的分數最高？\n\nThe New Year monster is hiding behind five doors and windows 🧨 Press when you see his whole face. Careful: Grandpa and the lion dance peek out, too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "除夕晚上，年獸不知道會從哪扇門探頭。🧨\n\n整張臉跑出來那一格，點一下畫面讓它停，鞭炮就丟出去，上面就寫你幾分。\n\n小心，阿公也會探頭。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -455,5 +462,9 @@
    "年獸怕鞭炮、只是來拿紅包",
    "傳說和劇情"
   ]
- ]
+ ],
+ "en": {
+  "title": "He pops out? Throw a firecracker!",
+  "ig": "The New Year monster is hiding behind five doors and windows 🧨 Press when you see his whole face. Careful: Grandpa and the lion dance peek out, too."
+ }
 }
