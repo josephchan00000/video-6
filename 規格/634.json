@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "When the two hands meet, press!"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 3.5,
    "words": 12,
    "text": "兩根指針疊在一起，按住螢幕。",
-   "y": null
+   "y": null,
+   "en": "When the two hands meet, hold the screen."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，業餘。",
-   "y": null
+   "y": null,
+   "en": "Round 1: Rookie."
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，校隊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: Varsity."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，職業。",
-   "y": null
+   "y": null,
+   "en": "Round 3: Pro."
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，冠軍。",
-   "y": null
+   "y": null,
+   "en": "Round 4: Champion."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，外星人。",
-   "y": null
+   "y": null,
+   "en": "Final round: Alien."
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 3.5,
    "words": 12,
    "text": "看到才按，已經晚了零點二秒。",
-   "y": null
+   "y": null,
+   "en": "Wait till you see it and you're 0.2 s late."
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 3.75,
    "words": 13,
    "text": "發球也是，兩隻手要約好同一刻。",
-   "y": null
+   "y": null,
+   "en": "Serving too: both arms, same moment."
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 3.5,
    "words": 12,
    "text": "今天練：一起放下，一起舉起來。",
-   "y": null
+   "y": null,
+   "en": "Today: arms down together, up together."
   },
   {
    "t": [
@@ -160,7 +170,8 @@
    "need": 1.8,
    "words": 4,
    "text": "時間到了。",
-   "y": null
+   "y": null,
+   "en": "Time's up."
   }
  ],
  "labels": [],
@@ -194,7 +205,7 @@
    55.62
   ]
  ],
- "ig": "兩根指針疊在一起的那一格，按住螢幕，上面就是你的分數。\n\n五關，每關兩次。數字是反的，最後一關時間還會倒著走。\n\n很難按到一百，是因為人看到再按，已經晚了大約零點二秒。按得準的人，都是提早按的。\n\n發球也一樣。拋球的手和拿拍的手，要在同一刻舉到最高。等球飛上去了才想到拿拍的手，就來不及了。\n\n今天練這個：兩隻手一起放下，一起舉起來。不用打球，做十次，節奏就出來了。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "兩根指針疊在一起的那一格，按住螢幕，上面就是你的分數。\n\n五關，每關兩次。數字是反的，最後一關時間還會倒著走。\n\n很難按到一百，是因為人看到再按，已經晚了大約零點二秒。按得準的人，都是提早按的。\n\n發球也一樣。拋球的手和拿拍的手，要在同一刻舉到最高。等球飛上去了才想到拿拍的手，就來不及了。\n\n今天練這個：兩隻手一起放下，一起舉起來。不用打球，做十次，節奏就出來了。\n\n你最高按到幾分？\n\nHold the screen on the frame when the two hands meet. Your score is right there. Five rounds, two tries each, and in the last one time runs backwards. If you wait until you see it, you're already 0.2 seconds late. Serving is the same: both arms go up at the same moment. What's your best score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "兩根指針疊在一起那一格，按住螢幕，上面就是你的分數。\n\n第五關時間會倒著走。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -213,5 +224,10 @@
    "十次剛剛好的時間：5.5、8、12.25、14.5、18.5、20.5、24.5、26.5、30.75、33.25 秒（故事時間）；程式檢查過兩根針只在這十格疊在一起",
    "自己算的（ep/src/634.js 的 MA、HA）"
   ]
- ]
+ ],
+ "zh": "c635b3d433decbf16766c45efa1fd26062026d2c",
+ "en": {
+  "title": "When the two hands meet, press!",
+  "ig": "Hold the screen on the frame when the two hands meet. Your score is right there. Five rounds, two tries each, and in the last one time runs backwards. If you wait until you see it, you're already 0.2 seconds late. Serving is the same: both arms go up at the same moment. What's your best score?"
+ }
 }

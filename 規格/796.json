@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "When the ball meets its shadow, press!"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球碰到影子，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when the ball meets its shadow."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，業餘。",
-   "y": null
+   "y": null,
+   "en": "Round 1: Rookie."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，校隊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: Varsity."
   },
   {
    "t": [
@@ -118,7 +122,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，職業。",
-   "y": null
+   "y": null,
+   "en": "Round 3: Pro."
   },
   {
    "t": [
@@ -129,7 +134,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，冠軍。",
-   "y": null
+   "y": null,
+   "en": "Round 4: Champion."
   },
   {
    "t": [
@@ -140,7 +146,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，外星人。",
-   "y": null
+   "y": null,
+   "en": "Final round: Alien."
   },
   {
    "t": [
@@ -151,7 +158,8 @@
    "need": 1.8,
    "words": 5,
    "text": "影子，先走了。",
-   "y": null
+   "y": null,
+   "en": "The shadow already left."
   },
   {
    "t": [
@@ -162,7 +170,8 @@
    "need": 2.75,
    "words": 9,
    "text": "剛彈起來就打，叫趕球。",
-   "y": null
+   "y": null,
+   "en": "Hitting it right off the bounce: a half volley."
   },
   {
    "t": [
@@ -173,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "拍子放低，輕輕送。",
-   "y": null
+   "y": null,
+   "en": "Racket low, push it gently."
   },
   {
    "t": [
@@ -184,7 +194,8 @@
    "need": 2.25,
    "words": 7,
    "text": "我的影子下班了。",
-   "y": null
+   "y": null,
+   "en": "My shadow is off work."
   }
  ],
  "labels": [
@@ -289,7 +300,7 @@
    54.17
   ]
  ],
- "ig": "球碰到影子那一格，按！\n\n球掉下來，影子跑過來，碰在一起的那一格，就是落地。\n看準了，按住螢幕，停在哪一格，上面就是你的分數。\n\n五關：一顆、太陽很低、兩顆、球會轉彎。\n最後一關，影子先走了，你要自己猜。\n\n球一落地，很多人會停下來等它彈高，結果越等越被擠到後面。\n\n其實剛彈起來就可以打，叫「趕球」。膝蓋蹲低，拍子先放低，不用往後拉，輕輕往前送就會過網。\n\n今天就練：站在發球線，請朋友餵球到你腳前，嘴巴喊「彈、打」，兩個字要黏在一起。打十球。\n\n你第五關按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "球碰到影子那一格，按！\n\n球掉下來，影子跑過來，碰在一起的那一格，就是落地。\n看準了，按住螢幕，停在哪一格，上面就是你的分數。\n\n五關：一顆、太陽很低、兩顆、球會轉彎。\n最後一關，影子先走了，你要自己猜。\n\n球一落地，很多人會停下來等它彈高，結果越等越被擠到後面。\n\n其實剛彈起來就可以打，叫「趕球」。膝蓋蹲低，拍子先放低，不用往後拉，輕輕往前送就會過網。\n\n今天就練：站在發球線，請朋友餵球到你腳前，嘴巴喊「彈、打」，兩個字要黏在一起。打十球。\n\n你第五關按到幾分？\n\nWhen the ball meets its shadow, that is the bounce. Hold the screen on that exact frame and read your score. Five rounds; in the last one the shadow leaves early and you have to guess. In tennis, hitting right off the bounce is called a half volley: knees low, racket low, push it gently. How did you do in round five?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "球碰到影子那一格，按！\n\n點一下畫面會停，停在哪一格，上面就是你的分數。\n最後一關影子會先走掉。\n\n打球也有這一格：剛彈起來就打，叫「趕球」。蹲低、拍子放低、輕輕送。\n\n你第五關按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -308,5 +319,10 @@
    "五關球落地的速度",
    "畫面裡每秒 1.75、1.95｜2.15、2.35｜2.5、2.7｜2.35、2.6（會轉彎）｜2.7、3.0（沒有影子）公尺"
   ]
- ]
+ ],
+ "zh": "c635b3d433decbf16766c45efa1fd26062026d2c",
+ "en": {
+  "title": "When the ball meets its shadow, press!",
+  "ig": "When the ball meets its shadow, that is the bounce. Hold the screen on that exact frame and read your score. Five rounds; in the last one the shadow leaves early and you have to guess. In tennis, hitting right off the bounce is called a half volley: knees low, racket low, push it gently. How did you do in round five?"
+ }
 }

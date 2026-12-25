@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "When the last red grain falls, press!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "最後那顆紅的，",
-   "y": null
+   "y": null,
+   "en": "When the last red grain"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "進到金圈，按住！",
-   "y": null
+   "y": null,
+   "en": "enters the gold ring, hold!"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一關，業餘。",
-   "y": null
+   "y": null,
+   "en": "Round 1: Rookie."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第二關，校隊。",
-   "y": null
+   "y": null,
+   "en": "Round 2: Varsity."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第三關，職業。",
-   "y": null
+   "y": null,
+   "en": "Round 3: Pro."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第四關，冠軍。",
-   "y": null
+   "y": null,
+   "en": "Round 4: Champion."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，外星人。",
-   "y": null
+   "y": null,
+   "en": "Final round: Alien."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "換邊休息，有九十秒。",
-   "y": null
+   "y": null,
+   "en": "A changeover gives you 90 seconds."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先喝水，再想一件事。",
-   "y": null
+   "y": null,
+   "en": "Drink first. Then think of one thing."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 5,
    "text": "再轉一次嘛。",
-   "y": null
+   "y": null,
+   "en": "Turn me over again?"
   }
  ],
  "labels": [
@@ -380,7 +391,7 @@
    57.54
   ]
  ],
- "ig": "沙漏最後一粒沙，紅色那顆，進到金圈的那一格，按住螢幕！⏳\n\n每一關先看一次，第二次換你按。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n\n越後面的沙漏越小、越快。第四關會卡住，最後一關沙往上流。\n\n網球換邊休息，規定最多 90 秒。\n坐下來先喝水、擦汗，再想一件事：下一局第一分要怎麼打。最後站起來動一動，不要坐到最後一秒。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "沙漏最後一粒沙，紅色那顆，進到金圈的那一格，按住螢幕！⏳\n\n每一關先看一次，第二次換你按。\n停下來就看得到分數，剛剛好是 100 分，差一格少 8 分。\n\n越後面的沙漏越小、越快。第四關會卡住，最後一關沙往上流。\n\n網球換邊休息，規定最多 90 秒。\n坐下來先喝水、擦汗，再想一件事：下一局第一分要怎麼打。最後站起來動一動，不要坐到最後一秒。\n\n你最高按到幾分？\n\nHold the screen when the last red grain enters the gold ring. ⏳ Watch once, then it's your turn. A perfect stop is 100 points, one frame off costs 8. Round four gets stuck, and in the last round the sand flows up. At a changeover you get 90 seconds: drink first, then plan just one thing. What's your best score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "沙漏最後一粒沙，紅色那顆，進到金圈的那一格，按！⏳\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n第四關會卡住，最後一關沙往上流。\n\n換邊休息最多 90 秒：先喝水，再想一件事，最後站起來動一動。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -399,5 +410,10 @@
    "先喝水、再想一件事、最後動一動",
    "一般教練做法"
   ]
- ]
+ ],
+ "zh": "c635b3d433decbf16766c45efa1fd26062026d2c",
+ "en": {
+  "title": "When the last red grain falls, press!",
+  "ig": "Hold the screen when the last red grain enters the gold ring. ⏳ Watch once, then it's your turn. A perfect stop is 100 points, one frame off costs 8. Round four gets stuck, and in the last round the sand flows up. At a changeover you get 90 seconds: drink first, then plan just one thing. What's your best score?"
+ }
 }
