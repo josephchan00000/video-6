@@ -1,0 +1,463 @@
+{
+ "id": "759",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "手機剩3趴_全家都不准動",
+ "file": "影片/759_手機剩3趴_全家都不准動.mp4",
+ "cover": "首圖/759_手機剩3趴_全家都不准動.jpg",
+ "music": "音軌/759_手機剩3趴_全家都不准動_音樂.m4a",
+ "sfx": "音軌/759_手機剩3趴_全家都不准動_音效.m4a",
+ "key": "不准動",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 45.46,
+ "opening": [
+  0,
+  3.75
+ ],
+ "shots": [
+  [
+   0.0,
+   3.75
+  ],
+  [
+   3.75,
+   10.0
+  ],
+  [
+   10.0,
+   16.0
+  ],
+  [
+   16.0,
+   22.0
+  ],
+  [
+   22.0,
+   27.67
+  ],
+  [
+   27.67,
+   33.42
+  ],
+  [
+   33.42,
+   41.42
+  ],
+  [
+   41.42,
+   45.46
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    3.75
+   ],
+   "need": 3.75,
+   "words": 13,
+   "text": "手機剩 3%／全家都不准動",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "3% left. Nobody move!"
+  },
+  {
+   "t": [
+    4.04,
+    5.84
+   ],
+   "stays": 5.84,
+   "need": 1.8,
+   "words": 4,
+   "text": "「左邊一點……」",
+   "y": null,
+   "en": "\"A bit to the left...\""
+  },
+  {
+   "t": [
+    6.0,
+    7.8
+   ],
+   "stays": 7.8,
+   "need": 1.8,
+   "words": 4,
+   "text": "「再高一點……」",
+   "y": null,
+   "en": "\"A bit higher...\""
+  },
+  {
+   "t": [
+    8.08,
+    9.88
+   ],
+   "stays": 9.88,
+   "need": 1.8,
+   "words": 1,
+   "text": "「停！」",
+   "y": null,
+   "en": "\"Stop!\""
+  },
+  {
+   "t": [
+    10.33,
+    12.13
+   ],
+   "stays": 12.13,
+   "need": 1.8,
+   "words": 5,
+   "text": "「大家不要動。」",
+   "y": null,
+   "en": "\"Nobody move.\""
+  },
+  {
+   "t": [
+    12.83,
+    14.63
+   ],
+   "stays": 14.63,
+   "need": 1.8,
+   "words": 5,
+   "text": "「也不要呼吸。」",
+   "y": null,
+   "en": "\"Nobody breathe, either.\""
+  },
+  {
+   "t": [
+    17.17,
+    18.97
+   ],
+   "stays": 18.97,
+   "need": 1.8,
+   "words": 4,
+   "text": "「阿公……忍住。」",
+   "y": null,
+   "en": "\"Grandpa... hold it in.\""
+  },
+  {
+   "t": [
+    22.83,
+    24.63
+   ],
+   "stays": 24.63,
+   "need": 1.8,
+   "words": 3,
+   "text": "「（小聲）耶。」",
+   "y": null,
+   "en": "(whispering) \"Yay.\""
+  },
+  {
+   "t": [
+    24.96,
+    27.46
+   ],
+   "stays": 27.46,
+   "need": 2.5,
+   "words": 8,
+   "text": "「還差 96%。」",
+   "y": null,
+   "en": "\"Only 96% to go.\""
+  },
+  {
+   "t": [
+    28.62,
+    30.43
+   ],
+   "stays": 30.43,
+   "need": 1.8,
+   "words": 4,
+   "text": "「不……不不不……」",
+   "y": null,
+   "en": "\"No... no, no, no...\""
+  },
+  {
+   "t": [
+    33.71,
+    35.71
+   ],
+   "stays": 35.71,
+   "need": 2.0,
+   "words": 6,
+   "text": "「還有別條線嗎？」",
+   "y": null,
+   "en": "\"Do we have another cable?\""
+  },
+  {
+   "t": [
+    36.21,
+    38.01
+   ],
+   "stays": 38.01,
+   "need": 1.8,
+   "words": 5,
+   "text": "「有啊，一整箱。」",
+   "y": null,
+   "en": "\"Sure. A whole box.\""
+  },
+  {
+   "t": [
+    38.67,
+    41.17
+   ],
+   "stays": 41.17,
+   "need": 2.5,
+   "words": 8,
+   "text": "「每一條都要喬角度。」",
+   "y": null,
+   "en": "\"They all need the right angle.\""
+  },
+  {
+   "t": [
+    41.63,
+    43.43
+   ],
+   "stays": 43.43,
+   "need": 1.8,
+   "words": 5,
+   "text": "「……大家不要動。」",
+   "y": null,
+   "en": "\"...Nobody move.\""
+  }
+ ],
+ "labels": [
+  {
+   "t": [
+    3.75,
+    33.49
+   ],
+   "text": "角度 ANGLE",
+   "y": [
+    204,
+    247
+   ]
+  },
+  {
+   "t": [
+    3.75,
+    33.49
+   ],
+   "text": "電量 BATTERY",
+   "y": [
+    204,
+    247
+   ]
+  },
+  {
+   "t": [
+    8.5,
+    9.37
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    9.75,
+    11.74
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    12.12,
+    12.99
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    13.38,
+    15.37
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    15.75,
+    16.62
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    17.0,
+    19.0
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    19.38,
+    20.25
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    20.62,
+    22.62
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    23.0,
+    23.87
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    24.25,
+    25.12
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    25.5,
+    26.37
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    26.75,
+    27.62
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    28.0,
+    28.87
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    29.25,
+    31.25
+   ],
+   "text": "鎖定 LOCKED",
+   "y": [
+    351,
+    392
+   ]
+  },
+  {
+   "t": [
+    41.5,
+    43.24
+   ],
+   "text": "角度 ANGLE",
+   "y": [
+    204,
+    247
+   ]
+  },
+  {
+   "t": [
+    41.5,
+    43.24
+   ],
+   "text": "電量 BATTERY",
+   "y": [
+    204,
+    247
+   ]
+  }
+ ],
+ "free": [
+  [
+   14.63,
+   17.17
+  ],
+  [
+   18.97,
+   22.83
+  ],
+  [
+   27.46,
+   28.62
+  ],
+  [
+   30.43,
+   33.71
+  ],
+  [
+   43.43,
+   45.46
+  ]
+ ],
+ "ig": "手機剩 3%，充電線只有「那個角度」充得進去。🔋\n\n爸爸用筷子，媽媽用鍋鏟，\n弟弟坐在阿公肩膀上，把線舉到最高。\n\n大家不要動。\n也不要呼吸。\n\n然後，貓來了。\n\n傳給那個線壞了三年還在喬角度的人。\n\n3% battery left, and the cable only charges at that one angle. 🔋 Dad has the chopsticks, Mom has the spatula, and the kid on Grandpa's shoulders holds the cable up high. Nobody move. Nobody breathe, either. Then the cat comes along. Send this to someone whose cable has been broken for three years.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #充電線 #沒電",
+ "threads": "手機剩 3%。\n\n充電線只有一個角度充得進去，全家都不准動。\n\n阿公想打噴嚏。\n充到 4% 了，只能小聲歡呼。\n\n然後，貓來了。\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "3% left. Nobody move!",
+  "ig": "3% battery left, and the cable only charges at that one angle. 🔋 Dad has the chopsticks, Mom has the spatula, and the kid on Grandpa's shoulders holds the cable up high. Nobody move. Nobody breathe, either. Then the cat comes along. Send this to someone whose cable has been broken for three years."
+ }
+}
