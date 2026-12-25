@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which suitcase is yours? Grab it!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "行李到他手下面，",
-   "y": null
+   "y": null,
+   "en": "When your bag is right under his hands,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 2.25,
    "words": 7,
    "text": "雙打，球來到中間。",
-   "y": null
+   "y": null,
+   "en": "Doubles: the ball comes down the middle."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先喊「我的」，再出手。",
-   "y": null
+   "y": null,
+   "en": "Call \"Mine!\" first. Then go."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.25,
    "words": 7,
    "text": "「我也在等人來領。」",
-   "y": null
+   "y": null,
+   "en": "\"I'm waiting to be picked up, too.\""
   }
  ],
  "labels": [
@@ -475,7 +481,7 @@
    55.5
   ]
  ],
- "ig": "行李轉到面前，你抓得到自己的嗎？🧳\n\n玩法：\n1. 每一關先看「你的」是哪一種\n2. 它剛好到他手下面的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第三關全部都是黑的，第四關會有兩個一起來。\n第五關的行李，自己有腳。\n\n雙打也一樣：球來到中間，兩個人都伸手，球拍就打在一起；兩個人都不動，球就過去了。\n先喊「我的」，再出手。喊的人打，另一個人讓開。\n\n你按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "行李轉到面前，你抓得到自己的嗎？🧳\n\n玩法：\n1. 每一關先看「你的」是哪一種\n2. 它剛好到他手下面的那一格，按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n100 分只有一格。\n第三關全部都是黑的，第四關會有兩個一起來。\n第五關的行李，自己有腳。\n\n雙打也一樣：球來到中間，兩個人都伸手，球拍就打在一起；兩個人都不動，球就過去了。\n先喊「我的」，再出手。喊的人打，另一個人讓開。\n\n你按到幾分？\n\nCan you grab the right suitcase? 🧳 Red, tennis sticker, red ribbon, two at once, and one with legs. In doubles, too: call \"Mine!\" before you go for the middle ball. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "行李轉到面前，抓到自己的那一格，按！\n\n五關，一次比一次快。停在哪一格，上面就是你的分數。\n第三關全部都是黑的，祝你好運。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -490,5 +496,10 @@
    "雙打先喊「我的」",
    "中間的球，兩個人一起揮，球拍會撞在一起；喊 Mine／Yours：Tennis Life Magazine, How to Communicate with Your Partner in Doubles；TennisOne: Decision（call \"mine\"）"
   ]
- ]
+ ],
+ "zh": "d7c358c276dcee05320a2c28ba73145514b713bb",
+ "en": {
+  "title": "Which suitcase is yours? Grab it!",
+  "ig": "Can you grab the right suitcase? 🧳 Red, tennis sticker, red ribbon, two at once, and one with legs. In doubles, too: call \"Mine!\" before you go for the middle ball. How high did you score?"
+ }
 }

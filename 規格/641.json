@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's stuck on the fan?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "猜猜看，貼了什麼。",
-   "y": null
+   "y": null,
+   "en": "Guess what's on it."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是球拍。",
-   "y": null
+   "y": null,
+   "en": "A racket."
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是香蕉。",
-   "y": null
+   "y": null,
+   "en": "A banana."
   },
   {
    "t": [
@@ -116,7 +120,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三關，它停了嗎？",
-   "y": null
+   "y": null,
+   "en": "Level three: has it stopped?"
   },
   {
    "t": [
@@ -127,7 +132,8 @@
    "need": 1.8,
    "words": 5,
    "text": "還在轉，很快。",
-   "y": null
+   "y": null,
+   "en": "Still spinning. Really fast."
   },
   {
    "t": [
@@ -138,7 +144,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第四關，往哪邊轉？",
-   "y": null
+   "y": null,
+   "en": "Level four: which way is it turning?"
   },
   {
    "t": [
@@ -149,7 +156,8 @@
    "need": 1.8,
    "words": 5,
    "text": "還是順時針。",
-   "y": null
+   "y": null,
+   "en": "Still clockwise."
   },
   {
    "t": [
@@ -171,7 +179,8 @@
    "need": 1.8,
    "words": 5,
    "text": "答案，等它停。",
-   "y": null
+   "y": null,
+   "en": "Wait for it to stop."
   },
   {
    "t": [
@@ -182,7 +191,8 @@
    "need": 2.5,
    "words": 8,
    "text": "影片一秒，二十四張。",
-   "y": null
+   "y": null,
+   "en": "Video is 24 pictures a second."
   },
   {
    "t": [
@@ -193,7 +203,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球太快，眼睛也追不上。",
-   "y": null
+   "y": null,
+   "en": "Fast balls are too quick for your eyes, too."
   },
   {
    "t": [
@@ -204,7 +215,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先看落點，等它來。",
-   "y": null
+   "y": null,
+   "en": "Look at the landing spot and wait."
   },
   {
    "t": [
@@ -215,7 +227,8 @@
    "need": 2.5,
    "words": 8,
    "text": "停電了，答案才出來。",
-   "y": null
+   "y": null,
+   "en": "Power's out. It was the unpaid electric bill."
   }
  ],
  "labels": [
@@ -298,7 +311,7 @@
    58.96
   ]
  ],
- "ig": "電風扇轉起來，上面貼了什麼？\n\n五關，愈轉愈快。第三關看起來停住了，第四關看起來在倒退，其實它一直同一個方向在轉。\n\n因為影片一秒只有二十四張，中間都是你的腦袋自己補的。\n剛好一張轉一圈，看起來就停住；每張少轉一點，看起來就倒退。\n\n球太快的時候，眼睛也追不上。高手的做法是先看球會落在哪裡，眼睛先到那裡等。\n\n最後一關你猜哪一個？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "電風扇轉起來，上面貼了什麼？\n\n五關，愈轉愈快。第三關看起來停住了，第四關看起來在倒退，其實它一直同一個方向在轉。\n\n因為影片一秒只有二十四張，中間都是你的腦袋自己補的。\n剛好一張轉一圈，看起來就停住；每張少轉一點，看起來就倒退。\n\n球太快的時候，眼睛也追不上。高手的做法是先看球會落在哪裡，眼睛先到那裡等。\n\n最後一關你猜哪一個？\n\nWhat's stuck on the spinning fan? At level three it seems to stop, and at level four it seems to go backwards. It never does. Video is only 24 pictures a second, and your brain fills in the rest 🌀 What did you guess for the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "電風扇轉起來，你猜得到上面貼了什麼嗎？\n\n第三關它看起來停了，其實一秒轉二十四圈。影片一秒只有二十四張，中間是腦袋補的。\n\n球太快也一樣追不上，所以要先看落點，在那裡等。\n\n你猜到第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -317,5 +330,10 @@
    "答案",
    "球拍、香蕉、還在轉、順時針、電費單（帳單）。最後一關全部糊成圈，只能猜"
   ]
- ]
+ ],
+ "zh": "10e5fbd37a5a6f127dfbba410e8c10404b36bac6",
+ "en": {
+  "title": "What's stuck on the fan?",
+  "ig": "What's stuck on the spinning fan? At level three it seems to stop, and at level four it seems to go backwards. It never does. Video is only 24 pictures a second, and your brain fills in the rest 🌀 What did you guess for the last one?"
+ }
 }
