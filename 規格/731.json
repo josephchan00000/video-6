@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Lightning lasts one frame. Catch it!"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "閃電那一格，按！",
-   "y": null
+   "y": null,
+   "en": "Press when the lightning flashes!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "它在等你。慢慢來。",
-   "y": null
+   "y": null,
+   "en": "He's waiting for you. Take your time."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.25,
    "words": 7,
    "text": "聽到雷聲，就下場。",
-   "y": null
+   "y": null,
+   "en": "Hear thunder? Get off the court."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "進屋子，不要躲樹下。",
-   "y": null
+   "y": null,
+   "en": "Go indoors, never under a tree."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.75,
    "words": 9,
    "text": "三十分鐘沒雷，再回來。",
-   "y": null
+   "y": null,
+   "en": "Come back after 30 quiet minutes."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.0,
    "words": 6,
    "text": "它說，拍好了嗎？",
-   "y": null
+   "y": null,
+   "en": "He says, \"Did you get it?\""
   }
  ],
  "labels": [
@@ -371,7 +378,7 @@
    55.67
   ]
  ],
- "ig": "閃電只亮一格，你拍得到嗎？⚡\n\n看準就按住螢幕，上面就是你的分數。\n五關，每一關都有線索：雲會先亮、可以用數的、拍第二道、看火花爬到頂。最後一關，它會等你。\n\n這是動畫喔，真的打雷不要跑出去拍。\n打球的時候聽到雷聲，球再精彩也馬上下場。進屋子或車子裡，不要躲樹下、不要躲涼亭。最後一次打雷過了三十分鐘，再回來。\n\n你最高拍到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "閃電只亮一格，你拍得到嗎？⚡\n\n看準就按住螢幕，上面就是你的分數。\n五關，每一關都有線索：雲會先亮、可以用數的、拍第二道、看火花爬到頂。最後一關，它會等你。\n\n這是動畫喔，真的打雷不要跑出去拍。\n打球的時候聽到雷聲，球再精彩也馬上下場。進屋子或車子裡，不要躲樹下、不要躲涼亭。最後一次打雷過了三十分鐘，再回來。\n\n你最高拍到幾分？\n\nLightning flashes for just one frame ⚡ Every round has a clue: watch the clouds, count, or follow the spark. For real: when you hear thunder, go indoors and wait 30 minutes after the last one.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰⚡ 閃電只亮一格，你拍得到嗎？\n\n看準就按住螢幕，每一關都有線索。\n\n真的打雷不要跑出去拍：聽到雷聲就下場，進屋子、不躲樹下，三十分鐘沒雷再回來。\n\n你最高拍到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -390,5 +397,10 @@
    "閃電只亮一格",
    "程式控制：1/24 秒；只有閃電那一條亮，整個畫面沒有閃白"
   ]
- ]
+ ],
+ "zh": "6fb682531aa22d80aedc6c38d1c439de57cfc52f",
+ "en": {
+  "title": "Lightning lasts one frame. Catch it!",
+  "ig": "Lightning flashes for just one frame ⚡ Every round has a clue: watch the clouds, count, or follow the spark. For real: when you hear thunder, go indoors and wait 30 minutes after the last one."
+ }
 }
