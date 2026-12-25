@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "平分以後_一球決勝",
- "file": "影片/514_平分以後_一球決勝.mp4",
- "cover": "首圖/514_平分以後_一球決勝.jpg",
- "music": "音軌/514_平分以後_一球決勝_音樂.m4a",
- "sfx": "音軌/514_平分以後_一球決勝_音效.m4a",
- "key": "誰",
+ "name": "平分一球定輸贏_你敢接嗎",
+ "file": "影片/514_平分一球定輸贏_你敢接嗎.mp4",
+ "cover": "首圖/514_平分一球定輸贏_你敢接嗎.jpg",
+ "music": "音軌/514_平分一球定輸贏_你敢接嗎_音樂.m4a",
+ "sfx": "音軌/514_平分一球定輸贏_你敢接嗎_音效.m4a",
+ "key": "你敢接",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.25,
    "words": 11,
-   "text": "平分只打一球／誰可以選邊？",
+   "text": "平分一球定輸贏／你敢接嗎？",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Deuce, one ball decides. Would you dare?"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "One slice left on the plate."
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Normally, you have to win by two."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "In some matches, it's just one point."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "The returner picks the side."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Pick the side you return best from."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Win it, and the game is yours."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "In mixed doubles, you can't choose."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     1370,
     1481
-   ]
+   ],
+   "en": "Men serve to men, women to women."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "Try this today: get to deuce,"
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "then one ball decides it."
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1370,
     1478
-   ]
+   ],
+   "en": "The waiter took it away."
   }
  ],
  "labels": [
@@ -395,7 +407,7 @@
    45.96
   ]
  ],
- "ig": "盤子裡只剩最後一塊披薩，四個人在看。\n\n平常平分以後，要連贏兩分才拿得走。\n\n有些比賽不等了，平分就只打一球，贏的整局拿走。\n\n那一球，接球的人先選：站左邊還是右邊。\n選你接得最好的那一邊，不要客氣。\n\n混雙不能亂選：男生發給男生，女生發給女生。\n\n今天練：打到平分，直接一球分勝負，很練心臟。\n\n最後一塊，你會先伸手嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則",
+ "ig": "盤子裡只剩最後一塊披薩，四個人在看。\n\n平常平分以後，要連贏兩分才拿得走。\n\n有些比賽不等了，平分就只打一球，贏的整局拿走。\n\n那一球，接球的人先選：站左邊還是右邊。\n選你接得最好的那一邊，不要客氣。\n\n混雙不能亂選：男生發給男生，女生發給女生。\n\n今天練：打到平分，直接一球分勝負，很練心臟。\n\n最後一塊，你會先伸手嗎？\n\nOne slice left, and four people staring at it 🍕 At deuce you normally have to win two in a row. Some matches play just one point, and the returner picks the side. In mixed doubles, he serves to him and she serves to her. Would you reach for that last slice?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球規則",
  "threads": "平分只打一球的比賽，誰選邊？\n\n接球的人選。\n\n混雙例外：男生發男生接，女生發女生接。\n\n最後一球，你想站左邊還是右邊？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -406,5 +418,10 @@
    "混雙的決勝分：跟發球者同性別的人接",
    "usta.com：What’s the Call? No-Ad Points"
   ]
- ]
+ ],
+ "zh": "bddc919cdd3aeecbbd8ce9fa90665021151e7b5f",
+ "en": {
+  "title": "Deuce, one ball decides. Would you dare?",
+  "ig": "One slice left, and four people staring at it 🍕 At deuce you normally have to win two in a row. Some matches play just one point, and the returner picks the side. In mixed doubles, he serves to him and she serves to her. Would you reach for that last slice?"
+ }
 }
