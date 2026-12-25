@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's your signature move? Hold to draw."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.75,
    "words": 9,
    "text": "按住螢幕，抽你的絕招。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen to draw your special move."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二輪，練得更兇。",
-   "y": null
+   "y": null,
+   "en": "Round two. Training gets serious."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一輪，終極奧義。",
-   "y": null
+   "y": null,
+   "en": "Last round: the ultimate technique."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 3.0,
    "words": 10,
    "text": "幫最有把握的球取名字。",
-   "y": null
+   "y": null,
+   "en": "Now name the shot you trust most."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.5,
    "words": 8,
    "text": "緊張的時候，就打它。",
-   "y": null
+   "y": null,
+   "en": "When you're nervous, play that one."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 3.0,
    "words": 10,
    "text": "會迷路的發球，發出去了。",
-   "y": null
+   "y": null,
+   "en": "There goes the Gets-Lost Serve."
   }
  ],
  "labels": [],
@@ -158,7 +165,7 @@
    47.29
   ]
  ],
- "ig": "你的絕招叫什麼？按住螢幕，抽一招。\n\n144 個名字，三輪：第一式、第二式、終極奧義。抽到什麼，你今天就用那一招。\n\n其實幫自己的球取名字真的有用。選一個你最有把握的球，給它一個名字，緊張的時候在心裡唸一次，然後就打它。心裡有一句固定的話，比較不會亂想。\n\n你抽到什麼絕招？抽到「阿嬤的發球」的人請舉手。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #絕招 #網球教學",
+ "ig": "你的絕招叫什麼？按住螢幕，抽一招。\n\n144 個名字，三輪：第一式、第二式、終極奧義。抽到什麼，你今天就用那一招。\n\n其實幫自己的球取名字真的有用。選一個你最有把握的球，給它一個名字，緊張的時候在心裡唸一次，然後就打它。心裡有一句固定的話，比較不會亂想。\n\n你抽到什麼絕招？抽到「阿嬤的發球」的人請舉手。\n\nWhat's your signature move? Hold the screen and draw one 🥋 The Overly Polite Slice, the Ninja Serve, Grandma's Overhead… Whatever you get, use it today.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #絕招 #網球教學",
  "threads": "你的絕招叫什麼？按住螢幕抽一招。\n\n我抽到「會迷路的發球」，打出去到現在還沒回來。\n\n你抽到什麼？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -173,5 +180,10 @@
    "會迷路的發球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "fa0b098f3fd44971467635effd1791924d4fe875",
+ "en": {
+  "title": "What's your signature move? Hold to draw.",
+  "ig": "What's your signature move? Hold the screen and draw one 🥋 The Overly Polite Slice, the Ninja Serve, Grandma's Overhead… Whatever you get, use it today."
+ }
 }

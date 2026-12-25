@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A ball rolling uphill? Your eyes are lying."
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "球放下去，往哪邊滾？",
-   "y": null
+   "y": null,
+   "en": "Let go of the ball. Which way does it roll?"
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "其實，中間比較低。",
-   "y": null
+   "y": null,
+   "en": "Actually, the middle is lower."
   },
   {
    "t": [
@@ -94,7 +97,8 @@
    "need": 1.8,
    "words": 5,
    "text": "右邊，比較低。",
-   "y": null
+   "y": null,
+   "en": "The right side is lower."
   },
   {
    "t": [
@@ -116,7 +120,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他也是往下滑。",
-   "y": null
+   "y": null,
+   "en": "He's going downhill, too."
   },
   {
    "t": [
@@ -138,7 +143,8 @@
    "need": 2.0,
    "words": 6,
    "text": "中間又是低的。",
-   "y": null
+   "y": null,
+   "en": "The middle is lower again."
   },
   {
    "t": [
@@ -160,7 +166,8 @@
    "need": 2.25,
    "words": 7,
    "text": "這條，真的是上坡。",
-   "y": null
+   "y": null,
+   "en": "This one really is uphill."
   },
   {
    "t": [
@@ -171,7 +178,8 @@
    "need": 2.5,
    "words": 8,
    "text": "室外球場，都有點斜。",
-   "y": null
+   "y": null,
+   "en": "Outdoor courts are slightly sloped."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先丟一顆，看往哪滾。",
-   "y": null
+   "y": null,
+   "en": "Drop a ball and see where it rolls."
   },
   {
    "t": [
@@ -193,7 +202,8 @@
    "need": 1.8,
    "words": 4,
    "text": "是我推的。",
-   "y": null
+   "y": null,
+   "en": "I pushed it."
   }
  ],
  "labels": [
@@ -250,7 +260,7 @@
    56.46
   ]
  ],
- "ig": "球放下去，會往哪邊滾？\n先猜，再看它滾。然後鏡頭會繞到旁邊👀\n\n一共五關，不要相信你的眼睛。\n\n這不是剪接：模型從頭到尾都沒有換，\n只有站在「某一個點」看，下坡才會像上坡。\n\n最後一關不一樣。最後一關是真的上坡。\n（有人在後面很努力。）\n\n球場也會騙你。\n室外的硬地球場看起來很平，其實會故意做一點點斜，1 公尺大約差 1 公分，下雨水才會流走。\n熱身的時候先丟一顆，看它往哪邊滾、往哪邊飄。\n\n你第幾關發現不對勁？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球放下去，會往哪邊滾？\n先猜，再看它滾。然後鏡頭會繞到旁邊👀\n\n一共五關，不要相信你的眼睛。\n\n這不是剪接：模型從頭到尾都沒有換，\n只有站在「某一個點」看，下坡才會像上坡。\n\n最後一關不一樣。最後一關是真的上坡。\n（有人在後面很努力。）\n\n球場也會騙你。\n室外的硬地球場看起來很平，其實會故意做一點點斜，1 公尺大約差 1 公分，下雨水才會流走。\n熱身的時候先丟一顆，看它往哪邊滾、往哪邊飄。\n\n你第幾關發現不對勁？\n\nWhich way will the ball roll? Guess first, then the camera moves around 👀 It only looks uphill from one exact spot. Except the last one. That one really is uphill.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "球自己往上滾？\n\n五關，先猜它往哪邊滾，再看鏡頭繞到旁邊。\n不是剪接，模型從頭到尾都一樣。\n\n室外球場看起來很平，其實也有一點斜，下雨水才會流走。\n熱身先丟一顆，看它往哪滾。\n\n你第幾關發現不對勁？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -265,5 +275,10 @@
    "先丟一顆看看",
    "實際的球在 1% 的斜面上會慢慢滾；影片裡的滾動照這個速度算"
   ]
- ]
+ ],
+ "zh": "5e292afb3fc2a29e3f00caf210d21badd2e3be90",
+ "en": {
+  "title": "A ball rolling uphill? Your eyes are lying.",
+  "ig": "Which way will the ball roll? Guess first, then the camera moves around 👀 It only looks uphill from one exact spot. Except the last one. That one really is uphill."
+ }
 }
