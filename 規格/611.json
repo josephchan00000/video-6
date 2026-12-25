@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which pocket will the ball go in?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "只給你看，第一下。",
-   "y": null
+   "y": null,
+   "en": "You only see the first shot."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 1.8,
    "words": 5,
    "text": "會進哪個洞？",
-   "y": null
+   "y": null,
+   "en": "Which pocket?"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.0,
    "words": 6,
    "text": "等等，洞裡有人。",
-   "y": null
+   "y": null,
+   "en": "Wait, there's someone in there."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球，都是他撿走的。",
-   "y": null
+   "y": null,
+   "en": "So he's the one taking all the balls."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對牆練球，往牆角打。",
-   "y": null
+   "y": null,
+   "en": "Hitting on a wall? Aim for the corner."
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.75,
    "words": 9,
    "text": "它會繞一下，回來找你。",
-   "y": null
+   "y": null,
+   "en": "It goes around and comes back to you."
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.75,
    "words": 9,
    "text": "進去多斜，出來就多斜。",
-   "y": null
+   "y": null,
+   "en": "The angle in is the angle out."
   }
  ],
  "labels": [],
@@ -212,7 +220,7 @@
    53.42
   ]
  ],
- "ig": "球只讓你看第一下。🎱\n\nA 到 F，它會進哪一個洞？先選好，再看答案。\n\n一共五關：彈一次、兩次、三次、四次，最後一關彈六次。\n\n祕訣只有一句：進去多斜，出來就多斜。\n每碰到一面牆，就照這個角度再畫一條線。\n\n對牆練球也一樣：往牆角打，它會先碰一面牆、再碰另一面，繞一下又回到你這邊。\n（真的球有旋轉，角度會差一點點。）\n\n你是第幾關開始猜錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "球只讓你看第一下。🎱\n\nA 到 F，它會進哪一個洞？先選好，再看答案。\n\n一共五關：彈一次、兩次、三次、四次，最後一關彈六次。\n\n祕訣只有一句：進去多斜，出來就多斜。\n每碰到一面牆，就照這個角度再畫一條線。\n\n對牆練球也一樣：往牆角打，它會先碰一面牆、再碰另一面，繞一下又回到你這邊。\n（真的球有旋轉，角度會差一點點。）\n\n你是第幾關開始猜錯的？\n\nYou only see the first shot 🎱 A to F, which pocket will it drop in? One bounce, two, three, four, and then six. The secret: the angle in is the angle out. Where did you start guessing wrong?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🎱\n\n球只讓你看第一下，它會進哪一個洞？\n五關，最後一關要彈六次。\n\n祕訣：進去多斜，出來就多斜。\n對牆練球，往牆角打，它會繞一下回來找你。\n\n你是第幾關開始猜錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -231,5 +239,10 @@
    "洞裡有人在撿球",
    "劇情"
   ]
- ]
+ ],
+ "zh": "f51ffc6be6a6baeff642a97f1c7f81650a156ab7",
+ "en": {
+  "title": "Which pocket will the ball go in?",
+  "ig": "You only see the first shot 🎱 A to F, which pocket will it drop in? One bounce, two, three, four, and then six. The secret: the angle in is the angle out. Where did you start guessing wrong?"
+ }
 }

@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What's that black strip on your racket?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "You drop your phone. What do you check?"
   },
   {
    "t": [
@@ -102,7 +104,8 @@
    "y": [
     1354,
     1454
-   ]
+   ],
+   "en": "With a case on, no heartbreak."
   },
   {
    "t": [
@@ -116,7 +119,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "Your racket has one, too, at the top."
   },
   {
    "t": [
@@ -130,7 +134,8 @@
    "y": [
     270,
     350
-   ]
+   ],
+   "en": "On low balls, the head scrapes the court."
   },
   {
    "t": [
@@ -144,7 +149,8 @@
    "y": [
     273,
     346
-   ]
+   ],
+   "en": "It takes the scratches, not the frame."
   },
   {
    "t": [
@@ -158,7 +164,8 @@
    "y": [
     310,
     1454
-   ]
+   ],
+   "en": "Worn thin? Still fine."
   },
   {
    "t": [
@@ -172,7 +179,8 @@
    "y": [
     1359,
     1448
-   ]
+   ],
+   "en": "Can you see the frame? Replace it."
   },
   {
    "t": [
@@ -186,7 +194,8 @@
    "y": [
     273,
     346
-   ]
+   ],
+   "en": "If not, next time you scrape the racket."
   },
   {
    "t": [
@@ -200,7 +209,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "Check the top before you play."
   },
   {
    "t": [
@@ -214,7 +224,8 @@
    "y": [
     1367,
     1440
-   ]
+   ],
+   "en": "Have it changed when you restring."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "y": [
     1364,
     1444
-   ]
+   ],
+   "en": "Down to the frame, and still no heartbreak."
   },
   {
    "t": [
@@ -242,7 +254,8 @@
    "y": [
     1353,
     1455
-   ]
+   ],
+   "en": "…It's someone else's."
   }
  ],
  "labels": [
@@ -355,7 +368,7 @@
    51.21
   ]
  ],
- "ig": "拍頭最上面那條黑黑的塑膠，叫護條。\n\n它就像手機殼：撿低球的時候，刮到地板的是它，不是拍框。\n\n看它現在到哪一站：\n① 全新：中間的溝還很清楚\n② 磨薄：還能用\n③ 看得到拍框：到終點站了，請換\n\n再不換，下次刮到的就是拍子本人。\n\n換護條要先把線剪掉，所以最省事的時間，就是換線那天，請店家順便看一眼。\n\n現在就去看一下你的拍頭，你到哪一站了？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #護條",
+ "ig": "拍頭最上面那條黑黑的塑膠，叫護條。\n\n它就像手機殼：撿低球的時候，刮到地板的是它，不是拍框。\n\n看它現在到哪一站：\n① 全新：中間的溝還很清楚\n② 磨薄：還能用\n③ 看得到拍框：到終點站了，請換\n\n再不換，下次刮到的就是拍子本人。\n\n換護條要先把線剪掉，所以最省事的時間，就是換線那天，請店家順便看一眼。\n\n現在就去看一下你的拍頭，你到哪一站了？\n\nThat black strip is a bumper guard, a phone case for your racket 📱 On low balls it takes the scratches, not the frame. If you can see the frame, it's the last stop: replace it. How does yours look?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球拍 #護條",
  "threads": "拍頭最上面那條黑黑的，叫護條，是拍子的手機殼。\n\n磨薄還能用，看到拍框就要換。換線那天請店家一起換，最省事。\n\n去看一下，你的到哪一站了？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -374,5 +387,10 @@
    "磨薄還能用",
    "還沒磨穿、沒有裂開時仍然擋在拍框前面；整理自上面幾篇"
   ]
- ]
+ ],
+ "zh": "3d6f65f0a6e46ff73c988e04d4a1faa242cacf1c",
+ "en": {
+  "title": "What's that black strip on your racket?",
+  "ig": "That black strip is a bumper guard, a phone case for your racket 📱 On low balls it takes the scratches, not the frame. If you can see the frame, it's the last stop: replace it. How does yours look?"
+ }
 }

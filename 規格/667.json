@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "What to practice today? Hold to draw."
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "按住螢幕，抽一張。",
-   "y": null
+   "y": null,
+   "en": "Hold the screen to draw a card."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第二輪，在家裡練。",
-   "y": null
+   "y": null,
+   "en": "Round two: at home."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後一輪，只要三分鐘。",
-   "y": null
+   "y": null,
+   "en": "Last round: three minutes is enough."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.5,
    "words": 8,
    "text": "不知道練什麼，就抽。",
-   "y": null
+   "y": null,
+   "en": "Don't know what to practice? Draw one."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.5,
    "words": 8,
    "text": "抽到了，現在就去做。",
-   "y": null
+   "y": null,
+   "en": "Got one? Go do it now."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.5,
    "words": 8,
    "text": "這一張，可以重抽嗎？",
-   "y": null
+   "y": null,
+   "en": "Can I draw again?"
   },
   {
    "t": [
@@ -150,7 +157,8 @@
    "y": [
     215,
     624
-   ]
+   ],
+   "en": "No."
   }
  ],
  "labels": [
@@ -445,7 +453,7 @@
    47.96
   ]
  ],
- "ig": "今天練什麼？按住螢幕，抽一張。\n\n一共 72 張，三輪：第一輪在球場練，第二輪在家裡練，第三輪只要三分鐘。每一張都寫好幾下、怎麼做。\n\n抽到就截圖，現在就去做。不知道練什麼的時候，想半小時還是在滑手機，抽一張反而就動起來了。\n\n會痛就停，太久沒動的人次數先減半。\n\n你抽到哪一張？做完再回來打勾。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #今天練什麼 #網球教學",
+ "ig": "今天練什麼？按住螢幕，抽一張。\n\n一共 72 張，三輪：第一輪在球場練，第二輪在家裡練，第三輪只要三分鐘。每一張都寫好幾下、怎麼做。\n\n抽到就截圖，現在就去做。不知道練什麼的時候，想半小時還是在滑手機，抽一張反而就動起來了。\n\n會痛就停，太久沒動的人次數先減半。\n\n你抽到哪一張？做完再回來打勾。\n\nWhat should you practice today? Hold the screen and draw one of 72 cards: on court, at home, or in three minutes 🎾 Screenshot it, then go do it. Which one did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #今天練什麼 #網球教學",
  "threads": "不知道今天練什麼？按住螢幕抽一張。\n\n72 張練習單：在球場、在家裡、只有三分鐘。抽到就去做，不能重抽。\n\n你抽到哪一張？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -460,5 +468,10 @@
    "抽一張就去做，比想很久有用",
    "生活建議，不是研究數字"
   ]
- ]
+ ],
+ "zh": "f73512534298ae3b6442e5d806bd48c9dceb75b7",
+ "en": {
+  "title": "What to practice today? Hold to draw.",
+  "ig": "What should you practice today? Hold the screen and draw one of 72 cards: on court, at home, or in three minutes 🎾 Screenshot it, then go do it. Which one did you get?"
+ }
 }
