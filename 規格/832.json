@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Shut the door once the tail is in!"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.5,
    "words": 8,
    "text": "尾巴也進來，才關門！",
-   "y": null
+   "y": null,
+   "en": "Wait for the tail, then shut the door!"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.0,
    "words": 6,
    "text": "揮拍，也有尾巴。",
-   "y": null
+   "y": null,
+   "en": "Your swing has a tail too."
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打到球就停，不算完。",
-   "y": null
+   "y": null,
+   "en": "Stopping at the ball isn't finishing."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.25,
    "words": 7,
    "text": "尾巴，也要送進來。",
-   "y": null
+   "y": null,
+   "en": "Bring the tail all the way through."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "牠又出去了。",
-   "y": null
+   "y": null,
+   "en": "And he's out again."
   }
  ],
  "labels": [
@@ -437,7 +443,7 @@
    58.83
   ]
  ],
- "ig": "外面在下雨，貓要進門。\n整隻貓連尾巴都進來那一格，按！🐈\n\n養貓的人都知道：走一半停下來，坐在門口想一想，再退出去。\n五關：一隻、兩隻、坐著不走的、很長的，最後一關進來的不是貓。\n\n秘訣：不要看牠的頭，看尾巴尖。過了綠線就是。\n\n揮拍也有尾巴。打到球就停住，前面做的都白費了，拍子要一路送到底才算完。\n\n今天就練：每一球打完，先檢查拍子有沒有繞過肩膀，再看球去哪裡。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "外面在下雨，貓要進門。\n整隻貓連尾巴都進來那一格，按！🐈\n\n養貓的人都知道：走一半停下來，坐在門口想一想，再退出去。\n五關：一隻、兩隻、坐著不走的、很長的，最後一關進來的不是貓。\n\n秘訣：不要看牠的頭，看尾巴尖。過了綠線就是。\n\n揮拍也有尾巴。打到球就停住，前面做的都白費了，拍子要一路送到底才算完。\n\n今天就練：每一球打完，先檢查拍子有沒有繞過肩膀，再看球去哪裡。\n\n你最高按到幾分？\n\nIt's raining and the cat wants in. Press when the whole cat is inside, tail and all 🐈 Your swing has a tail too: don't stop at the ball, follow through.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🐈 貓的尾巴也進來那一格，才能關門。你按得到嗎？\n\n秘訣：不要看頭，看尾巴尖。\n\n揮拍也有尾巴：打到球不要停，拍子送到底才算完。\n\n你家的貓會站在門口想多久？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -448,5 +454,10 @@
    "100 分是哪一格",
    "程式算的：尾巴尖第一次超過綠線的那一格，前後每差一格少 8 分"
   ]
- ]
+ ],
+ "zh": "a2f2865b836eb3a80e6496855f934aa8dae50030",
+ "en": {
+  "title": "Shut the door once the tail is in!",
+  "ig": "It's raining and the cat wants in. Press when the whole cat is inside, tail and all 🐈 Your swing has a tail too: don't stop at the ball, follow through."
+ }
 }

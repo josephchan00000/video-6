@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Same dance. Who's half a beat late?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "有一個人慢半拍。",
-   "y": null
+   "y": null,
+   "en": "One of them is half a beat late."
   },
   {
    "t": [
@@ -147,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "其實只有他是對的，",
-   "y": null
+   "y": null,
+   "en": "Actually, he's the only one who's right."
   },
   {
    "t": [
@@ -158,7 +161,8 @@
    "need": 1.8,
    "words": 4,
    "text": "全班都錯。",
-   "y": null
+   "y": null,
+   "en": "The whole class is wrong."
   },
   {
    "t": [
@@ -169,7 +173,8 @@
    "need": 2.0,
    "words": 6,
    "text": "別看手，看身體。",
-   "y": null
+   "y": null,
+   "en": "Watch the body, not the hands."
   },
   {
    "t": [
@@ -180,7 +185,8 @@
    "need": 2.5,
    "words": 8,
    "text": "打球也是，看他的腰。",
-   "y": null
+   "y": null,
+   "en": "Same in tennis: watch their hips."
   }
  ],
  "labels": [
@@ -317,7 +323,7 @@
    50.71
   ]
  ],
- "ig": "全班跳同一支舞，誰慢了半拍？🩰\n\n五關，人越來越多，慢得越來越少。\n先選好幾號，再看答案。\n\n最後一關有點奇怪：跟大家不一樣的那個，才是對的。\n\n小技巧：不要盯著手看，看身體中間，誰慢了比較明顯。\n打球也一樣，對手的拍子會騙人，看他的肩膀和腰比較準。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "全班跳同一支舞，誰慢了半拍？🩰\n\n五關，人越來越多，慢得越來越少。\n先選好幾號，再看答案。\n\n最後一關有點奇怪：跟大家不一樣的那個，才是對的。\n\n小技巧：不要盯著手看，看身體中間，誰慢了比較明顯。\n打球也一樣，對手的拍子會騙人，看他的肩膀和腰比較準。\n\n你答對幾關？\n\nThe whole class does the same dance, but one is half a beat late. Five rounds, more dancers each time 🩰 Tip: watch the middle of the body, not the hands. It works on tennis opponents too.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "全班跳同一支舞，誰慢了半拍？🩰\n\n先選好幾號再看答案。\n最後一關，跟大家不一樣的那個才是對的。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -328,5 +334,10 @@
    "別看手，看身體",
    "Williams 等（VU Amsterdam 發表的〈The dynamical information underpinning anticipation skill〉）：把肩膀、臀、腿的動作換掉，高手就猜不準；比較不會打的人只看手和拍子。判斷對手的球要看全身，不能只看手"
   ]
- ]
+ ],
+ "zh": "8c663886a2612028052b117f7b18c6fbe8569ad3",
+ "en": {
+  "title": "Same dance. Who's half a beat late?",
+  "ig": "The whole class does the same dance, but one is half a beat late. Five rounds, more dancers each time 🩰 Tip: watch the middle of the body, not the hands. It works on tennis opponents too."
+ }
 }
