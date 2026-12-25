@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Watch the seesaw. Who's the heaviest?"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.25,
    "words": 7,
    "text": "低的那邊，比較重。",
-   "y": null
+   "y": null,
+   "en": "The lower side is heavier."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，三個人。",
-   "y": null
+   "y": null,
+   "en": "Level 1: three players."
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 3,
    "text": "誰最重？",
-   "y": null
+   "y": null,
+   "en": "Who's the heaviest?"
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第二關，四個人。",
-   "y": null
+   "y": null,
+   "en": "Level 2: four players."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 1.8,
    "words": 3,
    "text": "誰最重？",
-   "y": null
+   "y": null,
+   "en": "Who's the heaviest?"
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，五個人。",
-   "y": null
+   "y": null,
+   "en": "Level 3: five players."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 1.8,
    "words": 3,
    "text": "誰最重？",
-   "y": null
+   "y": null,
+   "en": "Who's the heaviest?"
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第四關，有人怪怪的。",
-   "y": null
+   "y": null,
+   "en": "Level 4: something's odd."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 3,
    "text": "誰最重？",
-   "y": null
+   "y": null,
+   "en": "Who's the heaviest?"
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他偷抓氣球。",
-   "y": null
+   "y": null,
+   "en": "He was holding balloons."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 1.8,
    "words": 4,
    "text": "放手，再秤。",
-   "y": null
+   "y": null,
+   "en": "Let go. Weigh him again."
   },
   {
    "t": [
@@ -213,7 +225,8 @@
    "need": 1.8,
    "words": 3,
    "text": "哪邊重？",
-   "y": null
+   "y": null,
+   "en": "Which side is heavier?"
   },
   {
    "t": [
@@ -224,7 +237,8 @@
    "need": 1.8,
    "words": 5,
    "text": "左邊比較重。",
-   "y": null
+   "y": null,
+   "en": "The left side is."
   },
   {
    "t": [
@@ -238,7 +252,8 @@
    "y": [
     814,
     898
-   ]
+   ],
+   "en": "Stand tall, and you tip over."
   },
   {
    "t": [
@@ -249,7 +264,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等球蹲低，比較穩。",
-   "y": null
+   "y": null,
+   "en": "Get low while you wait. It's steadier."
   },
   {
    "t": [
@@ -260,7 +276,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一樣的雲，為什麼？",
-   "y": null
+   "y": null,
+   "en": "Same cloud. So why?"
   },
   {
    "t": [
@@ -271,7 +288,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最重的，是他的心事。",
-   "y": null
+   "y": null,
+   "en": "It's yesterday's double fault on his mind."
   }
  ],
  "labels": [
@@ -343,7 +361,7 @@
    53.67
   ]
  ],
- "ig": "看翹翹板，誰最重？⚖️\n\n低的那邊比較重。一次只秤兩個人，最重的要自己推。\n① 三個人\n② 四個人\n③ 五個人\n④ 有人怪怪的\n⑤ 兩邊是同一個人\n\n第四關的線索，從頭到尾都在畫面上，再看一次他的手。\n\n打球也一樣：站得直直的，重心高，一晃就倒。等球的時候膝蓋彎、屁股往下，重心低，比較穩。\n\n你是第幾關猜錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "看翹翹板，誰最重？⚖️\n\n低的那邊比較重。一次只秤兩個人，最重的要自己推。\n① 三個人\n② 四個人\n③ 五個人\n④ 有人怪怪的\n⑤ 兩邊是同一個人\n\n第四關的線索，從頭到尾都在畫面上，再看一次他的手。\n\n打球也一樣：站得直直的，重心高，一晃就倒。等球的時候膝蓋彎、屁股往下，重心低，比較穩。\n\n你是第幾關猜錯的？\n\nWatch the seesaw. Who's the heaviest? ⚖️ The lower side is heavier, and you only see two at a time. For level four, look at his hand again. In tennis, stand tall and you tip over; bend your knees and get low while you wait, and you're steady. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "看翹翹板，誰最重？⚖️\n\n低的那邊比較重，最重的要自己推。\n第四關有人怪怪的，看他的手。\n\n等球的時候膝蓋彎下去，重心低，比較穩。\n\n你是第幾關猜錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -362,5 +380,10 @@
    "第五關兩邊同一個人，左邊比較重",
    "是笑點：多了心事，影片最後說明"
   ]
- ]
+ ],
+ "zh": "eb58e172dacf3d52828f5982de5c3eb5ca0a8b2f",
+ "en": {
+  "title": "Watch the seesaw. Who's the heaviest?",
+  "ig": "Watch the seesaw. Who's the heaviest? ⚖️ The lower side is heavier, and you only see two at a time. For level four, look at his hand again. In tennis, stand tall and you tip over; bend your knees and get low while you wait, and you're steady. Which level got you?"
+ }
 }

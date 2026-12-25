@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Which hand is he using? Left or right?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.0,
    "words": 6,
    "text": "拍子，在哪隻手？",
-   "y": null
+   "y": null,
+   "en": "Which hand is the racket in?"
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等等，另一隻手呢？",
-   "y": null
+   "y": null,
+   "en": "Wait. What about the other hand?"
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.0,
    "words": 6,
    "text": "兩手，都是右手。",
-   "y": null
+   "y": null,
+   "en": "Both of them are right hands."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 2.75,
    "words": 9,
    "text": "開打前，先看他哪隻手。",
-   "y": null
+   "y": null,
+   "en": "Before you play, check which hand."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.5,
    "words": 8,
    "text": "左撇子，方向全相反。",
-   "y": null
+   "y": null,
+   "en": "With a lefty, everything is reversed."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 2,
    "text": "請問，",
-   "y": null
+   "y": null,
+   "en": "Excuse me,"
   },
   {
    "t": [
@@ -186,7 +193,8 @@
    "need": 2.0,
    "words": 6,
    "text": "你的左手在哪？",
-   "y": null
+   "y": null,
+   "en": "where's your left hand?"
   }
  ],
  "labels": [
@@ -367,7 +375,7 @@
    35.08
   ]
  ],
- "ig": "看一眼就要說：左手，還是右手？🪞\n\n背面 → 正面 → 鏡子裡 → 水裡的倒影 → 倒立又在鏡子裡。\n五關，先說出來，再看答案。\n\n最後一關答對的人也不要太高興，\n請再看一次他的另一隻手。\n\n打球前第一件事：看對手用哪隻手拿拍。\n遇到左撇子，他的正拍跟反拍，左右跟你想的全部相反。\n\n你錯在第幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "看一眼就要說：左手，還是右手？🪞\n\n背面 → 正面 → 鏡子裡 → 水裡的倒影 → 倒立又在鏡子裡。\n五關，先說出來，再看答案。\n\n最後一關答對的人也不要太高興，\n請再看一次他的另一隻手。\n\n打球前第一件事：看對手用哪隻手拿拍。\n遇到左撇子，他的正拍跟反拍，左右跟你想的全部相反。\n\n你錯在第幾關？\n\nOne look: left hand or right hand? 🪞 From behind, from the front, in a mirror, in the water, and upside down in a mirror. Got the last one right? Look at his other hand again. Before a match, check which hand they use, because a lefty's forehand and backhand are swapped. Which level got you?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🪞\n\n他用左手還是右手？\n背面、正面、鏡子、倒影、倒立又照鏡子。\n\n我做這支的時候舉著手比了十分鐘。\n\n打球前先看對手哪隻手拿拍，左撇子的方向全部相反。\n\n你錯在第幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -382,5 +390,10 @@
    "兩手都是右手",
    "劇情"
   ]
- ]
+ ],
+ "zh": "eb58e172dacf3d52828f5982de5c3eb5ca0a8b2f",
+ "en": {
+  "title": "Which hand is he using? Left or right?",
+  "ig": "One look: left hand or right hand? 🪞 From behind, from the front, in a mirror, in the water, and upside down in a mirror. Got the last one right? Look at his other hand again. Before a match, check which hand they use, because a lefty's forehand and backhand are swapped. Which level got you?"
+ }
 }
