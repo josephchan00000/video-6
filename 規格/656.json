@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Final exam for your eyes. Your score?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.5,
    "words": 8,
    "text": "五題，每題只看一次。",
-   "y": null
+   "y": null,
+   "en": "Five questions. You see each one once."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 1.8,
    "words": 5,
    "text": "第一題，號碼。",
-   "y": null
+   "y": null,
+   "en": "Question 1: the number."
   },
   {
    "t": [
@@ -107,7 +110,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是幾號？",
-   "y": null
+   "y": null,
+   "en": "What number was it?"
   },
   {
    "t": [
@@ -129,7 +133,8 @@
    "need": 1.8,
    "words": 5,
    "text": "有幾顆網球？",
-   "y": null
+   "y": null,
+   "en": "How many tennis balls?"
   },
   {
    "t": [
@@ -151,7 +156,8 @@
    "need": 1.8,
    "words": 5,
    "text": "球在哪一杯？",
-   "y": null
+   "y": null,
+   "en": "Which cup is the ball in?"
   },
   {
    "t": [
@@ -173,7 +179,8 @@
    "need": 1.8,
    "words": 4,
    "text": "有幾艘船？",
-   "y": null
+   "y": null,
+   "en": "How many ships?"
   },
   {
    "t": [
@@ -184,7 +191,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球進圈那一格，按！",
-   "y": null
+   "y": null,
+   "en": "Press when the ball's in the ring!"
   },
   {
    "t": [
@@ -195,7 +203,8 @@
    "need": 2.5,
    "words": 8,
    "text": "對三題以上，就畢業。",
-   "y": null
+   "y": null,
+   "en": "Get three or more, and you graduate."
   },
   {
    "t": [
@@ -206,7 +215,8 @@
    "need": 2.5,
    "words": 8,
    "text": "標準，我們自己訂的。",
-   "y": null
+   "y": null,
+   "en": "We made up the standard ourselves."
   },
   {
    "t": [
@@ -217,7 +227,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球上寫一個號碼。",
-   "y": null
+   "y": null,
+   "en": "Write a number on a ball."
   },
   {
    "t": [
@@ -228,7 +239,8 @@
    "need": 2.5,
    "words": 8,
    "text": "丟起來，念出來，再接。",
-   "y": null
+   "y": null,
+   "en": "Toss it, read it out loud, then catch it."
   },
   {
    "t": [
@@ -239,7 +251,8 @@
    "need": 1.8,
    "words": 2,
    "text": "恭喜。",
-   "y": null
+   "y": null,
+   "en": "Congratulations."
   },
   {
    "t": [
@@ -250,7 +263,8 @@
    "need": 2.75,
    "words": 9,
    "text": "你的眼睛，可以下班了。",
-   "y": null
+   "y": null,
+   "en": "Your eyes can clock out now."
   }
  ],
  "labels": [
@@ -374,7 +388,7 @@
    54.88
   ]
  ],
- "ig": "一分鐘，五題，考你的眼睛。👽\n\n每題只看一次：\n① 飛過去的號碼\n② 轉盤上有幾顆網球（不要數到橘子）\n③ 球在哪個杯子\n④ 有幾艘船（石頭不算）\n⑤ 球進圈那一格，按住螢幕\n\n對三題以上就畢業。（標準是我們自己訂的，好玩而已。）\n\n想練的話，在球上寫一個號碼，丟起來，念出來，再接住。每天三分鐘就好。\n看得清楚會動的東西，是練得起來的。\n\n你對了幾題？找一個朋友來考。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "一分鐘，五題，考你的眼睛。👽\n\n每題只看一次：\n① 飛過去的號碼\n② 轉盤上有幾顆網球（不要數到橘子）\n③ 球在哪個杯子\n④ 有幾艘船（石頭不算）\n⑤ 球進圈那一格，按住螢幕\n\n對三題以上就畢業。（標準是我們自己訂的，好玩而已。）\n\n想練的話，在球上寫一個號碼，丟起來，念出來，再接住。每天三分鐘就好。\n看得清楚會動的東西，是練得起來的。\n\n你對了幾題？找一個朋友來考。\n\nOne minute, five questions, one look each. How good are your eyes? 👽 Three or more, and you graduate (we made that up). To practice, write a number on a ball, toss it, read it out loud, and catch it. Three minutes a day is enough. How many did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼睛畢業考👽\n\n一分鐘，五題，每題只看一次。\n對三題以上就畢業（標準我們自己訂的）。\n\n想練：球上寫一個號碼，丟起來，念出來，再接。\n\n你對了幾題？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -393,5 +407,10 @@
    "五題的答案：86、7 顆、右邊、8 艘、按在圈裡",
    "程式排的：圓盤上的球不重疊；杯子換七次每一步都算過；船和石頭各自的時間都在清單上，揭曉時一個一個編號"
   ]
- ]
+ ],
+ "zh": "574082a2addfc19cf1216c4301a512c5f80c514c",
+ "en": {
+  "title": "Final exam for your eyes. Your score?",
+  "ig": "One minute, five questions, one look each. How good are your eyes? 👽 Three or more, and you graduate (we made that up). To practice, write a number on a ball, toss it, read it out loud, and catch it. Three minutes a day is enough. How many did you get?"
+ }
 }

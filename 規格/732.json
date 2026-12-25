@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Who's behind it? Wait till it lights up"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "白布後面是誰？",
-   "y": null
+   "y": null,
+   "en": "Who's behind the sheet?"
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 2.25,
    "words": 7,
    "text": "天黑看不清楚球。",
-   "y": null
+   "y": null,
+   "en": "Too dark to see the ball well?"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 3.0,
    "words": 10,
    "text": "先看拍子的影子在哪裡。",
-   "y": null
+   "y": null,
+   "en": "Look for the racket's shadow first."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.5,
    "words": 8,
    "text": "影子說，它想回家了。",
-   "y": null
+   "y": null,
+   "en": "The shadow says it wants to go home."
   }
  ],
  "labels": [
@@ -287,7 +292,7 @@
    50.67
   ]
  ],
- "ig": "這個影子是誰？白布後面站著一個東西，三秒猜出來。先選好，再看答案。\n\n第一關很簡單。第二關他側著站。第三關他倒過來。第四關兩個人抱在一起。最後一關他躺著轉。\n\n影子沒有騙人，全部都是他們自己的樣子，只是換了一個角度。\n\n打球也用得到。傍晚看不清楚球的時候，先看對手的拍子在哪裡：拍子放得很低，多半是上旋，落地會往上跳；拍子舉得很高，多半是切球，會慢慢飄過來。\n\n最後那個影子下班了。\n\n第四關你猜大象嗎？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這個影子是誰？白布後面站著一個東西，三秒猜出來。先選好，再看答案。\n\n第一關很簡單。第二關他側著站。第三關他倒過來。第四關兩個人抱在一起。最後一關他躺著轉。\n\n影子沒有騙人，全部都是他們自己的樣子，只是換了一個角度。\n\n打球也用得到。傍晚看不清楚球的時候，先看對手的拍子在哪裡：拍子放得很低，多半是上旋，落地會往上跳；拍子舉得很高，多半是切球，會慢慢飄過來。\n\n最後那個影子下班了。\n\n第四關你猜大象嗎？\n\nWhose shadow is this? You have three seconds 🎭 The shadows never lie. They're just turned a different way. In the evening, when the ball is hard to see, check the racket: low usually means topspin that kicks up, high usually means a slice that floats. Did you guess the elephant, too?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "這個影子是誰？三秒猜出來。\n\n第四關很像大象，但不是大象。\n\n打球看不清楚球的時候，先看對手拍子的影子：低的是上旋，高的是切球。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -306,5 +311,10 @@
    "影子回家",
    "劇情"
   ]
- ]
+ ],
+ "zh": "62edcaa72193cc458e124f7cc5371f19ce60087a",
+ "en": {
+  "title": "Who's behind it? Wait till it lights up",
+  "ig": "Whose shadow is this? You have three seconds 🎭 The shadows never lie. They're just turned a different way. In the evening, when the ball is hard to see, check the racket: low usually means topspin that kicks up, high usually means a slice that floats. Did you guess the elephant, too?"
+ }
 }

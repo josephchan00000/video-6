@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Fold this up. Which box do you get?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.25,
    "words": 7,
    "text": "在腦袋裡，摺摺看。",
-   "y": null
+   "y": null,
+   "en": "Try folding it in your head."
   },
   {
    "t": [
@@ -127,7 +129,8 @@
    "need": 1.8,
    "words": 5,
    "text": "接發球之前，",
-   "y": null
+   "y": null,
+   "en": "Before you return a serve,"
   },
   {
    "t": [
@@ -138,7 +141,8 @@
    "need": 2.5,
    "words": 8,
    "text": "先在腦袋裡打一次。",
-   "y": null
+   "y": null,
+   "en": "play it once in your head."
   },
   {
    "t": [
@@ -149,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球來了，照著打。",
-   "y": null
+   "y": null,
+   "en": "When it comes, just follow the plan."
   },
   {
    "t": [
@@ -160,7 +165,8 @@
    "need": 1.8,
    "words": 5,
    "text": "你把我的頭，",
-   "y": null
+   "y": null,
+   "en": "You folded my face"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 1.8,
    "words": 5,
    "text": "摺到裡面了。",
-   "y": null
+   "y": null,
+   "en": "to the inside."
   }
  ],
  "labels": [
@@ -345,7 +352,7 @@
    52.5
   ]
  ],
- "ig": "這張紙摺起來，是 A、B、C、D 哪一個盒子？📦\n\n先在腦袋裡摺好，再看答案。\n五關，越後面越像。每一關都真的摺給你看。\n\n秘訣：先找「絕對不會碰在一起」的兩面，隔一格的那兩個，摺起來一個在前一個在後，不可能同時看到。\n\n打球也可以先在腦袋裡做一次：接發球之前，先想好第一球要打到哪裡，球來了照著打就好，手不會慌。\n\n今天就練：每次對方發球前，先看一眼你要打的地方，再抬頭看球。\n\n你答對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "這張紙摺起來，是 A、B、C、D 哪一個盒子？📦\n\n先在腦袋裡摺好，再看答案。\n五關，越後面越像。每一關都真的摺給你看。\n\n秘訣：先找「絕對不會碰在一起」的兩面，隔一格的那兩個，摺起來一個在前一個在後，不可能同時看到。\n\n打球也可以先在腦袋裡做一次：接發球之前，先想好第一球要打到哪裡，球來了照著打就好，手不會慌。\n\n今天就練：每次對方發球前，先看一眼你要打的地方，再抬頭看球。\n\n你答對幾關？\n\nFold this up, and which box do you get? 📦 Tip: two squares with one square between them can never be seen together. In tennis, too, plan your first shot before the serve comes, and then just follow it. How many of the five did you get?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰📦 這張紙摺起來，是 A、B、C、D 哪一個？\n\n秘訣：隔一格的兩面，不可能同時看到。\n\n接發球也一樣，先在腦袋裡打一次，想好第一球打哪，球來了照著打。\n\n你答對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -360,5 +367,10 @@
    "隔一格的兩面摺起來會面對面",
    "十字形展開圖：同一排隔一格就是對面"
   ]
- ]
+ ],
+ "zh": "574082a2addfc19cf1216c4301a512c5f80c514c",
+ "en": {
+  "title": "Fold this up. Which box do you get?",
+  "ig": "Fold this up, and which box do you get? 📦 Tip: two squares with one square between them can never be seen together. In tennis, too, plan your first shot before the serve comes, and then just follow it. How many of the five did you get?"
+ }
 }

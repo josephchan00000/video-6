@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "A train goes by. Which window waves?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.75,
    "words": 9,
    "text": "只有一個窗戶在揮手。",
-   "y": null
+   "y": null,
+   "en": "Only one window is waving."
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.25,
    "words": 7,
    "text": "從前面數，第幾個？",
-   "y": null
+   "y": null,
+   "en": "Count from the front. Which one?"
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 2.75,
    "words": 9,
    "text": "球也一樣，太快追不上。",
-   "y": null
+   "y": null,
+   "en": "A ball is the same: too fast to chase."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.75,
    "words": 9,
    "text": "眼睛先跳到落點，等它。",
-   "y": null
+   "y": null,
+   "en": "Jump your eyes to the landing spot. Wait."
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他不是在揮手。",
-   "y": null
+   "y": null,
+   "en": "He wasn't waving."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 1.8,
    "words": 5,
    "text": "他坐過站了。",
-   "y": null
+   "y": null,
+   "en": "He missed his stop."
   }
  ],
  "labels": [
@@ -146,7 +153,7 @@
    53.79
   ]
  ],
- "ig": "火車開過去，第幾個窗戶在揮手？🚃\n\n從車頭開始數，先選好，再看答案。\n第三關兩台對開，第四關有人只是在伸懶腰，第五關只看得到影子。\n\n小祕訣：眼睛不要追著窗戶跑。\n盯著畫面中間，讓窗戶自己開過來，比較數得清楚。\n\n接球也是這樣。\n有人拿眼動儀去量板球打者：球一出手，他們的眼睛就先跳到落點，在那裡等球。\n\n你是第幾關數錯的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "火車開過去，第幾個窗戶在揮手？🚃\n\n從車頭開始數，先選好，再看答案。\n第三關兩台對開，第四關有人只是在伸懶腰，第五關只看得到影子。\n\n小祕訣：眼睛不要追著窗戶跑。\n盯著畫面中間，讓窗戶自己開過來，比較數得清楚。\n\n接球也是這樣。\n有人拿眼動儀去量板球打者：球一出手，他們的眼睛就先跳到落點，在那裡等球。\n\n你是第幾關數錯的？\n\nA train goes by. Which window is waving? 🚃 Count from the front and pick before the answer. Don't chase the windows. Look at the middle of the screen and let them come to you. In tennis, too, jump your eyes to where the ball will land. Which level did you miscount?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "火車開過去，第幾個窗戶在揮手？🚃\n\n從車頭開始數。第四關有人只是在伸懶腰，不要被騙。\n\n眼睛不要追著窗戶跑，盯著中間，讓它自己開過來。\n接球也一樣：眼睛先跳到落點，等它。\n\n你是第幾關數錯的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -169,5 +176,10 @@
    "他坐過站了",
    "劇情"
   ]
- ]
+ ],
+ "zh": "574082a2addfc19cf1216c4301a512c5f80c514c",
+ "en": {
+  "title": "A train goes by. Which window waves?",
+  "ig": "A train goes by. Which window is waving? 🚃 Count from the front and pick before the answer. Don't chase the windows. Look at the middle of the screen and let them come to you. In tennis, too, jump your eyes to where the ball will land. Which level did you miscount?"
+ }
 }
