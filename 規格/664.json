@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Everyone's watching the ball. Except one."
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "大家都在看球。",
-   "y": null
+   "y": null,
+   "en": "Everyone is watching the ball."
   },
   {
    "t": [
@@ -96,7 +98,8 @@
    "need": 2.25,
    "words": 7,
    "text": "有一個人，在看你。",
-   "y": null
+   "y": null,
+   "en": "One of them is watching you."
   },
   {
    "t": [
@@ -151,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，有兩個。",
-   "y": null
+   "y": null,
+   "en": "Final round: there are two."
   },
   {
    "t": [
@@ -162,7 +166,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他拿著你的照片。",
-   "y": null
+   "y": null,
+   "en": "He has a photo of you."
   },
   {
    "t": [
@@ -173,7 +178,8 @@
    "need": 2.25,
    "words": 7,
    "text": "現在，全部看著你。",
-   "y": null
+   "y": null,
+   "en": "Now they're all looking at you."
   },
   {
    "t": [
@@ -184,7 +190,8 @@
    "need": 2.5,
    "words": 8,
    "text": "看你的眼睛，最好找。",
-   "y": null
+   "y": null,
+   "en": "Eyes on you are easiest to spot."
   },
   {
    "t": [
@@ -195,7 +202,8 @@
    "need": 2.25,
    "words": 7,
    "text": "發球前，他看哪裡，",
-   "y": null
+   "y": null,
+   "en": "Where he looks before serving"
   },
   {
    "t": [
@@ -206,7 +214,8 @@
    "need": 2.0,
    "words": 6,
    "text": "常常就打那裡。",
-   "y": null
+   "y": null,
+   "en": "is often where he hits."
   },
   {
    "t": [
@@ -217,7 +226,8 @@
    "need": 2.0,
    "words": 6,
    "text": "……終於找到你了。",
-   "y": null
+   "y": null,
+   "en": "…Found you at last."
   }
  ],
  "labels": [
@@ -314,7 +324,7 @@
    42.08
   ]
  ],
- "ig": "全場的人都在看球，只有一個人，從頭到尾都在看你。\n\n他坐第幾排？\n\n五關，人越來越多。\n第四關他會裝一下。\n最後一關，有兩個。\n\n找不到的話，試試看不要一個一個找，放鬆眼睛看整片，那個不會動的就會自己跳出來。\n\n人的眼睛對「正在看我的人」特別敏感，所以他才會這麼好找，也才會這麼毛。\n\n打球時反過來用：發球前，偷看對手的眼睛。他一直瞄的那個角落，常常就是他想打的地方。（高手也會故意騙你，所以只是參考，不要全信。）\n\n你第幾關找到最快？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "全場的人都在看球，只有一個人，從頭到尾都在看你。\n\n他坐第幾排？\n\n五關，人越來越多。\n第四關他會裝一下。\n最後一關，有兩個。\n\n找不到的話，試試看不要一個一個找，放鬆眼睛看整片，那個不會動的就會自己跳出來。\n\n人的眼睛對「正在看我的人」特別敏感，所以他才會這麼好找，也才會這麼毛。\n\n打球時反過來用：發球前，偷看對手的眼睛。他一直瞄的那個角落，常常就是他想打的地方。（高手也會故意騙你，所以只是參考，不要全信。）\n\n你第幾關找到最快？\n\nFive rounds, bigger crowds. Can you find the one who never looks away from you? 👀 On court it works the other way: watch where the server's eyes go.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "全場都在看球，只有一個人一直在看你。\n\n他坐第幾排？\n第四關他會裝一下，最後一關有兩個。\n\n（找到以後，他手上拿著你的照片。）\n\n你第幾關找不到？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -333,5 +343,9 @@
    "頭跟著球轉",
    "球在畫面下面來回，頭的角度＝球的左右位置，每個人慢 0～0.07 秒"
   ]
- ]
+ ],
+ "en": {
+  "title": "Everyone's watching the ball. Except one.",
+  "ig": "Five rounds, bigger crowds. Can you find the one who never looks away from you? 👀 On court it works the other way: watch where the server's eyes go."
+ }
 }
