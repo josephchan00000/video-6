@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Type 3045. What's it upside down?"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.25,
    "words": 7,
    "text": "看好，他按了什麼。",
-   "y": null
+   "y": null,
+   "en": "Watch what he types."
   },
   {
    "t": [
@@ -80,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手機，倒過來看！",
-   "y": null
+   "y": null,
+   "en": "Now turn your phone upside down!"
   },
   {
    "t": [
@@ -91,7 +94,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是哈囉。",
-   "y": null
+   "y": null,
+   "en": "It says hello."
   },
   {
    "t": [
@@ -113,7 +117,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是老闆。",
-   "y": null
+   "y": null,
+   "en": "It says boss."
   },
   {
    "t": [
@@ -135,7 +140,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是泥土。",
-   "y": null
+   "y": null,
+   "en": "It says soil."
   },
   {
    "t": [
@@ -157,7 +163,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是鞋子。",
-   "y": null
+   "y": null,
+   "en": "It says shoe."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "need": 2.5,
    "words": 8,
    "text": "最後一關，整張桌子。",
-   "y": null
+   "y": null,
+   "en": "Last level: the whole table."
   },
   {
    "t": [
@@ -179,7 +187,8 @@
    "need": 1.8,
    "words": 4,
    "text": "是一張臉。",
-   "y": null
+   "y": null,
+   "en": "It's a face."
   },
   {
    "t": [
@@ -190,7 +199,8 @@
    "need": 2.25,
    "words": 7,
    "text": "他一直打不到球？",
-   "y": null
+   "y": null,
+   "en": "He keeps missing the ball?"
   },
   {
    "t": [
@@ -201,7 +211,8 @@
    "need": 2.0,
    "words": 6,
    "text": "換邊，站過去看。",
-   "y": null
+   "y": null,
+   "en": "Switch sides and look from there."
   },
   {
    "t": [
@@ -212,7 +223,8 @@
    "need": 2.25,
    "words": 7,
    "text": "原來，太陽在眼前。",
-   "y": null
+   "y": null,
+   "en": "The sun was right in his eyes."
   },
   {
    "t": [
@@ -223,7 +235,8 @@
    "need": 2.25,
    "words": 7,
    "text": "倒過來，我比較帥。",
-   "y": null
+   "y": null,
+   "en": "I look better upside down."
   }
  ],
  "labels": [
@@ -430,7 +443,7 @@
    53.12
   ]
  ],
- "ig": "計算機上按 07734，\n把手機倒過來看，是一個字🙃\n\n一共五關，每一關給你三秒轉手機。\n（真的有轉的人，會看到一句只給你看的話。）\n\n最後一關不是數字，是整張桌子。\n\n打球看不懂對手的時候，也要倒過來看。\n他一直高壓打不到？換邊以後，站到他剛剛站的地方，抬頭看一下。\n可能是太陽，可能是風，這時候換你要小心了。\n\n你有真的把手機轉過來嗎？轉了幾次？\n留言用計算機打一個字給我猜。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "計算機上按 07734，\n把手機倒過來看，是一個字🙃\n\n一共五關，每一關給你三秒轉手機。\n（真的有轉的人，會看到一句只給你看的話。）\n\n最後一關不是數字，是整張桌子。\n\n打球看不懂對手的時候，也要倒過來看。\n他一直高壓打不到？換邊以後，站到他剛剛站的地方，抬頭看一下。\n可能是太陽，可能是風，這時候換你要小心了。\n\n你有真的把手機轉過來嗎？轉了幾次？\n留言用計算機打一個字給我猜。\n\nType 07734 on a calculator and flip your phone 🙃 On court too: if he keeps missing smashes, stand where he stood and look up.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "計算機按 07734，手機倒過來看，是什麼字？\n\n五關，每一關三秒讓你轉手機。\n真的有轉的人，會看到一句只給你看的話。\n\n打球也是，看不懂對手就換一邊看。\n站到他剛剛站的地方，抬頭，可能就懂了。\n\n（最後一關是整張桌子。）\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -445,5 +458,10 @@
    "最後一關",
    "托盤、咖啡、香蕉、橡皮擦、色鉛筆擺成一張倒過來的臉，自己設計的"
   ]
- ]
+ ],
+ "zh": "d7c358c276dcee05320a2c28ba73145514b713bb",
+ "en": {
+  "title": "Type 3045. What's it upside down?",
+  "ig": "Type 07734 on a calculator and flip your phone 🙃 On court too: if he keeps missing smashes, stand where he stood and look up."
+ }
 }
