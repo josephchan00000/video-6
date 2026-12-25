@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "How many hits? Get it wrong, buy soy milk"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.5,
    "words": 8,
    "text": "拍子碰到球，算一下。",
-   "y": null
+   "y": null,
+   "en": "Every time racket meets ball, count one."
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 5,
    "text": "可是你數的……",
-   "y": null
+   "y": null,
+   "en": "But what you counted…"
   },
   {
    "t": [
@@ -103,7 +106,8 @@
    "need": 1.8,
    "words": 3,
    "text": "是檸檬。",
-   "y": null
+   "y": null,
+   "en": "was a lemon."
   },
   {
    "t": [
@@ -114,7 +118,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球拍是平底鍋。",
-   "y": null
+   "y": null,
+   "en": "The rackets are frying pans."
   },
   {
    "t": [
@@ -125,7 +130,8 @@
    "need": 2.0,
    "words": 6,
    "text": "球網掛著內褲。",
-   "y": null
+   "y": null,
+   "en": "There's underwear on the net."
   },
   {
    "t": [
@@ -136,7 +142,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第八下就變了。",
-   "y": null
+   "y": null,
+   "en": "It all changed at hit eight."
   },
   {
    "t": [
@@ -147,7 +154,8 @@
    "need": 2.0,
    "words": 6,
    "text": "連招牌都換了。",
-   "y": null
+   "y": null,
+   "en": "Even the sign changed."
   },
   {
    "t": [
@@ -158,7 +166,8 @@
    "need": 2.25,
    "words": 7,
    "text": "慢慢變，最難發現。",
-   "y": null
+   "y": null,
+   "en": "Slow changes are the hardest to spot."
   },
   {
    "t": [
@@ -169,7 +178,8 @@
    "need": 1.8,
    "words": 5,
    "text": "接球也一樣。",
-   "y": null
+   "y": null,
+   "en": "Returning is the same."
   },
   {
    "t": [
@@ -180,7 +190,8 @@
    "need": 2.25,
    "words": 7,
    "text": "別想比分，看拍面。",
-   "y": null
+   "y": null,
+   "en": "Forget the score. Watch the racket face."
   },
   {
    "t": [
@@ -191,7 +202,8 @@
    "need": 1.8,
    "words": 4,
    "text": "早餐好了。",
-   "y": null
+   "y": null,
+   "en": "Breakfast is ready."
   },
   {
    "t": [
@@ -202,7 +214,8 @@
    "need": 1.8,
    "words": 4,
    "text": "加檸檬嗎？",
-   "y": null
+   "y": null,
+   "en": "Lemon with that?"
   }
  ],
  "labels": [
@@ -331,7 +344,7 @@
    52.79
   ]
  ],
- "ig": "他們總共打了幾下？數錯的人，請大家喝豆漿。🥛\n\n拍子碰到球算一下，會越打越快。先數完，再看答案。\n\n數對的人先不要得意，倒回去看第八下：\n你數的，真的是球嗎？\n\n東西如果是慢慢變的，人很難發現。有個實驗讓大家看一張臉慢慢換表情，100 個人大約只有 15 個發現。\n\n打球也一樣。心裡一直算比分，就沒看到對手的拍子已經打開了。下一球先看他的拍面，比分等一下再想。\n\n你數到幾下？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "他們總共打了幾下？數錯的人，請大家喝豆漿。🥛\n\n拍子碰到球算一下，會越打越快。先數完，再看答案。\n\n數對的人先不要得意，倒回去看第八下：\n你數的，真的是球嗎？\n\n東西如果是慢慢變的，人很難發現。有個實驗讓大家看一張臉慢慢換表情，100 個人大約只有 15 個發現。\n\n打球也一樣。心裡一直算比分，就沒看到對手的拍子已經打開了。下一球先看他的拍面，比分等一下再想。\n\n你數到幾下？\n\nYou counted the hits. Did you notice the ball turned into a lemon? 🍋 Slow changes slip right past us. On court, stop thinking about the score and watch your opponent's racket face.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "他們總共打了幾下？數錯的人，請大家喝豆漿。🥛\n\n數對的先不要得意，倒回去看第八下：你數的，真的是球嗎？\n\n你數到幾下？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -354,5 +367,10 @@
    "球拍變平底鍋、檸檬早餐",
    "劇情"
   ]
- ]
+ ],
+ "zh": "a5041550f55fc2240b54139976c3b2a6d156a5d2",
+ "en": {
+  "title": "How many hits? Get it wrong, buy soy milk",
+  "ig": "You counted the hits. Did you notice the ball turned into a lemon? 🍋 Slow changes slip right past us. On court, stop thinking about the score and watch your opponent's racket face."
+ }
 }

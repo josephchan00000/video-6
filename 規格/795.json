@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "23 people. Do two share a birthday?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 3.0,
    "words": 10,
    "text": "有兩個人同一天生日嗎？",
-   "y": null
+   "y": null,
+   "en": "Do any two share a birthday?"
   },
   {
    "t": [
@@ -72,7 +74,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第一關，十個人。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -83,7 +86,8 @@
    "need": 1.8,
    "words": 4,
    "text": "不太可能。",
-   "y": null
+   "y": null,
+   "en": "Not likely."
   },
   {
    "t": [
@@ -94,7 +98,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第二關，二十三個人。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -105,7 +110,8 @@
    "need": 1.8,
    "words": 4,
    "text": "超過一半。",
-   "y": null
+   "y": null,
+   "en": "More than half."
   },
   {
    "t": [
@@ -116,7 +122,8 @@
    "need": 3.25,
    "words": 11,
    "text": "因為能配成 253 對。",
-   "y": null
+   "y": null,
+   "en": "Because they make 253 pairs."
   },
   {
    "t": [
@@ -127,7 +134,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第三關，四十個人。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -138,7 +146,8 @@
    "need": 1.8,
    "words": 4,
    "text": "快要九成。",
-   "y": null
+   "y": null,
+   "en": "Almost 90 percent."
   },
   {
    "t": [
@@ -149,7 +158,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第四關，五十七個人。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -160,7 +170,8 @@
    "need": 1.8,
    "words": 5,
    "text": "幾乎一定有。",
-   "y": null
+   "y": null,
+   "en": "Almost certain."
   },
   {
    "t": [
@@ -171,7 +182,8 @@
    "need": 2.25,
    "words": 7,
    "text": "最後一關，兩個人。",
-   "y": null
+   "y": null,
+   "en": "​  ​"
   },
   {
    "t": [
@@ -182,7 +194,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他們是雙胞胎。",
-   "y": null
+   "y": null,
+   "en": "They're twins."
   },
   {
    "t": [
@@ -193,7 +206,8 @@
    "need": 2.75,
    "words": 9,
    "text": "直覺常常錯，要記下來。",
-   "y": null
+   "y": null,
+   "en": "Your gut is often wrong. Write it down."
   },
   {
    "t": [
@@ -204,7 +218,8 @@
    "need": 2.0,
    "words": 6,
    "text": "輸一分，畫一筆。",
-   "y": null
+   "y": null,
+   "en": "One mark for every lost point."
   },
   {
    "t": [
@@ -215,7 +230,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我們不熟。",
-   "y": null
+   "y": null,
+   "en": "We're not close."
   }
  ],
  "labels": [
@@ -411,7 +427,7 @@
    55.08
   ]
  ],
- "ig": "23 個人站在一起，有沒有兩個人同一天生日？\n先猜，再看他們把蠟燭放到日曆上🎂\n\n10 個人：12%\n23 個人：51%\n40 個人：89%\n57 個人：99%\n\n很多人會想「一年有 365 天，23 個人怎麼可能」。\n可是 23 個人可以配成 253 對，每一對都有一次機會。\n\n直覺常常錯，打球也一樣。\n「我都輸在反拍」，真的嗎？\n下次拿一張紙，輸一分就畫一筆，打完一盤再看。\n很多人會嚇一跳。\n\n回去問問你們班、你們球隊，有沒有兩個人同一天？\n有的話留言是幾月幾號！\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "23 個人站在一起，有沒有兩個人同一天生日？\n先猜，再看他們把蠟燭放到日曆上🎂\n\n10 個人：12%\n23 個人：51%\n40 個人：89%\n57 個人：99%\n\n很多人會想「一年有 365 天，23 個人怎麼可能」。\n可是 23 個人可以配成 253 對，每一對都有一次機會。\n\n直覺常常錯，打球也一樣。\n「我都輸在反拍」，真的嗎？\n下次拿一張紙，輸一分就畫一筆，打完一盤再看。\n很多人會嚇一跳。\n\n回去問問你們班、你們球隊，有沒有兩個人同一天？\n有的話留言是幾月幾號！\n\nWith 23 people, the odds that two share a birthday are 51%, because they make 253 pairs 🎂 Gut feelings are often wrong. Sure you lose on your backhand? Mark every lost point for one set and see.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "23 個人裡，有兩個人同一天生日的機會有多大？\n\n答案是 51%，比一半還多。\n57 個人就到 99%。\n\n直覺常常錯。打球也是，你以為都輸在反拍，拿張紙記一盤看看。\n\n你們班有人同一天生日嗎？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -430,5 +446,10 @@
    "記下來再看",
    "USTA、ITF 的教練教材都建議用紙筆記錄每一分怎麼輸的（match charting），影片裡的 11 比 4 是舉例"
   ]
- ]
+ ],
+ "zh": "a5041550f55fc2240b54139976c3b2a6d156a5d2",
+ "en": {
+  "title": "23 people. Do two share a birthday?",
+  "ig": "With 23 people, the odds that two share a birthday are 51%, because they make 253 pairs 🎂 Gut feelings are often wrong. Sure you lose on your backhand? Mark every lost point for one set and see."
+ }
 }

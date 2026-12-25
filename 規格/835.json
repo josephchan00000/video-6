@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "The acrobat let go. Can you catch him?"
   },
   {
    "t": [
@@ -85,7 +86,8 @@
    "need": 2.0,
    "words": 6,
    "text": "手碰到手，按住。",
-   "y": null
+   "y": null,
+   "en": "Hold when hand meets hand."
   },
   {
    "t": [
@@ -151,7 +153,8 @@
    "need": 2.0,
    "words": 6,
    "text": "太晚喊，沒人接。",
-   "y": null
+   "y": null,
+   "en": "Call too late, and nobody hits it."
   },
   {
    "t": [
@@ -162,7 +165,8 @@
    "need": 2.25,
    "words": 7,
    "text": "球過網以前，先喊。",
-   "y": null
+   "y": null,
+   "en": "Call it before it crosses the net."
   },
   {
    "t": [
@@ -173,7 +177,8 @@
    "need": 2.5,
    "words": 8,
    "text": "下面那張網，是我的。",
-   "y": null
+   "y": null,
+   "en": "\"The net down there is mine.\""
   }
  ],
  "labels": [
@@ -322,7 +327,7 @@
    52.92
   ]
  ],
- "ig": "手碰到手那一格，按！\n\n他在空中，手一直伸過去。看準了，按住螢幕，停在哪一格，上面就是你的分數。\n\n五關：慢的、快的、會翻跟斗的、燈只剩一盞。\n最後一關接他的是企鵝，牠今天剛好有空。\n\n沒按到也沒關係，下面有網子，他已經習慣了。\n\n雙打也是一樣。球打到兩個人中間，大家都覺得是對方的，球就從中間走掉了。不是反應慢，是太晚開口。\n\n今天就練：跟搭檔打雙打，對手一打出來，球還沒過網，先喊「我的」或「你的」。喊錯也沒關係，有喊就有人去接。\n\n你按到幾分？搭檔也來按一次，比比看誰先喊。\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "手碰到手那一格，按！\n\n他在空中，手一直伸過去。看準了，按住螢幕，停在哪一格，上面就是你的分數。\n\n五關：慢的、快的、會翻跟斗的、燈只剩一盞。\n最後一關接他的是企鵝，牠今天剛好有空。\n\n沒按到也沒關係，下面有網子，他已經習慣了。\n\n雙打也是一樣。球打到兩個人中間，大家都覺得是對方的，球就從中間走掉了。不是反應慢，是太晚開口。\n\n今天就練：跟搭檔打雙打，對手一打出來，球還沒過網，先喊「我的」或「你的」。喊錯也沒關係，有喊就有人去接。\n\n你按到幾分？搭檔也來按一次，比比看誰先喊。\n\nHold the screen when hand meets hand 🎪 In doubles, the ball down the middle gets lost because nobody speaks. Call \"mine\" or \"yours\" before it crosses the net.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "手碰到手那一格，按！停在哪一格，上面就是你的分數。\n\n第四關燈只剩一盞，第五關接他的是企鵝。\n\n雙打球掉在中間，不是沒人打得到，是沒人開口。球過網以前先喊「我的」或「你的」。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -341,5 +346,10 @@
    "下面那張網，是我的",
    "劇情"
   ]
- ]
+ ],
+ "zh": "a5041550f55fc2240b54139976c3b2a6d156a5d2",
+ "en": {
+  "title": "The acrobat let go. Can you catch him?",
+  "ig": "Hold the screen when hand meets hand 🎪 In doubles, the ball down the middle gets lost because nobody speaks. Call \"mine\" or \"yours\" before it crosses the net."
+ }
 }
