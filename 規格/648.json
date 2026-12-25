@@ -58,7 +58,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Don't drop the baton. Press on the pass!"
   },
   {
    "t": [
@@ -69,7 +70,8 @@
    "need": 2.5,
    "words": 8,
    "text": "兩隻手都碰到，按住！",
-   "y": null
+   "y": null,
+   "en": "Hold when both hands touch it!"
   },
   {
    "t": [
@@ -135,7 +137,8 @@
    "need": 2.25,
    "words": 7,
    "text": "等看到才跑，晚了。",
-   "y": null
+   "y": null,
+   "en": "Wait till you see it and you're late."
   },
   {
    "t": [
@@ -146,7 +149,8 @@
    "need": 2.0,
    "words": 6,
    "text": "接的人，要先跑。",
-   "y": null
+   "y": null,
+   "en": "The receiver runs first."
   },
   {
    "t": [
@@ -157,7 +161,8 @@
    "need": 1.8,
    "words": 5,
    "text": "上網也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same when you go to the net."
   },
   {
    "t": [
@@ -168,7 +173,8 @@
    "need": 1.8,
    "words": 3,
    "text": "棒子說，",
-   "y": null
+   "y": null,
+   "en": "The baton says"
   },
   {
    "t": [
@@ -179,7 +185,8 @@
    "need": 2.0,
    "words": 6,
    "text": "他想休息一下。",
-   "y": null
+   "y": null,
+   "en": "he needs a break."
   }
  ],
  "labels": [
@@ -331,7 +338,7 @@
    42.75
   ]
  ],
- "ig": "兩隻手都碰到棒子的那一格，按住螢幕🥖\n\n一共五關，一關比一關難。\n第三關的人不回頭，第四關下雨手滑，\n第五關……棒子自己有意見。\n\n接力賽的祕密：接的人不是看到棒子才跑，\n前一個人跑過記號，他就先衝了。\n\n打網球上網也一樣：\n球打出去就往前，不要站著看它落地才動。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "兩隻手都碰到棒子的那一格，按住螢幕🥖\n\n一共五關，一關比一關難。\n第三關的人不回頭，第四關下雨手滑，\n第五關……棒子自己有意見。\n\n接力賽的祕密：接的人不是看到棒子才跑，\n前一個人跑過記號，他就先衝了。\n\n打網球上網也一樣：\n球打出去就往前，不要站著看它落地才動。\n\n你最高按到幾分？\n\nHold the screen when both hands are on the baton 🥖 In a relay, the receiver starts running before the baton gets there. Going to the net works the same way: hit it and move, don't wait to see it land.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "反應挑戰🥖\n\n兩隻手都碰到棒子的那一格，按住螢幕。\n畫面上會直接告訴你幾分。\n\n我自己第四關只有 60 分，手真的會滑。\n\n接力跟上網都一樣，等看到才跑就晚了。\n\n你按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -350,5 +357,10 @@
    "棒子是一條法棍",
    "劇情"
   ]
- ]
+ ],
+ "zh": "fdc907e7e3ead8d29939aee3c29695f9660a70c5",
+ "en": {
+  "title": "Don't drop the baton. Press on the pass!",
+  "ig": "Hold the screen when both hands are on the baton 🥖 In a relay, the receiver starts running before the baton gets there. Going to the net works the same way: hit it and move, don't wait to see it land."
+ }
 }
