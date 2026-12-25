@@ -4,12 +4,12 @@
  "ep": 0,
  "cap": 2,
  "color": "#00F0FF",
- "name": "搶十：用一個小局代替一整盤",
- "file": "影片/515_搶十：用一個小局代替一整盤.mp4",
- "cover": "首圖/515_搶十：用一個小局代替一整盤.jpg",
- "music": "音軌/515_搶十：用一個小局代替一整盤_音樂.m4a",
- "sfx": "音軌/515_搶十：用一個小局代替一整盤_音效.m4a",
- "key": "快速",
+ "name": "第三盤不打了_搶十分定輸贏",
+ "file": "影片/515_第三盤不打了_搶十分定輸贏.mp4",
+ "cover": "首圖/515_第三盤不打了_搶十分定輸贏.jpg",
+ "music": "音軌/515_第三盤不打了_搶十分定輸贏_音樂.m4a",
+ "sfx": "音軌/515_第三盤不打了_搶十分定輸贏_音效.m4a",
+ "key": "搶十分",
  "size": [
   1080,
   1920
@@ -66,11 +66,12 @@
    ],
    "need": 3.75,
    "words": 13,
-   "text": "打成一比一盤，／怎麼快速分勝負？",
+   "text": "第三盤不打了／搶十分定輸贏",
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Skip the third set. First to ten wins"
   },
   {
    "t": [
@@ -84,7 +85,8 @@
    "y": [
     1393,
     1458
-   ]
+   ],
+   "en": "One set all. Play a whole third set?"
   },
   {
    "t": [
@@ -98,7 +100,8 @@
    "y": [
     1385,
     1466
-   ]
+   ],
+   "en": "Take the express lane: a match tiebreak."
   },
   {
    "t": [
@@ -112,7 +115,8 @@
    "y": [
     1385,
     1466
-   ]
+   ],
+   "en": "First to ten points wins."
   },
   {
    "t": [
@@ -126,7 +130,8 @@
    "y": [
     1379,
     1472
-   ]
+   ],
+   "en": "10-9? Not yet."
   },
   {
    "t": [
@@ -140,7 +145,8 @@
    "y": [
     1373,
     1478
-   ]
+   ],
+   "en": "You have to win by two."
   },
   {
    "t": [
@@ -154,7 +160,8 @@
    "y": [
     1419,
     1492
-   ]
+   ],
+   "en": "The first player serves once."
   },
   {
    "t": [
@@ -168,7 +175,8 @@
    "y": [
     1419,
     1492
-   ]
+   ],
+   "en": "After that, take turns: two serves each."
   },
   {
    "t": [
@@ -182,7 +190,8 @@
    "y": [
     300,
     371
-   ]
+   ],
+   "en": "Change ends every six points."
   },
   {
    "t": [
@@ -196,7 +205,8 @@
    "y": [
     272,
     339
-   ]
+   ],
+   "en": "Short on time? Just play one of these."
   },
   {
    "t": [
@@ -210,7 +220,8 @@
    "y": [
     1380,
     1471
-   ]
+   ],
+   "en": "11-9. Game over!"
   },
   {
    "t": [
@@ -224,7 +235,8 @@
    "y": [
     1385,
     1466
-   ]
+   ],
+   "en": "Sir, you have eleven items."
   }
  ],
  "labels": [
@@ -355,7 +367,7 @@
    50.96
   ]
  ],
- "ig": "打到一比一盤，不一定要再打一整盤。\n很多業餘比賽和雙打，會改打「搶十」。\n\n規則就像快速結帳：\n① 先拿到十分的人贏\n② 要贏兩分才算，十比九還不行\n③ 第一個人發一球，之後輪流，一人發兩球\n④ 兩個人加起來每滿六分，換一次邊\n\n跟搶七幾乎一樣，只是七換成十。\n\n今天場地快到時間了？跟朋友直接打一場搶十。\n\n比賽前先問清楚：第三盤是打滿，還是搶十？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #搶十 #網球規則",
+ "ig": "打到一比一盤，不一定要再打一整盤。\n很多業餘比賽和雙打，會改打「搶十」。\n\n規則就像快速結帳：\n① 先拿到十分的人贏\n② 要贏兩分才算，十比九還不行\n③ 第一個人發一球，之後輪流，一人發兩球\n④ 兩個人加起來每滿六分，換一次邊\n\n跟搶七幾乎一樣，只是七換成十。\n\n今天場地快到時間了？跟朋友直接打一場搶十。\n\n比賽前先問清楚：第三盤是打滿，還是搶十？\n\nOne set all? You don't have to play a whole third set. Take the express lane 🛒 First to ten points, win by two. The first player serves once, then it's two serves each, and you change ends every six points. Do you play a full third set or a match tiebreak?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #搶十 #網球規則",
  "threads": "一比一盤，很多比賽不打第三盤，改打搶十。\n\n先到十分、要贏兩分。第一個人發一球，之後一人兩球，每滿六分換邊。\n\n你們的比賽，第三盤打滿還是搶十？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -378,5 +390,10 @@
    "十一比九",
    "劇情；剛好是十件以下的笑點"
   ]
- ]
+ ],
+ "zh": "f70ff3ed17d6d1a04494ad070b6947260b0c5f0e",
+ "en": {
+  "title": "Skip the third set. First to ten wins",
+  "ig": "One set all? You don't have to play a whole third set. Take the express lane 🛒 First to ten points, win by two. The first player serves once, then it's two serves each, and you change ends every six points. Do you play a full third set or a match tiebreak?"
+ }
 }
