@@ -1,0 +1,160 @@
+{
+ "id": "695",
+ "series": "霓虹怪咖大戲院",
+ "ep": 0,
+ "cap": 2,
+ "color": "#FF3EA5",
+ "name": "半夜一直開冰箱_裡面的蛋受不了",
+ "file": "影片/695_半夜一直開冰箱_裡面的蛋受不了.mp4",
+ "cover": "首圖/695_半夜一直開冰箱_裡面的蛋受不了.jpg",
+ "music": "音軌/695_半夜一直開冰箱_裡面的蛋受不了_音樂.m4a",
+ "sfx": "音軌/695_半夜一直開冰箱_裡面的蛋受不了_音效.m4a",
+ "key": "受不了",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 24,
+ "seconds": 39.25,
+ "opening": [
+  0,
+  4.0
+ ],
+ "shots": [
+  [
+   0.0,
+   4.0
+  ],
+  [
+   4.0,
+   10.04
+  ],
+  [
+   10.04,
+   16.04
+  ],
+  [
+   16.04,
+   23.67
+  ],
+  [
+   23.67,
+   31.83
+  ],
+  [
+   31.83,
+   39.25
+  ]
+ ],
+ "lines": [
+  {
+   "t": [
+    0,
+    4.0
+   ],
+   "need": 4.0,
+   "words": 14,
+   "text": "半夜一直開冰箱／裡面的蛋受不了",
+   "y": [
+    1240,
+    1560
+   ],
+   "en": "The egg can't take it anymore"
+  },
+  {
+   "t": [
+    8.04,
+    9.84
+   ],
+   "stays": 9.84,
+   "need": 1.8,
+   "words": 5,
+   "text": "「他在找什麼？」",
+   "y": null,
+   "en": "\"What is he looking for?\""
+  },
+  {
+   "t": [
+    13.46,
+    15.71
+   ],
+   "stays": 15.71,
+   "need": 2.25,
+   "words": 7,
+   "text": "「我們沒有變多啊。」",
+   "y": null,
+   "en": "\"There aren't more of us.\""
+  },
+  {
+   "t": [
+    16.25,
+    18.25
+   ],
+   "stays": 18.25,
+   "need": 2.0,
+   "words": 6,
+   "text": "「不然，換個樣子？」",
+   "y": null,
+   "en": "\"Maybe a new look?\""
+  },
+  {
+   "t": [
+    29.46,
+    31.26
+   ],
+   "stays": 31.26,
+   "need": 1.8,
+   "words": 4,
+   "text": "「……他是英雄。」",
+   "y": null,
+   "en": "\"...He was a hero.\""
+  },
+  {
+   "t": [
+    34.54,
+    36.34
+   ],
+   "stays": 36.34,
+   "need": 1.8,
+   "words": 3,
+   "text": "「……還有嗎？」",
+   "y": null,
+   "en": "\"...Any more?\""
+  }
+ ],
+ "labels": [],
+ "free": [
+  [
+   4.0,
+   8.04
+  ],
+  [
+   9.84,
+   13.46
+  ],
+  [
+   18.25,
+   29.46
+  ],
+  [
+   31.26,
+   34.54
+  ],
+  [
+   36.34,
+   39.25
+  ]
+ ],
+ "ig": "23:02 打開冰箱，看一看，關起來。\n23:12 又打開。\n23:19 又打開。\n\n裡面的蛋受不了了。🥚🕶️\n\n傳給那個十分鐘前才看過，現在又去看一次的人。沒有新的，真的沒有。\n\n11:02 pm: open the fridge, look, close. 11:12 pm: again. 11:19 pm: again. The egg can't take it anymore. 🥚🕶️ Send this to someone who checked ten minutes ago and is checking again. There's nothing new. Really.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #宵夜 #冰箱",
+ "threads": "我半夜一直開冰箱。\n\n23:02 看一次。\n23:12 再看一次。\n23:19 他們戴了帽子。\n23:41 有一碗飯，上面的荷包蛋戴著墨鏡。\n\n……還有嗎？\n\n#獨立遊戲開發 #霓虹破發",
+ "facts": [
+  [
+   "沒有要查的",
+   "故事"
+  ]
+ ],
+ "en": {
+  "title": "The egg can't take it anymore",
+  "ig": "11:02 pm: open the fridge, look, close. 11:12 pm: again. 11:19 pm: again. The egg can't take it anymore. 🥚🕶️ Send this to someone who checked ten minutes ago and is checking again. There's nothing new. Really."
+ }
+}
