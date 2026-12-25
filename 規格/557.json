@@ -66,7 +66,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Big point, and your swing locks up?"
   },
   {
    "t": [
@@ -80,7 +81,8 @@
    "y": [
     1385,
     1475
-   ]
+   ],
+   "en": "Nervous? You turn into a pressure cooker."
   },
   {
    "t": [
@@ -94,7 +96,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Your swing gets short, slow, and soft."
   },
   {
    "t": [
@@ -108,7 +111,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Let the steam out: in for four seconds."
   },
   {
    "t": [
@@ -122,7 +126,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "Out for six. Slowly."
   },
   {
    "t": [
@@ -136,7 +141,8 @@
    "y": [
     1378,
     1482
-   ]
+   ],
+   "en": "Then hit, and you can finish your swing."
   },
   {
    "t": [
@@ -150,7 +156,8 @@
    "y": [
     1389,
     1471
-   ]
+   ],
+   "en": "Before each serve: four in, six out,"
   },
   {
    "t": [
@@ -164,7 +171,8 @@
    "y": [
     1378,
     1483
-   ]
+   ],
+   "en": "twice. That's exactly 20 seconds."
   },
   {
    "t": [
@@ -178,7 +186,8 @@
    "y": [
     1378,
     1485
-   ]
+   ],
+   "en": "\"Steam out first. Then lid.\""
   }
  ],
  "labels": [
@@ -323,7 +332,7 @@
    41.75
   ]
  ],
- "ig": "一緊張，人就變成壓力鍋。\n\n有研究讓選手在壓力下打正拍：引拍變短、揮拍變短，球速也跟著變慢。\n\n所以先洩壓，再打。\n吸氣四秒，吐氣六秒，慢慢吐。\n做兩次，剛好二十秒，職業比賽每一分之間最多二十五秒，來得及。\n\n吐的比吸的長，是研究給運動員的建議。\n\n今天就練：每一次發球前都做，不要等到關鍵分才想到。\n\n你最容易緊張的是哪一分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #關鍵分",
+ "ig": "一緊張，人就變成壓力鍋。\n\n有研究讓選手在壓力下打正拍：引拍變短、揮拍變短，球速也跟著變慢。\n\n所以先洩壓，再打。\n吸氣四秒，吐氣六秒，慢慢吐。\n做兩次，剛好二十秒，職業比賽每一分之間最多二十五秒，來得及。\n\n吐的比吸的長，是研究給運動員的建議。\n\n今天就練：每一次發球前都做，不要等到關鍵分才想到。\n\n你最容易緊張的是哪一分？\n\nUnder pressure, swings get shorter and slower. So let the steam out first: in for four seconds, out for six, twice. That's 20 seconds, and you have time for it between points 🍲 Which point makes you most nervous?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球心理 #關鍵分",
  "threads": "關鍵分拍子揮不出去？\n\n研究裡，壓力一大，揮拍會變短、變慢。\n\n發球前：吸四秒、吐六秒，做兩次，剛好二十秒。\n\n你最容易緊張的是哪一分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -342,5 +351,10 @@
    "分與分之間最多 25 秒",
    "ATP／WTA 與大滿貫發球計時"
   ]
- ]
+ ],
+ "zh": "b7c4655b0881743e6d220886fc9c2cbbbafce748",
+ "en": {
+  "title": "Big point, and your swing locks up?",
+  "ig": "Under pressure, swings get shorter and slower. So let the steam out first: in for four seconds, out for six, twice. That's 20 seconds, and you have time for it between points 🍲 Which point makes you most nervous?"
+ }
 }

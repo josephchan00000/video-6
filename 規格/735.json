@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Watch the toaster. Will you jump?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.75,
    "words": 9,
    "text": "跳到最高那一格，按住。",
-   "y": null
+   "y": null,
+   "en": "Press when the toast is at its highest."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "拋球忽高忽低，就會亂。",
-   "y": null
+   "y": null,
+   "en": "Uneven tosses throw off your timing."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 2.25,
    "words": 7,
    "text": "一樣高，就一樣久。",
-   "y": null
+   "y": null,
+   "en": "Same height, same time. Every time."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 4,
    "text": "我還沒熟。",
-   "y": null
+   "y": null,
+   "en": "I'm not done yet."
   }
  ],
  "labels": [
@@ -379,7 +384,7 @@
    45.83
   ]
  ],
- "ig": "這台烤麵包機，你永遠不知道它什麼時候跳。🍞\n\n玩法：\n1. 吐司跳到最高、夾子剛好夾住那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n小心：它會抖、會假裝要跳、會冒煙。最後跳出來的，不是吐司。\n\n小祕訣：不要等它跳了才緊張，跳起來到最高點，每一次都差不多久。\n發球的拋球也是。拋得一樣高，到最高點的時間就一樣，揮拍的節奏才會穩。忽高忽低，節奏每次都要重抓。\n\n截圖給朋友看，你最高幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "這台烤麵包機，你永遠不知道它什麼時候跳。🍞\n\n玩法：\n1. 吐司跳到最高、夾子剛好夾住那一格\n2. 按住螢幕\n3. 停在哪一格，上面就寫你幾分\n\n小心：它會抖、會假裝要跳、會冒煙。最後跳出來的，不是吐司。\n\n小祕訣：不要等它跳了才緊張，跳起來到最高點，每一次都差不多久。\n發球的拋球也是。拋得一樣高，到最高點的時間就一樣，揮拍的節奏才會穩。忽高忽低，節奏每次都要重抓。\n\n截圖給朋友看，你最高幾分？\n\nYou never know when this toaster will pop 🍞 Press when the toast is at the very top. It shakes, it fakes, it smokes. A serve toss works the same way: same height, same timing. How high did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "這台烤麵包機，你永遠不知道它什麼時候跳。🍞\n\n吐司跳到最高、夾子剛好夾住那一格，點一下畫面讓它停，上面就寫你幾分。\n\n最後跳出來的，不是吐司。\n\n你最高幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -398,5 +403,10 @@
    "蛋還沒熟",
    "劇情"
   ]
- ]
+ ],
+ "zh": "7a5bc06095a3a56616b4f5ec5ea826bdbad84d19",
+ "en": {
+  "title": "Watch the toaster. Will you jump?",
+  "ig": "You never know when this toaster will pop 🍞 Press when the toast is at the very top. It shakes, it fakes, it smokes. A serve toss works the same way: same height, same timing. How high did you score?"
+ }
 }
