@@ -78,7 +78,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "No court. How do you practice tennis?"
   },
   {
    "t": [
@@ -92,7 +93,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "No court? How do you practice?"
   },
   {
    "t": [
@@ -106,7 +108,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Three things are enough."
   },
   {
    "t": [
@@ -120,7 +123,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Find a wall and draw a line."
   },
   {
    "t": [
@@ -134,7 +138,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "Hit above it, twenty in a row."
   },
   {
    "t": [
@@ -148,7 +153,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Open ground: practice your toss."
   },
   {
    "t": [
@@ -162,7 +168,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "It should land in front of your front foot."
   },
   {
    "t": [
@@ -176,7 +183,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "A rope makes a net."
   },
   {
    "t": [
@@ -190,7 +198,8 @@
    "y": [
     1403,
     1488
-   ]
+   ],
+   "en": "Hit it over, run around, hit it back."
   },
   {
    "t": [
@@ -204,7 +213,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Three spots, ten minutes each."
   },
   {
    "t": [
@@ -218,7 +228,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "Somebody hit it back."
   },
   {
    "t": [
@@ -232,7 +243,8 @@
    "y": [
     1391,
     1500
-   ]
+   ],
+   "en": "He was here the whole time."
   },
   {
    "t": [
@@ -246,7 +258,8 @@
    "y": [
     1395,
     1497
-   ]
+   ],
+   "en": "Where's the wall near you?"
   }
  ],
  "labels": [
@@ -402,7 +415,7 @@
    45.71
   ]
  ],
- "ig": "沒有球場，也沒有人陪，還是可以練🏝️\n\n① 一面牆：離地 91 公分畫一條線，當作網子。打在線上面，連續二十下。\n② 一塊空地：練拋球。不用打，讓它掉下來，每次都要掉在前腳前面。\n③ 一條繩子：綁在 91 公分高，就是一張網子。打過去，跑過去，再打回來。\n\n三個地方，各十分鐘。\n（打牆前先看一下，不要吵到鄰居。）\n\n你家附近，哪裡有牆？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #在家練球",
+ "ig": "沒有球場，也沒有人陪，還是可以練🏝️\n\n① 一面牆：離地 91 公分畫一條線，當作網子。打在線上面，連續二十下。\n② 一塊空地：練拋球。不用打，讓它掉下來，每次都要掉在前腳前面。\n③ 一條繩子：綁在 91 公分高，就是一張網子。打過去，跑過去，再打回來。\n\n三個地方，各十分鐘。\n（打牆前先看一下，不要吵到鄰居。）\n\n你家附近，哪裡有牆？\n\nNo court and nobody to play with? You can still practice 🏝️ A wall with a line 91 cm up, some open ground for your toss, and a rope for a net. Ten minutes each.\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #網球教學 #在家練球",
  "threads": "沒有球場也能練，三樣東西：\n\n一面牆，練節奏。\n一塊空地，練拋球。\n一條繩子，練過網。\n\n牆上的線畫 91 公分高，跟網子中間一樣。你家附近，哪裡有牆？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -413,5 +426,10 @@
    "拋球讓它落地、看落點在前腳前面",
    "一般教練常用的拋球練習"
   ]
- ]
+ ],
+ "zh": "054f2d645ff88aa56aece5bc3967a04292bdca0c",
+ "en": {
+  "title": "No court. How do you practice tennis?",
+  "ig": "No court and nobody to play with? You can still practice 🏝️ A wall with a line 91 cm up, some open ground for your toss, and a rope for a net. Ten minutes each."
+ }
 }
