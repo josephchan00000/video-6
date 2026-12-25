@@ -50,7 +50,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Follow the fly. Where does it land?"
   },
   {
    "t": [
@@ -61,7 +62,8 @@
    "need": 2.0,
    "words": 6,
    "text": "盯住牠，別眨眼。",
-   "y": null
+   "y": null,
+   "en": "Keep your eyes on it. Don't blink."
   },
   {
    "t": [
@@ -83,7 +85,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停。在哪一個下面？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which one is it under?"
   },
   {
    "t": [
@@ -105,7 +108,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停。在哪一個下面？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which one is it under?"
   },
   {
    "t": [
@@ -127,7 +131,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停。在哪一個下面？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which one is it under?"
   },
   {
    "t": [
@@ -149,7 +154,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停。在哪一個下面？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which one is it under?"
   },
   {
    "t": [
@@ -171,7 +177,8 @@
    "need": 2.25,
    "words": 7,
    "text": "停。在哪一個下面？",
-   "y": null
+   "y": null,
+   "en": "Stop. Which one is it under?"
   },
   {
    "t": [
@@ -182,7 +189,8 @@
    "need": 2.25,
    "words": 7,
    "text": "牠把蛋糕吃完了。",
-   "y": null
+   "y": null,
+   "en": "It ate the whole cake."
   },
   {
    "t": [
@@ -193,7 +201,8 @@
    "need": 2.5,
    "words": 8,
    "text": "牠突然轉彎，球也會。",
-   "y": null
+   "y": null,
+   "en": "It turns suddenly. So does the ball."
   },
   {
    "t": [
@@ -207,7 +216,8 @@
    "y": [
     375,
     528
-   ]
+   ],
+   "en": "Your eyes are 0.1 seconds late."
   },
   {
    "t": [
@@ -218,7 +228,8 @@
    "need": 2.25,
    "words": 7,
    "text": "先看落點，等它彈。",
-   "y": null
+   "y": null,
+   "en": "Look at the bounce spot and wait."
   },
   {
    "t": [
@@ -229,7 +240,8 @@
    "need": 2.5,
    "words": 8,
    "text": "牠停在你的螢幕上。",
-   "y": null
+   "y": null,
+   "en": "It landed on your screen."
   }
  ],
  "labels": [
@@ -342,7 +354,7 @@
    45.71
   ]
  ],
- "ig": "跟住那隻蒼蠅，牠最後停在哪？🪰\n\n盯住牠，別眨眼。蓋子蓋下來，牠在幾號下面？\n先選好，再看答案。一共五關，最後一關有兩隻。\n\n會跟丟不是你的錯：東西突然轉彎，眼睛大概要慢 0.1 秒才轉得過去。\n\n網球也會突然轉彎，就是落地彈起來的那一下。眼睛一路追，彈的那一刻一定慢半拍。所以先把眼睛放到落點，在那裡等它彈。\n\n今天就練：每一顆球，彈的那一刻小聲說「彈」。說得準，就是有看到。\n\n你是第幾關跟丟的？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "跟住那隻蒼蠅，牠最後停在哪？🪰\n\n盯住牠，別眨眼。蓋子蓋下來，牠在幾號下面？\n先選好，再看答案。一共五關，最後一關有兩隻。\n\n會跟丟不是你的錯：東西突然轉彎，眼睛大概要慢 0.1 秒才轉得過去。\n\n網球也會突然轉彎，就是落地彈起來的那一下。眼睛一路追，彈的那一刻一定慢半拍。所以先把眼睛放到落點，在那裡等它彈。\n\n今天就練：每一顆球，彈的那一刻小聲說「彈」。說得準，就是有看到。\n\n你是第幾關跟丟的？\n\nFollow the fly. Which cover is it under? 🪰 Five levels, and the last one has two flies. When something turns suddenly, your eyes need about 0.1 seconds to catch up. A tennis ball does that at the bounce, so look there early. At which level did you lose it?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "眼力挑戰🪰 跟住那隻蒼蠅，牠最後停在哪？\n\n東西突然轉彎，眼睛大概慢 0.1 秒才跟上。網球落地彈起來也是突然轉彎。\n\n所以不要一路追，先看落點，等它彈。\n\n你是第幾關跟丟的？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -361,5 +373,10 @@
    "片裡眼睛慢的那一段是放慢給人看的",
    "畫面上有寫「慢動作」"
   ]
- ]
+ ],
+ "zh": "64576ed34fbe5211a767cfb5ea96e9183634a395",
+ "en": {
+  "title": "Follow the fly. Where does it land?",
+  "ig": "Follow the fly. Which cover is it under? 🪰 Five levels, and the last one has two flies. When something turns suddenly, your eyes need about 0.1 seconds to catch up. A tennis ball does that at the bounce, so look there early. At which level did you lose it?"
+ }
 }

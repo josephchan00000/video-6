@@ -54,7 +54,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Toss a racket. Does it flip by itself?"
   },
   {
    "t": [
@@ -65,7 +66,8 @@
    "need": 2.5,
    "words": 8,
    "text": "往上丟，翻一圈，接住。",
-   "y": null
+   "y": null,
+   "en": "Toss it up, one flip, and catch it."
   },
   {
    "t": [
@@ -131,7 +133,8 @@
    "need": 2.75,
    "words": 9,
    "text": "它真的叫，網球拍定理。",
-   "y": null
+   "y": null,
+   "en": "It's really called the tennis racket theorem."
   },
   {
    "t": [
@@ -142,7 +145,8 @@
    "need": 3.0,
    "words": 10,
    "text": "球拍轉過，先看一眼拍面。",
-   "y": null
+   "y": null,
+   "en": "After a spin, check your racket face first."
   },
   {
    "t": [
@@ -153,7 +157,8 @@
    "need": 1.8,
    "words": 5,
    "text": "再打下一球。",
-   "y": null
+   "y": null,
+   "en": "Then hit the next ball."
   },
   {
    "t": [
@@ -164,7 +169,8 @@
    "need": 2.0,
    "words": 6,
    "text": "咖啡機，也一樣。",
-   "y": null
+   "y": null,
+   "en": "Same with a coffee pot."
   },
   {
    "t": [
@@ -175,7 +181,8 @@
    "need": 1.8,
    "words": 5,
    "text": "「我也翻面了。」",
-   "y": null
+   "y": null,
+   "en": "\"I flipped over, too.\""
   }
  ],
  "labels": [
@@ -265,7 +272,7 @@
    53.96
   ]
  ],
- "ig": "拿著球拍，正面朝上，往上丟讓它翻一圈，接住。\n翻過來了，變成反面。怎麼丟都一樣。\n\n這件事真的有名字，就叫「網球拍定理」。\n繞手把轉、像風車那樣轉，都很穩。\n只有繞中間那根軸轉，它一定會自己翻面。\n\n五關：球拍、手機、書、冰箱，最後一關是他自己。\n畫面裡每一次翻面都是照物理算出來的，沒有作弊。\n\n所以球拍在手上轉過以後，先看一眼拍面，再打下一球。\n\n去拿球拍丟丟看（下面不要有人，也不要用手機）。\n你猜對幾關？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "拿著球拍，正面朝上，往上丟讓它翻一圈，接住。\n翻過來了，變成反面。怎麼丟都一樣。\n\n這件事真的有名字，就叫「網球拍定理」。\n繞手把轉、像風車那樣轉，都很穩。\n只有繞中間那根軸轉，它一定會自己翻面。\n\n五關：球拍、手機、書、冰箱，最後一關是他自己。\n畫面裡每一次翻面都是照物理算出來的，沒有作弊。\n\n所以球拍在手上轉過以後，先看一眼拍面，再打下一球。\n\n去拿球拍丟丟看（下面不要有人，也不要用手機）。\n你猜對幾關？\n\nHold a racket face up, toss it so it flips once, and catch it. It turned over, right? 🎾 It has a real name: the tennis racket theorem. Spinning around the handle or like a windmill is stable. Around the middle axis, it always flips. How many of the five did you guess?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "拿著球拍，正面朝上，往上丟讓它翻一圈，接住，會變成反面。\n\n這件事真的就叫「網球拍定理」。\n五關：球拍、手機、書、冰箱，最後一關是他自己。\n\n你猜對幾關？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -280,5 +287,10 @@
    "五關的答案",
    "反面、C（黃色手機）、A（紅色書）、3 次、背"
   ]
- ]
+ ],
+ "zh": "64576ed34fbe5211a767cfb5ea96e9183634a395",
+ "en": {
+  "title": "Toss a racket. Does it flip by itself?",
+  "ig": "Hold a racket face up, toss it so it flips once, and catch it. It turned over, right? 🎾 It has a real name: the tennis racket theorem. Spinning around the handle or like a windmill is stable. Around the middle axis, it always flips. How many of the five did you guess?"
+ }
 }
