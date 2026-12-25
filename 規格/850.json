@@ -70,7 +70,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Bangs to the brows. Stop right there!"
   },
   {
    "t": [
@@ -81,7 +82,8 @@
    "need": 2.0,
    "words": 6,
    "text": "剪刀剪到眉毛，",
-   "y": null
+   "y": null,
+   "en": "When the scissors reach the brows,"
   },
   {
    "t": [
@@ -92,7 +94,8 @@
    "need": 1.8,
    "words": 4,
    "text": "按住螢幕！",
-   "y": null
+   "y": null,
+   "en": "hold the screen!"
   },
   {
    "t": [
@@ -161,7 +164,8 @@
    "y": [
     247,
     350
-   ]
+   ],
+   "en": "Big backswings go off target."
   },
   {
    "t": [
@@ -175,7 +179,8 @@
    "y": [
     240,
     357
-   ]
+   ],
+   "en": "Shorter is more accurate."
   },
   {
    "t": [
@@ -186,7 +191,8 @@
    "need": 2.25,
    "words": 7,
    "text": "明天就長回來了。",
-   "y": null
+   "y": null,
+   "en": "It'll grow back by tomorrow."
   },
   {
    "t": [
@@ -197,7 +203,8 @@
    "need": 1.8,
    "words": 4,
    "text": "……長太多了。",
-   "y": null
+   "y": null,
+   "en": "...Too much."
   }
  ],
  "labels": [
@@ -338,7 +345,7 @@
    47.62
   ]
  ],
- "ig": "剪刀剪到眉毛的那一格，按住螢幕！✂️\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n剪刀會斜、椅子會往下掉、師傅還在講電話。\n最後一關，他剪的是誰的頭髮？\n\n揮拍跟剪瀏海一樣，動作不是越多越好。\n拉拍拉太大，容易太晚打到，球就歪了。短一點，反而準。\n\n你最高按到幾分？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
+ "ig": "剪刀剪到眉毛的那一格，按住螢幕！✂️\n\n每一關有兩次機會，停下來就看得到分數。\n剛剛好是 100 分，差一格少 8 分。\n\n剪刀會斜、椅子會往下掉、師傅還在講電話。\n最後一關，他剪的是誰的頭髮？\n\n揮拍跟剪瀏海一樣，動作不是越多越好。\n拉拍拉太大，容易太晚打到，球就歪了。短一點，反而準。\n\n你最高按到幾分？\n\nHold the screen the moment the scissors reach the eyebrows ✂️ 100 points for the exact frame. The scissors tilt, the chair drops, and the barber is on the phone. What did you score?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #反應挑戰 #網球教學",
  "threads": "剪刀剪到眉毛的那一格，按！✂️\n\n點一下暫停就看得到分數，剛剛好是 100 分。\n剪刀會斜、椅子會往下掉，師傅還在講電話。\n\n揮拍也一樣，拉拍拉太大容易歪，短一點，反而準。\n\n你最高按到幾分？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -353,5 +360,10 @@
    "拉拍短一點比較準",
    "tennis.com、topspinpro.com：拉拍太大容易時間抓不準，精簡的拉拍比較穩"
   ]
- ]
+ ],
+ "zh": "051a8767a7c1e281ba97fe03a29c0b5a041e13df",
+ "en": {
+  "title": "Bangs to the brows. Stop right there!",
+  "ig": "Hold the screen the moment the scissors reach the eyebrows ✂️ 100 points for the exact frame. The scissors tilt, the chair drops, and the barber is on the phone. What did you score?"
+ }
 }
