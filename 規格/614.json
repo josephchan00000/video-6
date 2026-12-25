@@ -74,7 +74,8 @@
    "y": [
     1240,
     1560
-   ]
+   ],
+   "en": "Does this ball spin faster than a washer?"
   },
   {
    "t": [
@@ -88,7 +89,8 @@
    "y": [
     273,
     386
-   ]
+   ],
+   "en": "Every ball is slowed down 25 times."
   },
   {
    "t": [
@@ -99,7 +101,8 @@
    "need": 2.0,
    "words": 6,
    "text": "看紅點，猜幾轉。",
-   "y": null
+   "y": null,
+   "en": "Watch the red dot. Guess the rpm."
   },
   {
    "t": [
@@ -110,7 +113,8 @@
    "need": 2.25,
    "words": 7,
    "text": "第一關，平擊發球。",
-   "y": null
+   "y": null,
+   "en": "Level 1: a flat serve."
   },
   {
    "t": [
@@ -121,7 +125,8 @@
    "need": 2.75,
    "words": 9,
    "text": "第二關，一般人的上旋。",
-   "y": null
+   "y": null,
+   "en": "Level 2: an amateur's topspin."
   },
   {
    "t": [
@@ -132,7 +137,8 @@
    "need": 2.0,
    "words": 6,
    "text": "第三關，切發球。",
-   "y": null
+   "y": null,
+   "en": "Level 3: a slice serve."
   },
   {
    "t": [
@@ -143,7 +149,8 @@
    "need": 2.5,
    "words": 8,
    "text": "第四關，職業的正拍。",
-   "y": null
+   "y": null,
+   "en": "Level 4: a pro's forehand."
   },
   {
    "t": [
@@ -154,7 +161,8 @@
    "need": 2.75,
    "words": 9,
    "text": "最後一關，職業的切球。",
-   "y": null
+   "y": null,
+   "en": "Last level: a pro's slice."
   },
   {
    "t": [
@@ -165,7 +173,8 @@
    "need": 1.8,
    "words": 3,
    "text": "換他轉。",
-   "y": null
+   "y": null,
+   "en": "His turn to spin."
   },
   {
    "t": [
@@ -176,7 +185,8 @@
    "need": 1.8,
    "words": 4,
    "text": "他說：隨便。",
-   "y": null
+   "y": null,
+   "en": "He said: \"Whatever.\""
   },
   {
    "t": [
@@ -190,7 +200,8 @@
    "y": [
     383,
     460
-   ]
+   ],
+   "en": "Amateur versus pro:"
   },
   {
    "t": [
@@ -204,7 +215,8 @@
    "y": [
     875,
     948
-   ]
+   ],
+   "en": "The speed is 30% apart."
   },
   {
    "t": [
@@ -218,7 +230,8 @@
    "y": [
     1075,
     1148
-   ]
+   ],
+   "en": "The spin is 80% apart."
   },
   {
    "t": [
@@ -232,7 +245,8 @@
    "y": [
     266,
     413
-   ]
+   ],
+   "en": "Today: brush up from below."
   },
   {
    "t": [
@@ -243,7 +257,8 @@
    "need": 2.5,
    "words": 8,
    "text": "差在轉速，不是力氣。",
-   "y": null
+   "y": null,
+   "en": "It's about spin, not strength."
   }
  ],
  "labels": [
@@ -362,7 +377,7 @@
    39.54
   ]
  ],
- "ig": "五顆球，全部放慢 25 倍。\n看紅點，猜它一分鐘轉幾圈。\n\n1. 平擊發球\n2. 一般人的上旋正拍\n3. 切發球\n4. 職業的正拍\n5. 職業的切球（這題最多人錯）\n\n飄得慢的球，不一定轉得慢。職業的切球飛得慢，轉得比正拍還快。\n\n一般人跟職業的正拍，球速差三成，轉速差八成。\n所以要練的不是更用力，是由下往上刷：拍頭從球的下面開始，揮到肩膀上面。\n\n五題你對幾題？第五題你猜多少？\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
+ "ig": "五顆球，全部放慢 25 倍。\n看紅點，猜它一分鐘轉幾圈。\n\n1. 平擊發球\n2. 一般人的上旋正拍\n3. 切發球\n4. 職業的正拍\n5. 職業的切球（這題最多人錯）\n\n飄得慢的球，不一定轉得慢。職業的切球飛得慢，轉得比正拍還快。\n\n一般人跟職業的正拍，球速差三成，轉速差八成。\n所以要練的不是更用力，是由下往上刷：拍頭從球的下面開始，揮到肩膀上面。\n\n五題你對幾題？第五題你猜多少？\n\nFive balls, all slowed down 25 times. Watch the red dot and guess the rpm 🔴 A slow ball isn't always a slow spinner: a pro's slice floats but spins faster than his forehand. Pros hit 30% faster than amateurs, but with 80% more spin. So brush up, don't just hit harder. What did you guess for the last one?\n\n#霓虹破發 #霓虹破防日誌 #獨立遊戲 #獨立遊戲開發 #手遊開發 #網球遊戲 #眼力挑戰 #網球教學",
  "threads": "五顆球，放慢 25 倍，猜它一分鐘轉幾圈。\n\n一般人跟職業的正拍：球速差三成，轉速差八成。\n差在轉速，不是力氣。\n\n第五題你猜多少？\n\n#獨立遊戲開發 #霓虹破發",
  "facts": [
   [
@@ -389,5 +404,10 @@
    "放慢 25 倍",
    "畫面上的轉速＝真的轉速 ÷ 25，五顆都一樣，程式算的"
   ]
- ]
+ ],
+ "zh": "ae18544024dff44952b3e531ce1cdf4aff7951de",
+ "en": {
+  "title": "Does this ball spin faster than a washer?",
+  "ig": "Five balls, all slowed down 25 times. Watch the red dot and guess the rpm 🔴 A slow ball isn't always a slow spinner: a pro's slice floats but spins faster than his forehand. Pros hit 30% faster than amateurs, but with 80% more spin. So brush up, don't just hit harder. What did you guess for the last one?"
+ }
 }
